@@ -1,49 +1,59 @@
-# sv
+# flup·song
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+![A music link branching to multiple listening services](assets/readme/hero.svg)
 
-## Creating a project
+Paste a song or album link to find it on other music services, then share one page with the available links.
 
-If you're seeing this, you've probably already done this step. Congrats!
+**[Get started](#run-locally)** · **[API reference](API.md)**
 
-```sh
-# create a new project
-npx sv create my-app
-```
+## What it does
 
-To recreate this project with the same configuration:
+- Resolves a music URL into a page with the release details and matching service links.
+- Offers a JSON lookup endpoint for integrations. Matches depend on provider availability and may not be found on every service.
+- Connects a Spotify account for now playing, recent listening, a transparent overlay and song requests.
 
-```sh
-# recreate this project
-bun x sv@0.15.1 create --template minimal --types ts --add drizzle="database:sqlite+sqlite:turso" prettier tailwindcss="plugins:typography" sveltekit-adapter="adapter:vercel" mcp="ide:opencode,vscode+setup:remote" --install bun songlink
-```
+## Run locally
 
-## Developing
+You need [Bun](https://bun.sh/), a libSQL/Turso database with its URL and authentication token, and network access to the music services. Spotify app credentials are needed for Spotify sign-in and playback features.
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+1. Install dependencies:
 
-```sh
-npm run dev
+   ```sh
+   bun install
+   ```
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
+2. Create a `.env` file in the project root and set these values:
 
-## Building
+   ```dotenv
+   DATABASE_URL=your-database-url
+   DATABASE_AUTH_TOKEN=your-database-token
+   BETTER_AUTH_URL=http://localhost:5173
+   BETTER_AUTH_SECRET=your-generated-secret
+   SPOTIFY_CLIENT_ID=your-spotify-client-id
+   SPOTIFY_CLIENT_SECRET=your-spotify-client-secret
+   ```
 
-To create a production version of your app:
+   Use a strong random value for `BETTER_AUTH_SECRET`. For Spotify sign-in, register `http://localhost:5173/api/auth/callback/spotify` as a redirect URI in your Spotify app. Spotify may have its own restrictions on redirect URIs and account access.
 
-```sh
-npm run build
-```
+3. Create the schema for a **new** database, then start the app:
 
-You can preview the production build with `npm run preview`.
+   ```sh
+   bun --env-file=.env run db:push
+   bun run dev
+   ```
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+4. Open [localhost:5173](http://localhost:5173), paste a music link, and select **Search**. Open a returned service link or share the result page. Results depend on upstream services and matching metadata.
 
-## Updating an existing database
+### Updating an existing database
 
-Before deploying the matching update, apply [`migrations/0001_matching_version.sql`](migrations/0001_matching_version.sql)
-once to the existing database. Existing share links keep their IDs; their platform matches are
-refreshed the next time they are opened. For a new development database, `bun run db:push`
-creates the current schema, so no separate migration is needed.
+Before deploying the matching update, apply [`migrations/0001_matching_version.sql`](migrations/0001_matching_version.sql) once to the existing database. Existing share links keep their IDs; their platform matches are refreshed the next time they are opened. For a new development database, `bun run db:push` creates the current schema, so no separate migration is needed.
+
+## Spotify and sharing
+
+Sign in from **Dashboard** to connect Spotify. The dashboard shows playback and requests; **Now playing** and **History** display listening information, and `/overlay` provides a transparent now-playing view. Playback and queue features depend on Spotify permissions and the connected account.
+
+Set `NOW_PLAYING_API_KEY` to enable the dashboard's copyable overlay and request URLs. These URLs contain the key: treat them as credentials. The current playback and history APIs are publicly accessible, so only connect an account whose listening activity you intend to share.
+
+## API
+
+`GET /api/lookup?url=…` returns release metadata and the available matching links. See the [API reference](API.md) for the response format and errors.
