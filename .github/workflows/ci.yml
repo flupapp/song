@@ -37,3 +37,4 @@ jobs:
           # Placeholders: the server modules require these to be set while SvelteKit analyses routes.
           DATABASE_URL: file:local.db
           DATABASE_AUTH_TOKEN: ci-placeholder
+          BETTER_AUTH_SECRET: ci-build-placeholder-not-a-secret-value
