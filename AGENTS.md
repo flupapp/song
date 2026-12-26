@@ -29,3 +29,11 @@ You MUST use this tool whenever writing Svelte code before sending it to the use
 
 Generates a Svelte Playground link with the provided code.
 After completing the code, ask the user if they want a playground link. Only call this tool after user confirmation and NEVER if code was written to files in their project.
+
+## Flup GitHub workflow
+
+- Issue first, in the repo that owns the work, with exactly one `priority:` label.
+- Branch `<type>/<issue#>-<slug>` from `dev`, commit with Conventional Commits, open a draft PR to `dev` with `Closes #N`, and pass checks.
+- Promote with a PR `dev` → `main`, which requires one approval and the configured CI checks. Organization admins have "Always allow" bypass; other contributors cannot bypass. Agents take the PR path unless the user asks for a bypass.
+- Cross-repo work: the providing repo owns the issue, labelled `cross-repo` and `consumer: <repo>`; consumers link it as `org/repo#N`.
+- The `omp` label is explicit opt-in to the local dispatcher, which reads GitHub issues only. Add it only when the user asks.
