@@ -25,6 +25,7 @@ You need [Bun](https://bun.sh/), a libSQL/Turso database with its URL and authen
 2. Create a `.env` file in the project root and set these values:
 
    ```dotenv
+   DATABASE_ENVIRONMENT=local
    DATABASE_URL=your-database-url
    DATABASE_AUTH_TOKEN=your-database-token
    BETTER_AUTH_URL=http://localhost:5173
@@ -47,6 +48,19 @@ You need [Bun](https://bun.sh/), a libSQL/Turso database with its URL and authen
 ### Updating an existing database
 
 Before deploying the matching update, apply [`migrations/0001_matching_version.sql`](migrations/0001_matching_version.sql) once to the existing database. Existing share links keep their IDs; their platform matches are refreshed the next time they are opened. For a new development database, `bun run db:push` creates the current schema, so no separate migration is needed.
+
+### Vercel database isolation
+
+Before deploying this change, configure the database variables in the Vercel project's **Settings → Environment Variables**. Missing or mismatched settings stop the application rather than falling back to another environment.
+
+1. Create a separate libSQL/Turso database for previews and a token restricted to that database. Do not copy production data or reuse a production token.
+2. Scope `DATABASE_ENVIRONMENT=production`, the production `DATABASE_URL`, and the production `DATABASE_AUTH_TOKEN` to **Production** only. Remove Preview and Development targets from the production credentials.
+3. Scope `DATABASE_ENVIRONMENT=preview`, `PREVIEW_DATABASE_URL`, and `PREVIEW_DATABASE_AUTH_TOKEN` to **Preview** only, using the new database and its token. `DATABASE_URL` and `DATABASE_AUTH_TOKEN` are never used by Preview.
+4. Ensure Vercel's system environment variables are exposed so `VERCEL_ENV` is available. The app rejects a mismatch between it and `DATABASE_ENVIRONMENT`. For local development use `DATABASE_ENVIRONMENT=local` with separate local credentials.
+5. For a **new, empty preview database**, run `bun --env-file=<preview-env-file> run db:push` locally using a private env file containing the preview credentials as `DATABASE_URL` and `DATABASE_AUTH_TOKEN`. Verify the URL is the preview database before running the command; `db:push` changes the selected database. Do not use this command to initialize or alter production. For an existing preview database, apply the tracked SQL migrations appropriate to its current schema instead.
+6. Redeploy a preview after saving the variables. Create a harmless test recording through that preview and confirm it is present in the preview database and absent from production; then verify the existing production deployment still works. Do not put credentials in the repository or PR.
+
+These steps must be completed by the deployment owner; this code change does not create databases or alter Vercel settings.
 
 ## Spotify and sharing
 
