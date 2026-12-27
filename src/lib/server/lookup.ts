@@ -3,6 +3,7 @@ import { songs, platformLinks, urlLookups } from './db/schema';
 import { eq, sql } from 'drizzle-orm';
 import { providers } from './platforms';
 import type { SongMetadata } from './platforms';
+import { retryMissingMatches } from './retry-matches';
 
 export interface SongResult {
 	id: string;
@@ -224,7 +225,10 @@ export async function getSongById(
 		song = await db.query.songs.findFirst({ where: eq(songs.id, songId) });
 	}
 	if (!song) return null;
-	const links = await db.select().from(platformLinks).where(eq(platformLinks.songId, songId));
+	let links = await db.select().from(platformLinks).where(eq(platformLinks.songId, songId));
+	if (await retryMissingMatches(db, song, links, providers, normalizeUrl)) {
+		links = await db.select().from(platformLinks).where(eq(platformLinks.songId, songId));
+	}
 	const match = !isUuid(song.id) ? song.id.match(/^([a-z]+)-(.+)$/) : null;
 	const shortId = match ? match[2] : song.id;
 	const prefix = match ? match[1] : 's';
