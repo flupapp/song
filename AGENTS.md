@@ -37,3 +37,13 @@ After completing the code, ask the user if they want a playground link. Only cal
 - Promote with a PR `dev` → `main`, which requires one approval and the configured CI checks. Organization admins have "Always allow" bypass; other contributors cannot bypass. Agents take the PR path unless the user asks for a bypass.
 - Cross-repo work: the providing repo owns the issue, labelled `cross-repo` and `consumer: <repo>`; consumers link it as `org/repo#N`.
 - The `omp` label is explicit opt-in to the local dispatcher, which reads GitHub issues only. Add it only when the user asks.
+
+### Stacked PRs
+
+Stack dependent changes within one repo (`gh extension install github/gh-stack`); independent changes target `dev` separately.
+
+- One concern per layer. A layer depends only on itself or lower layers. All layers live in the same repo.
+- `gh stack init --base dev <branch>` (the default trunk is the default branch), then commit; `gh stack add <branch>` from the top layer for the next one.
+- `gh stack submit --auto` pushes and opens draft PRs; then set each body, with `Closes #N`, via `gh pr edit`.
+- `gh stack view --short` shows the stack. After changing a lower layer, `gh stack rebase` then `gh stack push`; `gh stack sync` also pulls remote and merge state.
+- Merge bottom-up: `gh stack merge <pr> --squash` merges that PR and every layer below it.
