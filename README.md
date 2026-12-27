@@ -57,3 +57,11 @@ Set `NOW_PLAYING_API_KEY` to enable the dashboard's copyable overlay and request
 ## API
 
 `GET /api/lookup?url=…` returns release metadata and the available matching links. See the [API reference](API.md) for the response format and errors.
+
+## Third-party notices
+
+Licenses of the third-party code and fonts shipped with the app are in [static/third-party-notices.txt](static/third-party-notices.txt), also served at `/third-party-notices.txt`.
+
+## License
+
+[MIT](LICENSE)
