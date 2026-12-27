@@ -177,10 +177,10 @@ export const POST: RequestHandler = async ({ request, url }) => {
 		.returning();
 
 	if (inserted.spotifyTrackId) {
+		let queued = false;
 		try {
 			const accessTokenResult = await auth.api.getAccessToken({
-				body: { providerId: 'spotify', userId: auth_.userId },
-				headers: request.headers
+				body: { providerId: 'spotify', userId: auth_.userId }
 			});
 
 			if (accessTokenResult?.accessToken) {
@@ -192,16 +192,20 @@ export const POST: RequestHandler = async ({ request, url }) => {
 					}
 				);
 
-				if (queueRes.ok) {
-					await db
-						.update(songRequests)
-						.set({ status: 'queued' })
-						.where(eq(songRequests.id, inserted.id));
-					inserted.status = 'queued';
-				}
+				queued = queueRes.ok;
+				if (!queued) console.error('Spotify queue request failed with status', queueRes.status);
+			} else {
+				console.error('Spotify queue access token unavailable');
 			}
 		} catch {
-			// Non-critical — request still goes through as pending if queue push fails
+			console.error('Spotify queue request failed');
+		}
+		if (queued) {
+			await db
+				.update(songRequests)
+				.set({ status: 'queued' })
+				.where(eq(songRequests.id, inserted.id));
+			inserted.status = 'queued';
 		}
 	}
 
