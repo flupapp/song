@@ -4,6 +4,7 @@ import { eq, sql } from 'drizzle-orm';
 import { providers } from './platforms';
 import type { SongMetadata } from './platforms';
 import { retryMissingMatches } from './retry-matches';
+import { persistRecording } from './persist-recording';
 
 export interface SongResult {
 	id: string;
@@ -154,29 +155,19 @@ async function saveRecording(
 ) {
 	// Do network work before opening the write transaction.
 	const { metadata, entries } = await findRecording(sourceUrl, songId, savedSource);
-	await db.transaction(async (tx) => {
-		const values = {
-			title: metadata.title,
-			artistName: metadata.artistName,
-			thumbnailUrl: metadata.thumbnailUrl,
-			type: metadata.type,
-			matchingVersion: MATCHING_VERSION,
-			updatedAt: new Date()
-		};
-		if (replace) {
-			// Preserve the share ID, created time and user-assigned canonical page URL.
-			await tx.update(songs).set(values).where(eq(songs.id, songId));
-			await tx.delete(platformLinks).where(eq(platformLinks.songId, songId));
-			await tx.delete(urlLookups).where(eq(urlLookups.songId, songId));
-		} else {
-			await tx.insert(songs).values({ id: songId, ...values, pageUrl: null });
-		}
-		await tx.insert(platformLinks).values(entries);
-		const aliases = entries
-			.filter((entry) => knownPlatforms.has(entry.platform))
-			.map((entry) => ({ url: normalizeUrl(entry.url), songId }));
-		if (aliases.length) await tx.insert(urlLookups).values(aliases).onConflictDoNothing();
-	});
+	const values = {
+		id: songId,
+		title: metadata.title,
+		artistName: metadata.artistName,
+		thumbnailUrl: metadata.thumbnailUrl,
+		type: metadata.type,
+		matchingVersion: MATCHING_VERSION,
+		updatedAt: new Date()
+	};
+	const aliases = entries
+		.filter((entry) => knownPlatforms.has(entry.platform))
+		.map((entry) => ({ url: normalizeUrl(entry.url), songId }));
+	await persistRecording(db, songId, values, entries, aliases, replace);
 }
 
 async function refreshLegacySong(songId: string): Promise<void> {
