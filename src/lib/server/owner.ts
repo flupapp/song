@@ -17,7 +17,12 @@ export async function resolveSpotifyOwner(
 		.select({ userId: schema.account.userId })
 		.from(schema.account)
 		.innerJoin(schema.user, eq(schema.account.userId, schema.user.id))
-		.where(and(eq(schema.account.providerId, 'spotify'), eq(schema.user.email, allowedEmail.toLowerCase())))
+		.where(
+			and(
+				eq(schema.account.providerId, 'spotify'),
+				eq(schema.user.email, allowedEmail.toLowerCase())
+			)
+		)
 		.limit(2);
 	return matches.length === 1 ? matches[0].userId : null;
 }
