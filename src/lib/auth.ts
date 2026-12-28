@@ -5,6 +5,7 @@ import { getRequestEvent } from '$app/server';
 import { db } from '$lib/server/db';
 import * as schema from '$lib/server/db/schema';
 import { env } from '$env/dynamic/private';
+import { isAllowedOwner } from '$lib/server/owner';
 
 export const auth = betterAuth({
 	database: drizzleAdapter(db, {
@@ -29,7 +30,7 @@ export const auth = betterAuth({
 		user: {
 			create: {
 				before: async (user) => {
-					if (env.ALLOWED_EMAIL && user.email !== env.ALLOWED_EMAIL) {
+					if (!isAllowedOwner(user.email, env.ALLOWED_EMAIL)) {
 						return false;
 					}
 				}
