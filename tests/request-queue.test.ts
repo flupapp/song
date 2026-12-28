@@ -14,7 +14,7 @@ let logs: unknown[][] = [];
 const originalFetch = globalThis.fetch;
 const originalError = console.error;
 
-mock.module('$env/dynamic/private', () => ({ env: { NOW_PLAYING_API_KEY: 'test-key' } }));
+mock.module('$env/dynamic/private', () => ({ env: { NOW_PLAYING_API_KEY: 'test-key', ALLOWED_EMAIL: 'owner@example.com' } }));
 mock.module('$lib/auth', () => ({
 	auth: {
 		api: {
@@ -28,7 +28,11 @@ mock.module('$lib/auth', () => ({
 }));
 mock.module('$lib/server/db', () => ({
 	db: {
-		query: { account: { findMany: async () => [{ userId: 'owner' }] } },
+		select: () => ({
+			from: () => ({
+				innerJoin: () => ({ where: () => ({ limit: async () => [{ userId: 'owner' }] }) })
+			})
+		}),
 		insert: () => ({
 			values: (values: Record<string, unknown>) => ({
 				returning: async () => [{ id: 'request', status: 'pending', ...values }]
