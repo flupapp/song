@@ -1,19 +1,289 @@
 {
-  "title": "Case study: ShibayanRecords and Kokoro Vibration",
-  "summary": "ShibayanRecords is a one-person Japanese circle (producer Shibayan) that remakes music from the Touhou games. Kokoro Vibration (30 December 2010) is an 8-track electro album, not one song. Its tracks are long, sit near 118 to 130 BPM by software estimate, and pair gritty synths with clear female vocals. Later work is mostly soft bossa nova. Chords and section timings for this album were not found. The page ends with Suno style text and a lyric layout to try.",
+  "title": "Case study: うさぎ大爆発 (Usagi Dai Bakuhatsu) by ShibayanRecords",
+  "summary": "うさぎ大爆発 is track 8 of the 2010 electro album Kokoro Vibration, sung by 坂上なち and based on a Touhou theme from Imperishable Night. Software estimates put it at 118 BPM in G♯/A♭ major. No chord chart or timed structure was found. This page gives the facts, the lyric layout, Suno text to try, and how to measure your own copy. Artist background follows.",
   "sections": [
     {
-      "heading": "Read this first: \"Kokoro Vibration\" is an album",
+      "heading": "Facts about うさぎ大爆発",
       "paragraphs": [
-        "Kokoro Vibration (Japanese: ココロバイブレーション, read \"kokoro baiburēshon\") is an 8-track album, not a single song. I found no track with that name on it, and a title search on the TouhouDB song database returned no song with that name.",
-        "So this page studies the whole album. If you have one song in mind, the most likely one is うさぎ大爆発 (Usagi Dai Bakuhatsu, \"Big Bunny Boom\"). It is the most watched track from this album on the official YouTube channel (about 492,000 views when checked) (the choice is inferred).",
-        "Words used here. A \"doujin circle\" is a small self-publishing group in Japan, often one person. \"Touhou\" is a series of shooting games by a creator called ZUN. A \"Touhou arrange\" is a new version of a melody from those games. An \"original theme\" is that game melody. \"Comiket\" is a large Japanese self-publishing fair where circles sell new discs."
+        "うさぎ大爆発 is read \"Usagi Dai Bakuhatsu\" and is also listed as \"Big Bunny Boom\". It is by ShibayanRecords, a \"doujin circle\" (a small self-publishing group in Japan) run by the producer Shibayan. It is a \"Touhou arrange\": a new version of a melody from Touhou, a series of shooting games by a creator called ZUN.",
+        "BPM means beats per minute, the speed of a song. A \"key\" is the set of notes a song is built around, named after its home note. \"Major\" tends to sound bright. A \"bar\" is one counted group of beats, here 1-2-3-4."
       ],
       "bullets": [],
+      "table": {
+        "head": [
+          "Fact",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Release",
+            "Album ココロバイブレーション (Kokoro vibration), 30 December 2010, at Comiket 79 (a large Japanese self-publishing fair)",
+            "Official album page; TouhouDB"
+          ],
+          [
+            "Track number",
+            "8 of 8",
+            "Official album page"
+          ],
+          [
+            "Length",
+            "6:29",
+            "TouhouDB; SongBPM"
+          ],
+          [
+            "Vocalist",
+            "坂上なち (Sakaue Nachi, also written nachi)",
+            "Official album page; official YouTube"
+          ],
+          [
+            "Lyricist",
+            "Shibayan",
+            "Touhou doujin CD wiki"
+          ],
+          [
+            "Arranger",
+            "Shibayan",
+            "Official YouTube"
+          ],
+          [
+            "Original theme",
+            "狂気の瞳 ～ Invisible Full Moon, by ZUN",
+            "Official album page"
+          ],
+          [
+            "Original game",
+            "東方永夜抄 (Imperishable Night)",
+            "Touhou doujin CD wiki"
+          ],
+          [
+            "Character it is about",
+            "鈴仙・優曇華院・イナバ (Reisen, a moon rabbit)",
+            "TouhouDB (\"moon rabbit\" is inferred)"
+          ],
+          [
+            "Genre tags",
+            "electro, nu-disco",
+            "TouhouDB"
+          ],
+          [
+            "BPM",
+            "118 (software estimate, not checked by ear)",
+            "SongBPM"
+          ],
+          [
+            "Key",
+            "G♯/A♭ major (software estimate, not checked by ear)",
+            "SongBPM"
+          ],
+          [
+            "Beats per bar",
+            "4 (software estimate)",
+            "SongBPM"
+          ],
+          [
+            "Chord progression",
+            "unknown",
+            "unknown"
+          ],
+          [
+            "Section timings",
+            "unknown",
+            "unknown"
+          ],
+          [
+            "Vocal range",
+            "unknown",
+            "unknown"
+          ],
+          [
+            "Popularity",
+            "about 492,000 views and 6,400 likes on the official upload when checked",
+            "Official YouTube"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "A \"verse\" tells the story. A \"chorus\" is the repeated main part. A \"hook\" is the catchiest bit.",
+        "I found no timed map and no chord chart for this track. What can be described is the printed layout of the lyrics on TouhouDB (taken from Touhou Wiki). It has 32 lines in six blocks: 8, 4, 8, 4, 4 and 4 lines. A printed layout is not the same as the sung arrangement. It may leave out repeats and it says nothing about instrumental breaks.",
+        "The section names in the table are my labels (inferred)."
+      ],
+      "bullets": [
+        "The two 8-line verses share three lines. That shared material acts like a refrain, a repeated line.",
+        "No whole block is printed twice.",
+        "At 118 BPM, 6:29 is about 191 bars. That leaves a lot of room for instrumental stretches around 32 lines of words (inferred)."
+      ],
+      "table": {
+        "head": [
+          "Block",
+          "Lines",
+          "What happens (no lyrics quoted)",
+          "My label (inferred)"
+        ],
+        "rows": [
+          [
+            "1",
+            "8",
+            "Short lines built on doubled sound-effect words and calls, ending on the rabbits",
+            "Verse 1"
+          ],
+          [
+            "2",
+            "4",
+            "A long, fast list of different kinds of rabbit",
+            "Chant hook"
+          ],
+          [
+            "3",
+            "8",
+            "Same pattern as block 1, with some lines repeated from it",
+            "Verse 2"
+          ],
+          [
+            "4",
+            "4",
+            "A calmer, dream-like picture that leads back to the refrain",
+            "Bridge"
+          ],
+          [
+            "5",
+            "4",
+            "Four parallel lines, each opening with a shouted English word; mostly English",
+            "Shout section"
+          ],
+          [
+            "6",
+            "4",
+            "A new rabbit list in the same shape as block 2",
+            "Chant hook again"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sound and vocal delivery",
+      "paragraphs": [
+        "\"Electro\" here means dance music built from synthesizers (electronic instruments) with a steady beat. \"Nu-disco\" is a modern take on 1970s disco, with bouncy bass and funky chords."
+      ],
+      "bullets": [
+        "TouhouDB tags the track electro and nu-disco. The official YouTube text calls the whole disc a Touhou electro arrange CD.",
+        "The original melody is hard to hear. One TouhouDB commenter says it is just audible in the background around 1:28 and 2:43. Another asks whether the original is in there at all.",
+        "The words are mostly Japanese, with English concentrated in the shout section (from the printed lyrics).",
+        "The delivery is probably bouncy and playful, because the text is full of doubled sound words, lists and shouts (inferred from the text, not from listening).",
+        "About the album as a whole, not this track alone: a buyer's review on the doujin CD wiki calls it fat, buzzing electro. A Garakuta magazine review says Shibayan's electro albums use analog synths (electronic sound circuits, or copies of them) and cute-voiced, skilled singers."
+      ],
       "table": null
     },
     {
-      "heading": "Album facts",
+      "heading": "Why it may work",
+      "paragraphs": [
+        "This is my reading of the facts above (inferred). Check it with your own ears."
+      ],
+      "bullets": [
+        "At 118 it is slower than the rest of the album (122 to 130 by estimate). That leaves room for bounce and for dense words (inferred).",
+        "A bright major key fits a silly, cheerful subject (inferred).",
+        "The rabbit lists work like a game: fun to try to sing along to, even without understanding them (inferred).",
+        "Sound-effect words are catchy and work as rhythm (inferred).",
+        "The shouted English words give a clear crowd moment (inferred)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Try this in Suno",
+      "paragraphs": [
+        "Suno makes songs from a text description (the Style box) and your lyrics. Use Custom mode for your own lyrics. Suno says songs may not generate if the text includes well-known artists or people, or copyrighted or trademarked terms. So use no circle, producer or singer names, and no \"Touhou\" (that last point is inferred from the trademark rule).",
+        "These are untested suggestions (inferred). Make several takes and change one thing at a time. A \"kick\" is the low drum thump. \"Four-on-the-floor\" means a kick on every beat. \"Sidechain pumping\" means the other sounds duck on each kick. \"Slap bass\" is a popping bass guitar style."
+      ],
+      "bullets": [
+        "Main Style text: playful Japanese electro pop with nu-disco groove, 118 BPM, A-flat major, four-on-the-floor kick, sidechain pumping, rubbery slap synth bass, buzzy analog synth riff, handclaps, cute energetic female vocal in Japanese, rapid chanted list hook, shouted English words, long instrumental breaks, 2010 Japanese club sound",
+        "Harder variant: gritty electro house with nu-disco swing, 118 BPM, major key, fat distorted synth bass, bright saw lead, tight kick, bouncy female vocal, chant section, shouted call-and-response, big instrumental drop",
+        "Exclude box ideas: male vocals, rock guitar, trap drums, dubstep wobble, orchestra. Suno describes Exclude as a Pro and Premier early-access feature.",
+        "Creative Sliders: Style Influence toward Strong, Weirdness near the middle (inferred advice)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Lyric layout to try",
+      "paragraphs": [
+        "Write your own words about your own silly subject. Put labels in square brackets on their own lines (common practice, not confirmed in official help; inferred). Suno may not follow the plan exactly (inferred)."
+      ],
+      "bullets": [
+        "For the list hook, pick one noun and give it many different descriptions, four or five per line.",
+        "Open verse lines with doubled sound words you invent."
+      ],
+      "table": {
+        "head": [
+          "Order",
+          "Label",
+          "What goes there"
+        ],
+        "rows": [
+          [
+            "1",
+            "[Instrumental Intro]",
+            "No words. Beat, then bass, then riff."
+          ],
+          [
+            "2",
+            "[Verse 1]",
+            "8 short lines with doubled sound words. End on a refrain."
+          ],
+          [
+            "3",
+            "[Chant]",
+            "4 packed lines listing kinds of one thing."
+          ],
+          [
+            "4",
+            "[Instrumental Break]",
+            "No words."
+          ],
+          [
+            "5",
+            "[Verse 2]",
+            "8 lines in the same shape, reusing the refrain."
+          ],
+          [
+            "6",
+            "[Bridge]",
+            "4 calmer, dreamy lines."
+          ],
+          [
+            "7",
+            "[Shout]",
+            "4 parallel lines, each opening with one English shout."
+          ],
+          [
+            "8",
+            "[Chant]",
+            "A new list in the same shape."
+          ],
+          [
+            "9",
+            "[Outro]",
+            "No words. Riff fades out."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Measure it yourself",
+      "paragraphs": [
+        "The speed, key and timings above are unknown or unchecked. You can get measured values from your own bought copy."
+      ],
+      "bullets": [
+        "1. Buy the download of the album on BOOTH (1,000 yen when checked): https://booth.pm/ja/items/95101",
+        "2. Put the うさぎ大爆発 audio file in the folder songs/studies/references/.",
+        "3. Ask omp to run the analysis on it. Ask for tempo, key, chords and section timings.",
+        "Keep the file private. It is for your own study."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Background: the album",
       "paragraphs": [
         "Each row names its source. \"Official page\" means the circle's own album page."
       ],
@@ -99,7 +369,7 @@
       }
     },
     {
-      "heading": "Track by track",
+      "heading": "Background: all eight tracks",
       "paragraphs": [
         "BPM means beats per minute. It is the speed of the song. A \"key\" is the set of notes a song is built around, named after its home note. \"Major\" tends to sound bright. \"Minor\" tends to sound darker.",
         "The vocalist, original theme and length columns come from the circle's page and the Touhou doujin CD wiki. The BPM and key columns come from SongBPM, which says its data is provided by Spotify. They are computer guesses, not checked by ear. Key detection in particular is often wrong.",
@@ -196,7 +466,7 @@
       }
     },
     {
-      "heading": "History and eras",
+      "heading": "Background: history and eras",
       "paragraphs": [
         "Shibayan is one person. He arranges, mixes and masters. \"Mixing\" means balancing the parts of a song. \"Mastering\" is the final polish of the whole track. Guest singers, lyric writers and illustrators join each release. The era names below are my own grouping (inferred). The dates and releases come from the sources."
       ],
@@ -212,7 +482,7 @@
       "table": null
     },
     {
-      "heading": "Older style compared with later work",
+      "heading": "Background: older style compared with later work",
       "paragraphs": [
         "\"Bossa nova\" is a soft Brazilian style with gentle, off-beat rhythm and rich chords. \"Electro\" here means dance music built from synthesizers (electronic instruments) with a hard, steady beat.",
         "A reviewer on Gensokyo Radio says the famous later albums have gentle melodies and soft vocals, while the earlier electronic side is harsher, more electro house. A review in the Touhou Garakuta magazine says the bossa nova albums use mostly real-instrument sounds and feel like cafe music, while the electro albums lean on analog synths (synthesizers that make sound with electronic circuits, or copies of that sound).",
@@ -283,7 +553,7 @@
       }
     },
     {
-      "heading": "Genres",
+      "heading": "Background: genres",
       "paragraphs": [
         "\"Electro house\" is house music (dance music with a kick drum on every beat) with buzzy, aggressive synth bass. \"Nu-disco\" is a modern take on 1970s disco: bouncy bass lines, funky chords, a steady beat. A \"kick\" is the low drum thump."
       ],
@@ -297,9 +567,9 @@
       "table": null
     },
     {
-      "heading": "Tempo, key and chords",
+      "heading": "Background: tempo, key and chords across the album and elsewhere",
       "paragraphs": [
-        "Tempo: the estimates for Kokoro Vibration cluster at 126 to 128 BPM, with うさぎ大爆発 slower at 118. If you want one number, use 128 (inferred).",
+        "Tempo: the estimates for the album's other tracks sit between 122 and 130 BPM. うさぎ大爆発 is the slow one at 118.",
         "Key: the estimates mix major and minor, with no clear favorite. Do not treat key as part of the recipe (inferred).",
         "A \"chord\" is several notes played together. A \"chord progression\" is the order of chords. I found no chord chart for any Kokoro Vibration track. So the album's chord habits are unknown.",
         "I did find two user-written charts on U-FRET for other Shibayan songs. Both are bossa-type songs, so they show his softer harmony, not proven electro habits. Roman numerals below count chords from the home note: I is the home chord, ii is the chord on the second note, and so on. Small letters mean minor. \"maj7\" and \"7\" add a fourth note that makes a chord sound richer."
@@ -314,7 +584,7 @@
       "table": null
     },
     {
-      "heading": "Song structure",
+      "heading": "Background: how another electro track is built",
       "paragraphs": [
         "Words first. A \"verse\" tells the story. A \"chorus\" is the repeated main part. A \"hook\" is the catchiest bit. A \"drop\" is where an electronic track hits full energy. \"Intro\" and \"outro\" are the start and end.",
         "I found no timed structure for any Kokoro Vibration track. The best evidence is a timed breakdown by a Gensokyo Radio writer of a 2012 Shibayan electro track, 我亲爱傀儡, made for another circle. It is 128 BPM. The intro is 75 seconds, then every section is exactly 30 seconds, then the outro is 75 seconds. At 128 BPM, 30 seconds is 16 bars. 75 seconds is 40 bars."
@@ -376,7 +646,7 @@
       }
     },
     {
-      "heading": "Sounds and vocal style",
+      "heading": "Background: sounds and vocal style across his work",
       "paragraphs": [
         "A \"compressor\" is a tool that turns down loud moments. \"Sidechain\" means one sound, usually the kick, controls the compressor on others, so they duck on each beat and seem to pump. A \"saturator\" or \"clipper\" adds grit by pushing the signal too hard. A \"bitcrusher\" makes sound rough and digital."
       ],
@@ -392,22 +662,7 @@
       "table": null
     },
     {
-      "heading": "What makes it hit",
-      "paragraphs": [
-        "Everything in this list is my reading of the sources and data above (inferred). Test it with your own ears."
-      ],
-      "bullets": [
-        "A steady, fast-walking pulse near 128 BPM that you can nod to for a long time (inferred).",
-        "Pumping, gritty synths against a sweet, clear voice. The contrast of tough backing and cute singer is the main flavour (inferred). A Garakuta review of a later electro track praises the same mix of \"cool\" and \"warm\".",
-        "Patience. Long intros and slow layering make the full section feel earned (inferred).",
-        "Loops with small changes. Repeat one idea, then add or remove one layer every 16 bars (inferred).",
-        "A strong melody borrowed from game music, used sparingly (inferred).",
-        "Playful hooks and titles. MyonMyon and うさぎ大爆発 (\"big bunny explosion\") promise fun before you press play (inferred)."
-      ],
-      "table": null
-    },
-    {
-      "heading": "Where to listen and buy",
+      "heading": "Background: where to listen and buy",
       "paragraphs": [
         "Use official sources. Many YouTube uploads of these songs are by other people. The circle's site says streaming versions may leave out some tracks, and that the downloads on MelonbooksDL, DLsite and BOOTH match the CD."
       ],
@@ -419,102 +674,17 @@
         "Bandcamp: I found no official ShibayanRecords page I could confirm."
       ],
       "table": null
-    },
-    {
-      "heading": "Suno: Style box text",
-      "paragraphs": [
-        "\"Suno\" makes songs from a text description (the Style box) and your lyrics. Use Custom mode to type your own lyrics. Suno says songs may not generate if the text includes well-known artists or people, or copyrighted or trademarked terms. So leave out the circle name, the producer name, and also the word \"Touhou\" (the last point is inferred from the trademark rule).",
-        "The boxes below are untested suggestions (inferred) built from the traits above. Generate several takes. Change one thing at a time."
-      ],
-      "bullets": [
-        "Main recipe (buzzy vocal electro): 2010 Japanese doujin electro house with nu-disco groove, 128 BPM, four-on-the-floor kick, strong sidechain pumping, buzzy analog synth bass, bright saw lead, funky chord stabs, cute clear female vocal in Japanese sitting level with the synths, catchy repeating hook, long DJ-style intro and outro",
-        "Darker and hypnotic: hard electro house, 128 BPM, B minor, relentless kick, distorted noisy synth riff, rolling bass, cool airy female vocal, sparse verses, instrumental breaks, slow layered build, night-drive mood",
-        "Cute and bouncy: playful nu-disco electro pop, 118 BPM, major key, rubbery slap bass, squelchy synth, handclaps, sugary energetic female vocal, chanted silly hook, big instrumental drop",
-        "Sweeter chords: electro house with jazzy maj7 chords, electric piano, borrowed minor chord lift, half-step passing chords, 124 BPM, soft female vocal, warm analog synth lead, pumping sidechain",
-        "Exclude box ideas: male vocals, rock guitar, trap drums, dubstep wobble, orchestra. Suno describes Exclude as a Pro and Premier early-access feature under Advanced Options.",
-        "\"Four-on-the-floor\" means a kick on every beat. \"Stabs\" are short, sharp chords. A \"saw\" lead is a bright, buzzy synth wave.",
-        "Creative Sliders: keep Style Influence toward Strong so it sticks to your text. Keep Weirdness near the middle, which Suno calls normal (the settings advice is inferred)."
-      ],
-      "table": null
-    },
-    {
-      "heading": "Suno: lyric structure",
-      "paragraphs": [
-        "Put section labels in square brackets on their own lines in the lyrics box. Suno's glossary defines words such as Intro, Verse, Pre-Chorus, Chorus, Break, Drop and Outro. Using them as bracket labels is common practice that I did not confirm in official help (inferred). Suno may not follow bar counts or exact timing (inferred).",
-        "Lyric advice (inferred): write in one character's voice. Keep lines short. Give the chorus one short repeatable word or phrase, ideally the title. Use mostly one language with a few words of another for colour. Leave whole sections without words so the synths can lead."
-      ],
-      "bullets": [
-        "If the take is too short, add more instrumental sections, or extend the song.",
-        "If the voice is too far in front, add \"vocal blended into the synths\" to the Style box.",
-        "If it sounds like modern festival EDM, add \"2010 Japanese club sound, groovy, mid-tempo\" and remove words like \"epic\"."
-      ],
-      "table": {
-        "head": [
-          "Order",
-          "Label",
-          "What goes there"
-        ],
-        "rows": [
-          [
-            "1",
-            "[Instrumental Intro]",
-            "No words. Kick and filtered synth, adding layers."
-          ],
-          [
-            "2",
-            "[Verse 1]",
-            "4 short lines. Set the scene and the character."
-          ],
-          [
-            "3",
-            "[Pre-Chorus]",
-            "2 lines that climb toward the hook."
-          ],
-          [
-            "4",
-            "[Chorus]",
-            "4 lines. Repeat the hook phrase at least twice."
-          ],
-          [
-            "5",
-            "[Instrumental Drop]",
-            "No words. Synth riff is the star."
-          ],
-          [
-            "6",
-            "[Verse 2]",
-            "4 new lines. Something changes."
-          ],
-          [
-            "7",
-            "[Pre-Chorus]",
-            "Same as before."
-          ],
-          [
-            "8",
-            "[Chorus]",
-            "Same as before."
-          ],
-          [
-            "9",
-            "[Break]",
-            "2 whispered or chanted lines over little or no drums."
-          ],
-          [
-            "10",
-            "[Final Chorus]",
-            "Chorus again, fullest sound."
-          ],
-          [
-            "11",
-            "[Outro]",
-            "No words. Remove layers until the beat ends."
-          ]
-        ]
-      }
     }
   ],
   "links": [
+    {
+      "label": "TouhouDB data: うさぎ大爆発 lyric layout (contains full lyrics)",
+      "url": "https://touhoudb.com/api/songs/16495?fields=Lyrics,Tags,Artists"
+    },
+    {
+      "label": "TouhouDB data: listener comments on うさぎ大爆発",
+      "url": "https://touhoudb.com/api/songs/16495/comments"
+    },
     {
       "label": "Official album page (tracklist, credits, date)",
       "url": "http://shibayan.info/stal1002/"
@@ -705,10 +875,13 @@
     }
   ],
   "open_questions": [
-    "Which song do you mean by \"Kokoro Vibration\"? It is an album title. Name a track and the advice can be narrowed.",
-    "Chord progressions for all Kokoro Vibration tracks: unknown. No chart found.",
-    "Timed section structure for all Kokoro Vibration tracks: unknown. Listen with a timer and write down where parts change.",
-    "BPM and key for all tracks are unverified software estimates from one source. Check by tapping the tempo and finding the home note yourself.",
+    "うさぎ大爆発: BPM 118 and key G♯/A♭ major are unverified software estimates from one source.",
+    "うさぎ大爆発: chord progression is unknown. No chart was found; the ChordWiki search page could not be opened.",
+    "うさぎ大爆発: section timings and instrumental breaks are unknown. The section labels come from the printed lyric layout.",
+    "うさぎ大爆発: exact sounds, effects and vocal delivery are unconfirmed. No review of this track's sound was found.",
+    "Chord progressions for the other Kokoro Vibration tracks: unknown. No chart found.",
+    "Timed section structure for the other Kokoro Vibration tracks: unknown. Listen with a timer and write down where parts change.",
+    "BPM and key for the other tracks are unverified software estimates from one source. Check by tapping the tempo and finding the home note yourself.",
     "Which synths and effects were used on the 2010 album: unknown. The only tool list found is from 2015.",
     "Vocal range and vocal effects on each track: unknown. No source measured them.",
     "Whether the two chord charts are accurate is unchecked. Sources also disagree on who composed fuwafuwa*pocapoca: U-FRET names AbsoЯute Zero, TouhouDB links it to a ZUN theme.",
