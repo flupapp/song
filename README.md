@@ -31,9 +31,10 @@ You need [Bun](https://bun.sh/), a libSQL/Turso database with its URL and authen
    BETTER_AUTH_SECRET=your-generated-secret
    SPOTIFY_CLIENT_ID=your-spotify-client-id
    SPOTIFY_CLIENT_SECRET=your-spotify-client-secret
+   ALLOWED_EMAIL=your-spotify-account-email
    ```
 
-   Use a strong random value for `BETTER_AUTH_SECRET`. For Spotify sign-in, register `http://localhost:5173/api/auth/callback/spotify` as a redirect URI in your Spotify app. Spotify may have its own restrictions on redirect URIs and account access.
+   Use a strong random value for `BETTER_AUTH_SECRET`. Set `ALLOWED_EMAIL` to the email address of the Spotify account that owns this deployment before deploying. Without it, new signups are rejected and public Spotify access and API-key requests cannot resolve an owner. If more than one Spotify account is linked to that user, owner resolution also fails closed. For Spotify sign-in, register `http://localhost:5173/api/auth/callback/spotify` as a redirect URI in your Spotify app. Spotify may have its own restrictions on redirect URIs and account access.
 
 3. Create the schema for a **new** database, then start the app:
 
