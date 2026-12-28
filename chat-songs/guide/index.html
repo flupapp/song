@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a Suno song is built</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <p id="facts"></p>
+  <nav class="pages"><a href="../dashboard.html">Make a song</a><a href="index.html" aria-current="page">Song anatomy</a><a href="../analysis/index.html">Analysis</a><a href="../topics/index.html">Chat topics</a><a href="../training/index.html">Training</a><a href="../studies/index.html">Studies</a><a href="../catalog/index.html">Catalogs</a></nav>
+</header>
+
+<div class="deck">
+  <div class="transport">
+    <button type="button" id="play">Play</button>
+    <span id="clock">0:00</span>
+    <span>Hearing: <b id="hearing">full mix</b></span>
+    <button type="button" id="full" hidden>Back to full mix</button>
+  </div>
+  <div id="stage">
+    <canvas id="wave" role="img" aria-label="Waveform of the song. Click to jump."></canvas>
+    <div id="overlay"></div>
+    <div id="head"></div>
+  </div>
+  <p id="now" aria-live="off"></p>
+  <nav id="tabs" role="tablist"></nav>
+</div>
+
+<main id="panel"></main>
+<audio id="audio" preload="auto"></audio>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

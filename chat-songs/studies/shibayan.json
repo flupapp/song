@@ -1,0 +1,718 @@
+{
+  "title": "Case study: ShibayanRecords and Kokoro Vibration",
+  "summary": "ShibayanRecords is a one-person Japanese circle (producer Shibayan) that remakes music from the Touhou games. Kokoro Vibration (30 December 2010) is an 8-track electro album, not one song. Its tracks are long, sit near 118 to 130 BPM by software estimate, and pair gritty synths with clear female vocals. Later work is mostly soft bossa nova. Chords and section timings for this album were not found. The page ends with Suno style text and a lyric layout to try.",
+  "sections": [
+    {
+      "heading": "Read this first: \"Kokoro Vibration\" is an album",
+      "paragraphs": [
+        "Kokoro Vibration (Japanese: ココロバイブレーション, read \"kokoro baiburēshon\") is an 8-track album, not a single song. I found no track with that name on it, and a title search on the TouhouDB song database returned no song with that name.",
+        "So this page studies the whole album. If you have one song in mind, the most likely one is うさぎ大爆発 (Usagi Dai Bakuhatsu, \"Big Bunny Boom\"). It is the most watched track from this album on the official YouTube channel (about 492,000 views when checked) (the choice is inferred).",
+        "Words used here. A \"doujin circle\" is a small self-publishing group in Japan, often one person. \"Touhou\" is a series of shooting games by a creator called ZUN. A \"Touhou arrange\" is a new version of a melody from those games. An \"original theme\" is that game melody. \"Comiket\" is a large Japanese self-publishing fair where circles sell new discs."
+      ],
+      "bullets": [],
+      "table": null
+    },
+    {
+      "heading": "Album facts",
+      "paragraphs": [
+        "Each row names its source. \"Official page\" means the circle's own album page."
+      ],
+      "bullets": [],
+      "table": {
+        "head": [
+          "Fact",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Exact title",
+            "ココロバイブレーション (also written Kokoro vibration)",
+            "Official page; TouhouDB"
+          ],
+          [
+            "Type",
+            "Full album, 8 tracks: 6 with vocals, 2 instrumental",
+            "Official page"
+          ],
+          [
+            "Release date",
+            "30 December 2010, at Comiket 79",
+            "Official page; TouhouDB"
+          ],
+          [
+            "Catalog number",
+            "STAL-1002",
+            "TouhouDB"
+          ],
+          [
+            "Total length",
+            "53:03",
+            "TouhouDB"
+          ],
+          [
+            "Circle / producer",
+            "ShibayanRecords / Shibayan (arranging, mixing, mastering)",
+            "Official page"
+          ],
+          [
+            "Vocalists",
+            "3L, 深水チエ (Fukami Chie), yana (also known as やなぎなぎ, Yanagi Nagi), 坂上なち (Sakaue Nachi), ℃iel",
+            "Official page; NamuWiki for the yana name"
+          ],
+          [
+            "Lyricists",
+            "深水チエ, やまざきさやか, MAYA, Shibayan",
+            "Official page"
+          ],
+          [
+            "Source material",
+            "Original music by ZUN",
+            "Official page"
+          ],
+          [
+            "Genre",
+            "\"All electro\" (official wording); TouhouDB tags all 8 tracks electro, 3 nu-disco, 2 electro house",
+            "Official page; TouhouDB"
+          ],
+          [
+            "Tempo",
+            "Varies by track, 118 to 130 BPM (software estimate)",
+            "SongBPM"
+          ],
+          [
+            "Key",
+            "Varies by track (software estimate, see next table)",
+            "SongBPM"
+          ],
+          [
+            "Chord progressions",
+            "unknown",
+            "unknown"
+          ],
+          [
+            "Section-by-section structure",
+            "unknown",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Track by track",
+      "paragraphs": [
+        "BPM means beats per minute. It is the speed of the song. A \"key\" is the set of notes a song is built around, named after its home note. \"Major\" tends to sound bright. \"Minor\" tends to sound darker.",
+        "The vocalist, original theme and length columns come from the circle's page and the Touhou doujin CD wiki. The BPM and key columns come from SongBPM, which says its data is provided by Spotify. They are computer guesses, not checked by ear. Key detection in particular is often wrong.",
+        "The text in brackets is the Japanese name of the Touhou game the theme comes from."
+      ],
+      "bullets": [
+        "The lengths are long for pop. Every track except WAP-WA runs more than 5 minutes.",
+        "All eight are estimated at 4 beats per bar. A \"bar\" is one group of beats that you count: 1-2-3-4."
+      ],
+      "table": {
+        "head": [
+          "#",
+          "Track",
+          "Vocal",
+          "Original theme (game)",
+          "Length",
+          "BPM (est.)",
+          "Key (est.)"
+        ],
+        "rows": [
+          [
+            "1",
+            "WAP-WA",
+            "instrumental",
+            "神々が恋した幻想郷 (東方風神録)",
+            "3:52",
+            "126",
+            "F major"
+          ],
+          [
+            "2",
+            "秋扇",
+            "℃iel",
+            "フォールオブフォール ～ 秋めく滝 (東方風神録)",
+            "6:52",
+            "122",
+            "F minor"
+          ],
+          [
+            "3",
+            "荊の城",
+            "深水チエ",
+            "今昔幻想郷 ～ Flower Land (東方花映塚)",
+            "7:22",
+            "127",
+            "B major"
+          ],
+          [
+            "4",
+            "MyonMyonMyonMyonMyon!",
+            "3L",
+            "東方妖々夢 ～ Ancient Temple (東方妖々夢)",
+            "8:22",
+            "130",
+            "C♯/D♭ minor"
+          ],
+          [
+            "5",
+            "花のいろは",
+            "yana",
+            "彼岸帰航 ～ Riverside View (東方花映塚)",
+            "7:53",
+            "127",
+            "A♯/B♭ minor"
+          ],
+          [
+            "6",
+            "月齢11.3のキャンドルマジック",
+            "3L",
+            "ラクトガール ～ 少女密室 (東方紅魔郷)",
+            "6:34",
+            "128",
+            "B minor"
+          ],
+          [
+            "7",
+            "ホシノナミダ",
+            "instrumental",
+            "少女が見た日本の原風景 (東方風神録)",
+            "5:40",
+            "126",
+            "A♯/B♭ major"
+          ],
+          [
+            "8",
+            "うさぎ大爆発",
+            "坂上なち",
+            "狂気の瞳 ～ Invisible Full Moon (東方永夜抄)",
+            "6:29",
+            "118",
+            "G♯/A♭ major"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "History and eras",
+      "paragraphs": [
+        "Shibayan is one person. He arranges, mixes and masters. \"Mixing\" means balancing the parts of a song. \"Mastering\" is the final polish of the whole track. Guest singers, lyric writers and illustrators join each release. The era names below are my own grouping (inferred). The dates and releases come from the sources."
+      ],
+      "bullets": [
+        "2003 to 2005: guest work. The oldest entry on the official works list is from March 2003. The first ShibayanRecords disc listed there is The disappearling planet (spelled that way on the list), August 2005, 7 tracks.",
+        "2008: Vocaloid songs (songs sung by voice software such as Miku) and the first Touhou album, Assortment of sense. The official page calls its style mixed, with a lot of techno. It is mostly instrumental.",
+        "2009 to 2011, the period this study focuses on: Crystal Stone, キセキ☆インパルス, オトメキュート, Kokoro Vibration (December 2010) and ムソウマテリアライズ. The MyonMyon series of remakes of one theme starts here.",
+        "2012 to 2014: two lines run side by side. TOHO BOSSA NOVA starts in May 2012. Electro albums continue: Mágico Catástrofe, RETRO FUTURE GIRLS, disco metric, Adrastea.",
+        "2015 to 2019: more bossa nova. Fewer electro releases: Sedecim, the remix album Solar, and Broad Border (2019), which collects guest tracks made for other circles. A \"remix\" is a reworked version of an existing track.",
+        "2020 to 2026: the circle's own new albums are mainly one TOHO BOSSA NOVA volume each spring, up to volume 15 in May 2026.",
+        "He also masters many discs for other circles, according to the official works list."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Older style compared with later work",
+      "paragraphs": [
+        "\"Bossa nova\" is a soft Brazilian style with gentle, off-beat rhythm and rich chords. \"Electro\" here means dance music built from synthesizers (electronic instruments) with a hard, steady beat.",
+        "A reviewer on Gensokyo Radio says the famous later albums have gentle melodies and soft vocals, while the earlier electronic side is harsher, more electro house. A review in the Touhou Garakuta magazine says the bossa nova albums use mostly real-instrument sounds and feel like cafe music, while the electro albums lean on analog synths (synthesizers that make sound with electronic circuits, or copies of that sound).",
+        "The numbers below were calculated for these notes from TouhouDB track lengths and SongBPM tempo estimates. Not every track had a tempo match."
+      ],
+      "bullets": [
+        "Older electro tempos sit close together, around 118 to 134 BPM on these albums. Bossa nova tempos spread widely, from about 80 to about 195 BPM. Some of that spread may be software counting double or half speed (inferred).",
+        "Older electro tracks are much longer than bossa nova tracks.",
+        "NamuWiki, a user-written wiki, says the early electronic albums were mostly arranged by Shibayan himself, while the bossa nova series uses many arrangers. So later albums are less purely his sound."
+      ],
+      "table": {
+        "head": [
+          "Album",
+          "Line",
+          "Average track length",
+          "Tempo estimates"
+        ],
+        "rows": [
+          [
+            "キセキ☆インパルス (2009)",
+            "electro",
+            "4:56",
+            "124–134"
+          ],
+          [
+            "Kokoro Vibration (2010)",
+            "electro",
+            "6:37",
+            "118–130"
+          ],
+          [
+            "ムソウマテリアライズ (2011)",
+            "electro",
+            "6:06",
+            "125–128"
+          ],
+          [
+            "TOHO BOSSA NOVA (2012)",
+            "bossa nova",
+            "3:36",
+            "82–172"
+          ],
+          [
+            "Mágico Catástrofe (2012)",
+            "electro",
+            "8:03",
+            "118–134"
+          ],
+          [
+            "RETRO FUTURE GIRLS (2013)",
+            "electro",
+            "7:25",
+            "125–128"
+          ],
+          [
+            "TOHO BOSSA NOVA 2 (2013)",
+            "bossa nova",
+            "4:08",
+            "80–194"
+          ],
+          [
+            "TOHO BOSSA NOVA 3 (2014)",
+            "bossa nova",
+            "3:22",
+            "90–196"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Genres",
+      "paragraphs": [
+        "\"Electro house\" is house music (dance music with a kick drum on every beat) with buzzy, aggressive synth bass. \"Nu-disco\" is a modern take on 1970s disco: bouncy bass lines, funky chords, a steady beat. A \"kick\" is the low drum thump."
+      ],
+      "bullets": [
+        "Sources name the older sound as electro, electro house and nu-disco.",
+        "Shibayan's own profile lists his favorite genres: French Electro, Nu-Disco, Psytrance, Heavy Metal, Techno and Classic. Psytrance is a fast, rolling, hypnotic dance style.",
+        "His listed favorite artists include Daft Punk, Justice, Mr. Oizo, Wolfgang Gartner and Zedd (electro), Earth, Wind & Fire and T-Square (funk and jazz fusion), and Dream Theater and Rhapsody (metal).",
+        "A Garakuta review of the 2019 compilation praises slap bass with electric piano on one funk track. Slap bass is a percussive, popping bass guitar style.",
+        "The funk, disco and French electro mix is a good summary of the older flavour (inferred)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Tempo, key and chords",
+      "paragraphs": [
+        "Tempo: the estimates for Kokoro Vibration cluster at 126 to 128 BPM, with うさぎ大爆発 slower at 118. If you want one number, use 128 (inferred).",
+        "Key: the estimates mix major and minor, with no clear favorite. Do not treat key as part of the recipe (inferred).",
+        "A \"chord\" is several notes played together. A \"chord progression\" is the order of chords. I found no chord chart for any Kokoro Vibration track. So the album's chord habits are unknown.",
+        "I did find two user-written charts on U-FRET for other Shibayan songs. Both are bossa-type songs, so they show his softer harmony, not proven electro habits. Roman numerals below count chords from the home note: I is the home chord, ii is the chord on the second note, and so on. Small letters mean minor. \"maj7\" and \"7\" add a fourth note that makes a chord sound richer."
+      ],
+      "bullets": [
+        "fuwafuwa*pocapoca (2010, tagged bossa nova), home key E♭. The verse-like loop swings between E♭maj7 and Fm7/B♭ (Fm7 with a B♭ bass note). That is home, then a floating chord that wants to return.",
+        "Same song, lead-in: A♭maj7, A♭m, Gm7, C. That is IV, then the same chord turned minor, then iii, then a bright VI. The minor iv is a \"borrowed chord\", taken from the minor key. It gives a sweet ache.",
+        "Same song, chorus: E♭maj7, Fm, Gm, Cm, A♭m, D♭, E♭maj7, B♭7. That is I, ii, iii, vi (walking upward), then iv, ♭VII, I, V7 (a detour outside the key and back home).",
+        "タイニーリトル・アジアンタム (2013), one loop for the whole song: Cmaj7, Bm7, D♯dim, Em7, D♯m7, Dm7, G7. The end slides down in half steps (Em7, D♯m7, Dm7), then G7 pulls back to Cmaj7. A \"half step\" is the smallest step on a piano. \"dim\" is a tense chord used to push toward the next one.",
+        "Habit suggested by these two: rich four-note chords, chromatic (half-step) passing chords, and one repeating loop (inferred, from only two charts)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Song structure",
+      "paragraphs": [
+        "Words first. A \"verse\" tells the story. A \"chorus\" is the repeated main part. A \"hook\" is the catchiest bit. A \"drop\" is where an electronic track hits full energy. \"Intro\" and \"outro\" are the start and end.",
+        "I found no timed structure for any Kokoro Vibration track. The best evidence is a timed breakdown by a Gensokyo Radio writer of a 2012 Shibayan electro track, 我亲爱傀儡, made for another circle. It is 128 BPM. The intro is 75 seconds, then every section is exactly 30 seconds, then the outro is 75 seconds. At 128 BPM, 30 seconds is 16 bars. 75 seconds is 40 bars."
+      ],
+      "bullets": [
+        "The body alternates sung verses and instrumental breaks of equal length, then stacks verses toward the end.",
+        "A Garakuta reviewer says his electro tracks are built for DJs: the low end works loud in clubs, and the layout is easy to mix into other tracks.",
+        "NamuWiki describes heavy repetition, a mid-tempo groove and a theme that slowly develops, so long tracks do not feel tiring.",
+        "A reviewer on the doujin CD wiki says tracks 3 (荊の城) and 6 (月齢11.3のキャンドルマジック) develop well, where electro often gets monotonous."
+      ],
+      "table": {
+        "head": [
+          "Time",
+          "Section (我亲爱傀儡, 7:00)",
+          "Bars at 128 BPM"
+        ],
+        "rows": [
+          [
+            "0:00–1:15",
+            "Intro",
+            "40"
+          ],
+          [
+            "1:15–1:45",
+            "Verse 1",
+            "16"
+          ],
+          [
+            "1:45–2:15",
+            "Instrumental",
+            "16"
+          ],
+          [
+            "2:15–2:45",
+            "Verse 2",
+            "16"
+          ],
+          [
+            "2:45–3:15",
+            "Instrumental",
+            "16"
+          ],
+          [
+            "3:15–4:15",
+            "Chanted section, running into verse 3",
+            "32"
+          ],
+          [
+            "4:15–5:45",
+            "Verses 4, 5 and 6",
+            "48"
+          ],
+          [
+            "5:45–7:00",
+            "Outro",
+            "40"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sounds and vocal style",
+      "paragraphs": [
+        "A \"compressor\" is a tool that turns down loud moments. \"Sidechain\" means one sound, usually the kick, controls the compressor on others, so they duck on each beat and seem to pump. A \"saturator\" or \"clipper\" adds grit by pushing the signal too hard. A \"bitcrusher\" makes sound rough and digital."
+      ],
+      "bullets": [
+        "Analog-style synths lead the electro albums (Garakuta).",
+        "Buzzy, gritty electro tone: a buyer's review on the doujin CD wiki calls it \"buri-buri\" electro, a Japanese sound word for fat buzzing synths.",
+        "Shibayan's 2015 list of usual mixing tools includes a compressor used for sidechain, a saturator, a clipper and a bitcrusher. This is five years after the album, so it shows his habits, not this album's exact chain.",
+        "Vocals are female. A Garakuta reviewer calls the singers cute-voiced and skilled, and easy to listen to.",
+        "A fan essay says the voice sits in the mix like one more instrument. The Gensokyo Radio writer says that on 我亲爱傀儡 the singing is almost level with the lead synths.",
+        "Lyrics on the 2012 example are sung from a game character's point of view, mostly Japanese with a little English and a Chinese chant.",
+        "The original game melody is often well hidden. A TouhouDB commenter says it is only faintly audible in the background of うさぎ大爆発 at some moments."
+      ],
+      "table": null
+    },
+    {
+      "heading": "What makes it hit",
+      "paragraphs": [
+        "Everything in this list is my reading of the sources and data above (inferred). Test it with your own ears."
+      ],
+      "bullets": [
+        "A steady, fast-walking pulse near 128 BPM that you can nod to for a long time (inferred).",
+        "Pumping, gritty synths against a sweet, clear voice. The contrast of tough backing and cute singer is the main flavour (inferred). A Garakuta review of a later electro track praises the same mix of \"cool\" and \"warm\".",
+        "Patience. Long intros and slow layering make the full section feel earned (inferred).",
+        "Loops with small changes. Repeat one idea, then add or remove one layer every 16 bars (inferred).",
+        "A strong melody borrowed from game music, used sparingly (inferred).",
+        "Playful hooks and titles. MyonMyon and うさぎ大爆発 (\"big bunny explosion\") promise fun before you press play (inferred)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Where to listen and buy",
+      "paragraphs": [
+        "Use official sources. Many YouTube uploads of these songs are by other people. The circle's site says streaming versions may leave out some tracks, and that the downloads on MelonbooksDL, DLsite and BOOTH match the CD."
+      ],
+      "bullets": [
+        "Official site: shibayan.info.",
+        "Spotify: the album and artist pages are linked below.",
+        "YouTube (official channel): an album preview (\"XFD\", a crossfade demo that plays short clips back to back), うさぎ大爆発 and ホシノナミダ.",
+        "Buy the download: BOOTH (1,000 yen when checked) or DLsite. Apple Music also has the album.",
+        "Bandcamp: I found no official ShibayanRecords page I could confirm."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Suno: Style box text",
+      "paragraphs": [
+        "\"Suno\" makes songs from a text description (the Style box) and your lyrics. Use Custom mode to type your own lyrics. Suno says songs may not generate if the text includes well-known artists or people, or copyrighted or trademarked terms. So leave out the circle name, the producer name, and also the word \"Touhou\" (the last point is inferred from the trademark rule).",
+        "The boxes below are untested suggestions (inferred) built from the traits above. Generate several takes. Change one thing at a time."
+      ],
+      "bullets": [
+        "Main recipe (buzzy vocal electro): 2010 Japanese doujin electro house with nu-disco groove, 128 BPM, four-on-the-floor kick, strong sidechain pumping, buzzy analog synth bass, bright saw lead, funky chord stabs, cute clear female vocal in Japanese sitting level with the synths, catchy repeating hook, long DJ-style intro and outro",
+        "Darker and hypnotic: hard electro house, 128 BPM, B minor, relentless kick, distorted noisy synth riff, rolling bass, cool airy female vocal, sparse verses, instrumental breaks, slow layered build, night-drive mood",
+        "Cute and bouncy: playful nu-disco electro pop, 118 BPM, major key, rubbery slap bass, squelchy synth, handclaps, sugary energetic female vocal, chanted silly hook, big instrumental drop",
+        "Sweeter chords: electro house with jazzy maj7 chords, electric piano, borrowed minor chord lift, half-step passing chords, 124 BPM, soft female vocal, warm analog synth lead, pumping sidechain",
+        "Exclude box ideas: male vocals, rock guitar, trap drums, dubstep wobble, orchestra. Suno describes Exclude as a Pro and Premier early-access feature under Advanced Options.",
+        "\"Four-on-the-floor\" means a kick on every beat. \"Stabs\" are short, sharp chords. A \"saw\" lead is a bright, buzzy synth wave.",
+        "Creative Sliders: keep Style Influence toward Strong so it sticks to your text. Keep Weirdness near the middle, which Suno calls normal (the settings advice is inferred)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Suno: lyric structure",
+      "paragraphs": [
+        "Put section labels in square brackets on their own lines in the lyrics box. Suno's glossary defines words such as Intro, Verse, Pre-Chorus, Chorus, Break, Drop and Outro. Using them as bracket labels is common practice that I did not confirm in official help (inferred). Suno may not follow bar counts or exact timing (inferred).",
+        "Lyric advice (inferred): write in one character's voice. Keep lines short. Give the chorus one short repeatable word or phrase, ideally the title. Use mostly one language with a few words of another for colour. Leave whole sections without words so the synths can lead."
+      ],
+      "bullets": [
+        "If the take is too short, add more instrumental sections, or extend the song.",
+        "If the voice is too far in front, add \"vocal blended into the synths\" to the Style box.",
+        "If it sounds like modern festival EDM, add \"2010 Japanese club sound, groovy, mid-tempo\" and remove words like \"epic\"."
+      ],
+      "table": {
+        "head": [
+          "Order",
+          "Label",
+          "What goes there"
+        ],
+        "rows": [
+          [
+            "1",
+            "[Instrumental Intro]",
+            "No words. Kick and filtered synth, adding layers."
+          ],
+          [
+            "2",
+            "[Verse 1]",
+            "4 short lines. Set the scene and the character."
+          ],
+          [
+            "3",
+            "[Pre-Chorus]",
+            "2 lines that climb toward the hook."
+          ],
+          [
+            "4",
+            "[Chorus]",
+            "4 lines. Repeat the hook phrase at least twice."
+          ],
+          [
+            "5",
+            "[Instrumental Drop]",
+            "No words. Synth riff is the star."
+          ],
+          [
+            "6",
+            "[Verse 2]",
+            "4 new lines. Something changes."
+          ],
+          [
+            "7",
+            "[Pre-Chorus]",
+            "Same as before."
+          ],
+          [
+            "8",
+            "[Chorus]",
+            "Same as before."
+          ],
+          [
+            "9",
+            "[Break]",
+            "2 whispered or chanted lines over little or no drums."
+          ],
+          [
+            "10",
+            "[Final Chorus]",
+            "Chorus again, fullest sound."
+          ],
+          [
+            "11",
+            "[Outro]",
+            "No words. Remove layers until the beat ends."
+          ]
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "Official album page (tracklist, credits, date)",
+      "url": "http://shibayan.info/stal1002/"
+    },
+    {
+      "label": "Official site",
+      "url": "https://shibayan.info/"
+    },
+    {
+      "label": "Official profile (favorite genres and artists)",
+      "url": "https://shibayan.info/prof.html"
+    },
+    {
+      "label": "Official works list (dates back to 2003)",
+      "url": "https://shibayan.info/cd.html"
+    },
+    {
+      "label": "Official music page (early releases)",
+      "url": "https://shibayan.info/music.html"
+    },
+    {
+      "label": "Official page: Assortment of sense",
+      "url": "http://shibayan.info/stal0801/"
+    },
+    {
+      "label": "Official page: TOHO BOSSA NOVA",
+      "url": "http://shibayan.info/stal1201/"
+    },
+    {
+      "label": "Shibayan's list of usual mixing plugins (2015)",
+      "url": "https://shibayan.info/colums/20151219.html"
+    },
+    {
+      "label": "YouTube official channel (view counts)",
+      "url": "https://www.youtube.com/@ShibayanRecords"
+    },
+    {
+      "label": "Listen: album preview XFD (official YouTube)",
+      "url": "https://www.youtube.com/watch?v=tuhV_0uL0p8"
+    },
+    {
+      "label": "Listen: うさぎ大爆発 (official YouTube)",
+      "url": "https://www.youtube.com/watch?v=W8UL2O0b2Qc"
+    },
+    {
+      "label": "Listen: ホシノナミダ (official YouTube)",
+      "url": "https://www.youtube.com/watch?v=6yLVLYOCjiU"
+    },
+    {
+      "label": "Listen: album on Spotify",
+      "url": "https://open.spotify.com/album/1ByiXrVz2tLbjs0Lk4pyGo"
+    },
+    {
+      "label": "Spotify artist page (linked from the official site)",
+      "url": "https://open.spotify.com/artist/0h8tSYXnFjmrLdUSGOKNSX"
+    },
+    {
+      "label": "Listen: album preview on SoundCloud",
+      "url": "https://soundcloud.com/shibayan/kokorovibration"
+    },
+    {
+      "label": "All streaming services (official smart link)",
+      "url": "https://lnk.to/4580547323436"
+    },
+    {
+      "label": "Listen: Apple Music album",
+      "url": "https://music.apple.com/jp/album/kokoro-vibration/1490984506"
+    },
+    {
+      "label": "Buy: download on BOOTH",
+      "url": "https://booth.pm/ja/items/95101"
+    },
+    {
+      "label": "Buy: DLsite (linked from the official album page)",
+      "url": "https://www.dlsite.com/home/work/=/product_id/RJ259531.html"
+    },
+    {
+      "label": "TouhouDB: album",
+      "url": "https://touhoudb.com/Al/3893"
+    },
+    {
+      "label": "TouhouDB: うさぎ大爆発 (tags and listener comments)",
+      "url": "https://touhoudb.com/S/16495"
+    },
+    {
+      "label": "TouhouDB data: circle album list",
+      "url": "https://touhoudb.com/api/albums?artistId%5B%5D=1004&maxResults=100&sort=ReleaseDate"
+    },
+    {
+      "label": "TouhouDB data: track lengths and tags (change the number for other albums)",
+      "url": "https://touhoudb.com/api/albums/3893?fields=Tracks,Tags&songFields=Tags"
+    },
+    {
+      "label": "TouhouDB data: fuwafuwa*pocapoca",
+      "url": "https://touhoudb.com/api/songs/45076?fields=Tags,Artists"
+    },
+    {
+      "label": "Touhou doujin CD wiki: album (originals, games, listener reviews)",
+      "url": "https://w.atwiki.jp/toho/pages/5643.html"
+    },
+    {
+      "label": "NamuWiki: ShibayanRecords",
+      "url": "https://en.namu.wiki/w/Shibayan%20Records"
+    },
+    {
+      "label": "Garakuta magazine: Broad Border review",
+      "url": "https://touhougarakuta.com/music-review/200408/"
+    },
+    {
+      "label": "Garakuta magazine: NOTICED review",
+      "url": "https://touhougarakuta.com/music-review/otohanabi_0310"
+    },
+    {
+      "label": "Gensokyo Radio: timed breakdown of a 2012 electro track",
+      "url": "https://gensokyoradio.net/news/2024/02/ttmr-0013-shibayan-on-a-syrufit-album-my-beloved-puppet/"
+    },
+    {
+      "label": "Fan essay on the circle (Japanese)",
+      "url": "https://note.com/scarlet_3537/n/n77d90457d38d"
+    },
+    {
+      "label": "SongBPM: ShibayanRecords list",
+      "url": "https://songbpm.com/@shibayanrecords"
+    },
+    {
+      "label": "SongBPM estimate: WAP-WA",
+      "url": "https://songbpm.com/@shibayanrecords/wap-wa-rGO4t7cwnR"
+    },
+    {
+      "label": "SongBPM estimate: 秋扇",
+      "url": "https://songbpm.com/@shibayanrecords/qiu-shan-136fFYayaf"
+    },
+    {
+      "label": "SongBPM estimate: 荊の城",
+      "url": "https://songbpm.com/@shibayanrecords/6i2k44gu5zo-gzkzq"
+    },
+    {
+      "label": "SongBPM estimate: 花のいろは",
+      "url": "https://songbpm.com/@shibayanrecords/6iqx44gu44ge44kn44gv-rx7q5"
+    },
+    {
+      "label": "SongBPM estimate: MyonMyonMyonMyonMyon!",
+      "url": "https://songbpm.com/@shibayanrecords/myonmyonmyonmyonmyon-7bblC3q5fq"
+    },
+    {
+      "label": "SongBPM estimate: 月齢11.3のキャンドルマジック",
+      "url": "https://songbpm.com/@shibayanrecords/113-vu7yf"
+    },
+    {
+      "label": "SongBPM estimate: ホシノナミダ",
+      "url": "https://songbpm.com/@shibayanrecords/hosinonamida-xcvjU4K3LR"
+    },
+    {
+      "label": "SongBPM estimate: うさぎ大爆発",
+      "url": "https://songbpm.com/@shibayanrecords/usagida-bao-fa-q-0Ta1h0lH"
+    },
+    {
+      "label": "U-FRET user chord chart: fuwafuwa*pocapoca",
+      "url": "https://www.ufret.jp/song.php?data=148914"
+    },
+    {
+      "label": "U-FRET user chord chart: タイニーリトル・アジアンタム",
+      "url": "https://www.ufret.jp/song.php?data=86601"
+    },
+    {
+      "label": "Suno help: moderation (artist names)",
+      "url": "https://help.suno.com/en/articles/3198209"
+    },
+    {
+      "label": "Suno help: your own lyrics",
+      "url": "https://help.suno.com/en/articles/2415873"
+    },
+    {
+      "label": "Suno help: Exclude",
+      "url": "https://help.suno.com/en/articles/3161921"
+    },
+    {
+      "label": "Suno help: Creative Sliders",
+      "url": "https://help.suno.com/en/articles/6141377"
+    },
+    {
+      "label": "Suno help: music glossary",
+      "url": "https://help.suno.com/en/articles/9010177"
+    },
+    {
+      "label": "TouhouDB data: title search for Kokoro vibration",
+      "url": "https://touhoudb.com/api/songs?query=Kokoro%20vibration&nameMatchMode=Partial"
+    }
+  ],
+  "open_questions": [
+    "Which song do you mean by \"Kokoro Vibration\"? It is an album title. Name a track and the advice can be narrowed.",
+    "Chord progressions for all Kokoro Vibration tracks: unknown. No chart found.",
+    "Timed section structure for all Kokoro Vibration tracks: unknown. Listen with a timer and write down where parts change.",
+    "BPM and key for all tracks are unverified software estimates from one source. Check by tapping the tempo and finding the home note yourself.",
+    "Which synths and effects were used on the 2010 album: unknown. The only tool list found is from 2015.",
+    "Vocal range and vocal effects on each track: unknown. No source measured them.",
+    "Whether the two chord charts are accurate is unchecked. Sources also disagree on who composed fuwafuwa*pocapoca: U-FRET names AbsoЯute Zero, TouhouDB links it to a ZUN theme.",
+    "Official Bandcamp page: none confirmed.",
+    "The Suno style texts have not been tested in Suno."
+  ]
+}

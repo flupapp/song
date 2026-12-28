@@ -1,0 +1,2057 @@
+{
+ "title": "Song shapes: from whole song down to single notes",
+ "sites": [
+  {
+   "name": "Open Music Theory",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "why": "Free university textbook with clear chapters on song form, phrases, drumbeats and syncopation."
+  },
+  {
+   "name": "Ableton Learning Music",
+   "url": "https://learningmusic.ableton.com/",
+   "why": "Best first stop for a beginner: you click beats, basslines and song forms in the browser."
+  },
+  {
+   "name": "The Ethan Hein Blog",
+   "url": "https://www.ethanhein.com/wp/2024/what-is-syncopation",
+   "why": "A music teacher explains syncopation, swing and groove in plain words with pictures."
+  },
+  {
+   "name": "Attack Magazine: Beat Dissected",
+   "url": "https://www.attackmagazine.com/technique/beat-dissected/",
+   "why": "Rebuilds real dance-genre drum grooves grid by grid with audio."
+  },
+  {
+   "name": "NNAud.io Learn",
+   "url": "https://www.nnaud.io/learn/drum-patterns",
+   "why": "Compact step grids for 25 grooves plus bar-by-bar song templates."
+  },
+  {
+   "name": "EDMProd",
+   "url": "https://www.edmprod.com/ultimate-guide-build-ups",
+   "why": "Practical guides to builds, drops and turning a loop into a full track."
+  },
+  {
+   "name": "Berklee Online Take Note",
+   "url": "https://online.berklee.edu/takenote/prosody-in-music-and-songwriting",
+   "why": "Songwriting teachers on rhyme, line length and making words fit the music."
+  },
+  {
+   "name": "Sound On Sound",
+   "url": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics",
+   "why": "Long-running studio magazine with deep interviews and lyric and arrangement technique."
+  },
+  {
+   "name": "Piano Roll Theory",
+   "url": "https://pianorolltheory.com/lessons/song-structure-arrangement",
+   "why": "Short interactive lessons on arrangement energy and bass lines, shown on a piano roll."
+  },
+  {
+   "name": "Suno Help: Music Glossary",
+   "url": "https://help.suno.com/en/articles/9010177",
+   "why": "Suno's own list of musical words to try in prompts, including structure terms."
+  }
+ ],
+ "columns": [
+  "name",
+  "group",
+  "subgroup",
+  "pattern",
+  "what",
+  "when",
+  "suno",
+  "source"
+ ],
+ "items": [
+  {
+   "name": "Club mix (two drops)",
+   "group": "1 Song",
+   "subgroup": "Club and energy forms",
+   "pattern": "Intro Breakdown Build Drop Breakdown Build Drop Outro",
+   "what": "Long drum-only ends surround two build-and-drop peaks.",
+   "when": "Patient tension, then release, twice.",
+   "suno": "Lyrics headers: [Intro] [Breakdown] [Build] [Drop] [Breakdown] [Build] [Drop] [Outro].",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Radio-edit dance form",
+   "group": "1 Song",
+   "subgroup": "Club and energy forms",
+   "pattern": "Intro Verse Build Drop Verse Build Drop Outro",
+   "what": "A shortened club form with vocals and two drops.",
+   "when": "Quick to the peak and easy to replay.",
+   "suno": "Headers [Verse] [Build] [Drop]; style text 'short intro, two drops'.",
+   "source": "https://pianorolltheory.com/lessons/song-structure-arrangement"
+  },
+  {
+   "name": "Two-peak energy curve",
+   "group": "1 Song",
+   "subgroup": "Club and energy forms",
+   "pattern": "2 3 4 5 2 5 5 2",
+   "what": "Energy climbs to a peak, falls in a breakdown, then peaks harder.",
+   "when": "The second peak feels bigger because of the valley.",
+   "suno": "Ask for 'sparse breakdown before a bigger final drop'.",
+   "source": "https://pianorolltheory.com/lessons/song-structure-arrangement"
+  },
+  {
+   "name": "12-bar blues song",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "I I I I | IV IV I I | V IV I I",
+   "what": "A twelve-bar chord loop repeats for every verse.",
+   "when": "Rolling, earthy and familiar.",
+   "suno": "Style: 'twelve-bar blues'.",
+   "source": "https://en.wikipedia.org/wiki/Twelve-bar_blues"
+  },
+  {
+   "name": "AABA (32-bar song form)",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A B A",
+   "what": "Two verses, a contrasting bridge, then the verse again.",
+   "when": "Settled, then curious, then glad to be home.",
+   "suno": "Label [Verse] [Verse] [Bridge] [Verse] and end each verse on the same title line.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "AABA with repeated ending",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A B A B A",
+   "what": "After one full AABA the bridge and last A come round again.",
+   "when": "A longer goodbye with nothing new to learn.",
+   "suno": "Repeat the [Bridge] and last [Verse] lyrics in full.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Ground bass or loop song",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A' A'' A'''",
+   "what": "One bass line repeats all song while the parts above it change.",
+   "when": "Trance-like and slowly unfolding.",
+   "suno": "Style: 'one repeating bassline throughout, layers build over it'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/ground-bass/"
+  },
+  {
+   "name": "Rondo",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A B A C A",
+   "what": "A main theme keeps returning between new episodes.",
+   "when": "Playful, always coming back to a friend.",
+   "suno": "Repeat the same [Chorus] between different [Verse] blocks.",
+   "source": "https://en.wikipedia.org/wiki/Rondo"
+  },
+  {
+   "name": "Rounded binary",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A BA' BA'",
+   "what": "The second half ends by bringing back the first theme.",
+   "when": "Development that circles home.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/"
+  },
+  {
+   "name": "Simple binary",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A B B",
+   "what": "Two different halves, each often repeated.",
+   "when": "Question then answer on a large scale.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/"
+  },
+  {
+   "name": "Strophic (AAA)",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A A A",
+   "what": "The same music repeats for every verse.",
+   "when": "Storytelling, hypnotic and plain-spoken.",
+   "suno": "Use only [Verse] headers with a repeated last line.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Ternary (ABA)",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A B A",
+   "what": "An opening section, a contrast, then a return to the opening.",
+   "when": "Balanced, with a satisfying homecoming.",
+   "suno": "Write the first section again after a [Bridge].",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/ternary-form/"
+  },
+  {
+   "name": "Through-composed",
+   "group": "1 Song",
+   "subgroup": "Older and classical forms",
+   "pattern": "A B C D",
+   "what": "Every section is new and nothing repeats.",
+   "when": "A journey that keeps moving forward.",
+   "suno": "Number every section differently and add 'through-composed, no repeated chorus' to the style.",
+   "source": "https://en.wikipedia.org/wiki/Through-composed_music"
+  },
+  {
+   "name": "Cold-open chorus",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "C V C V C B C",
+   "what": "The song opens straight on the chorus.",
+   "when": "Instant impact with no waiting.",
+   "suno": "Put [Chorus] as the first header; in style text write 'starts immediately with the chorus'.",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Full cycle with post-chorus",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "V P C Z V P C Z B C",
+   "what": "Each cycle runs verse, pre-chorus, chorus and a short tag after it.",
+   "when": "Generous, with the hook lingering.",
+   "suno": "Add a [Post-Chorus] header after each [Chorus].",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Hook-first rap form",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "Intro Hook V1 Hook V2 Hook Outro",
+   "what": "The hook comes before the first verse.",
+   "when": "The listener knows the song within seconds.",
+   "suno": "Start the lyrics with [Hook] and end with [Outro].",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Pop template with pre-chorus",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "Intro V P C V P C B C Outro",
+   "what": "A pre-chorus lifts into each chorus and a bridge comes once.",
+   "when": "A steady climb to each payoff.",
+   "suno": "Lyrics headers: [Intro] [Verse] [Pre-Chorus] [Chorus] ... [Bridge] [Final Chorus] [Outro].",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Two cycles and out",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "V C V C",
+   "what": "The song stops after the second chorus with no bridge.",
+   "when": "Short and direct, leaving you wanting another play.",
+   "suno": "Lyrics headers only, ending with [End | clean ending].",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Verse-chorus",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "V C V C",
+   "what": "Verses change their words while a repeated chorus delivers the main idea.",
+   "when": "Familiar and easy to sing back.",
+   "suno": "Write [Verse] and [Chorus] headers and paste each chorus in full.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Verse-chorus with bridge",
+   "group": "1 Song",
+   "subgroup": "Verse and chorus",
+   "pattern": "V C V C B C",
+   "what": "A one-off contrasting bridge sits before the last chorus.",
+   "when": "A fresh turn that makes the final chorus feel earned.",
+   "suno": "Lyrics headers: [Verse 1] [Chorus] [Verse 2] [Chorus] [Bridge] [Final Chorus].",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "AABA bridge (middle eight)",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "B > dominant chord",
+   "what": "A contrasting middle that leans away from home and ends expecting the verse.",
+   "when": "Longing for the main tune to return.",
+   "suno": "[Bridge | builds expectation back to the verse]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Breakdown",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "drums out, chords or voice alone",
+   "what": "Most of the arrangement is removed.",
+   "when": "Room to breathe and feel.",
+   "suno": "[Breakdown | drums drop out]",
+   "source": "https://pianorolltheory.com/lessons/song-structure-arrangement"
+  },
+  {
+   "name": "Bridge",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "B",
+   "what": "New chords, melody or rhythm that usually appear once.",
+   "when": "A change of view before the last chorus.",
+   "suno": "[Bridge | new chords, stripped back]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Double-time switch",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "snare twice as often",
+   "what": "The backbeat doubles in speed while the song's pulse stays.",
+   "when": "Frantic extra drive.",
+   "suno": "[Verse | double-time drums]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Drum break",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "drums only",
+   "what": "Everything stops except percussion.",
+   "when": "Raw head-nod and anticipation.",
+   "suno": "[Break | drums only]",
+   "source": "https://en.wikipedia.org/wiki/Break_(music)"
+  },
+  {
+   "name": "Half-time switch",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "snare on 3 only",
+   "what": "The backbeat slows by half while the tempo stays.",
+   "when": "Heavier and more spacious.",
+   "suno": "[Bridge | drums half-time]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Instrumental break or solo",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "inst. section",
+   "what": "An instrument takes the melody for a section.",
+   "when": "A change of voice and a chance to show off.",
+   "suno": "[Guitar Solo] or [Instrumental Break]",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "Interlude",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "short link",
+   "what": "A short instrumental link between two bigger sections.",
+   "when": "A small pause between scenes.",
+   "suno": "[Interlude]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Stop-time",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "hit . . . | hit . . .",
+   "what": "The band plays short punches and leaves gaps for the voice or soloist.",
+   "when": "Suspense and spotlight.",
+   "suno": "[Verse | stop-time hits, voice in the gaps]",
+   "source": "https://en.wikipedia.org/wiki/Break_(music)"
+  },
+  {
+   "name": "Stripped final chorus",
+   "group": "2 Section",
+   "subgroup": "Contrast",
+   "pattern": "C (voice + one instrument)",
+   "what": "A chorus is replayed with almost nothing behind it.",
+   "when": "Intimate, as if the song is confessing.",
+   "suno": "[Chorus | stripped back, piano and voice]",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "Chorus",
+   "group": "2 Section",
+   "subgroup": "Core sections",
+   "pattern": "C",
+   "what": "Repeated words and music with the densest sound and often higher melody.",
+   "when": "Arrival and sing-along.",
+   "suno": "[Chorus | full voice, hook up front]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Post-chorus",
+   "group": "2 Section",
+   "subgroup": "Core sections",
+   "pattern": "Z",
+   "what": "A short tag after the chorus that rides its energy, often a chant or riff.",
+   "when": "A second helping of the hook.",
+   "suno": "[Post-Chorus | chanted vocal chop]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Refrain line",
+   "group": "2 Section",
+   "subgroup": "Core sections",
+   "pattern": "verse ... title line",
+   "what": "A repeated line at the start or end of a verse instead of a whole chorus.",
+   "when": "A gentle anchor inside the story.",
+   "suno": "Write the same line at the end of each [Verse].",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Verse",
+   "group": "2 Section",
+   "subgroup": "Core sections",
+   "pattern": "V",
+   "what": "New words over mostly the same music, kept lower in energy than the chorus.",
+   "when": "Leaning in to hear the story.",
+   "suno": "[Verse 1 | close and conversational]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Bookend outro",
+   "group": "2 Section",
+   "subgroup": "Endings",
+   "pattern": "Outro = Intro",
+   "what": "The ending reuses the intro material.",
+   "when": "A circle closed.",
+   "suno": "[Outro | same as the intro]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Coda",
+   "group": "2 Section",
+   "subgroup": "Endings",
+   "pattern": "new ending material",
+   "what": "A closing section with music not heard before.",
+   "when": "An afterword or twist.",
+   "suno": "[Outro | new melody, final thought]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Cold ending",
+   "group": "2 Section",
+   "subgroup": "Endings",
+   "pattern": "... hit, silence",
+   "what": "The song stops cleanly on a final hit.",
+   "when": "Decisive and confident.",
+   "suno": "[End | clean ending] plus 'ends cold after the final chorus' in the style.",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "Fade-out",
+   "group": "2 Section",
+   "subgroup": "Endings",
+   "pattern": "loop, volume down",
+   "what": "The last section repeats while getting quieter.",
+   "when": "The song carries on somewhere else.",
+   "suno": "[Fade Out]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Climb",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "last verse phrase",
+   "what": "A single building phrase at the end of a verse does the pre-chorus job.",
+   "when": "A quick tug upward.",
+   "suno": "Write one repeated, rising line at the end of the [Verse].",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Filter and riser build",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "low-pass opening + rising pitch",
+   "what": "A filter opens and a sound slides up in pitch.",
+   "when": "Stretched-tight excitement.",
+   "suno": "[Build | riser, filter sweep opening]",
+   "source": "https://www.edmprod.com/ultimate-guide-build-ups"
+  },
+  {
+   "name": "Final-chorus key change",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "C > C (up a key)",
+   "what": "The last chorus moves to a higher key.",
+   "when": "A sudden surge of lift.",
+   "suno": "[Final Chorus | key change up, biggest lift]",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Held-chord build",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "V V V V > I",
+   "what": "The last chord repeats under the build and resolves on the drop.",
+   "when": "Unresolved suspense that snaps shut.",
+   "suno": "Style: 'build holds the dominant chord then resolves on the drop'.",
+   "source": "https://www.edmprod.com/ultimate-guide-build-ups"
+  },
+  {
+   "name": "Pre-chorus lift",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "P (short lines, new chords)",
+   "what": "A short ramp with changing chords and rising energy leads into the chorus.",
+   "when": "Something is about to happen.",
+   "suno": "[Pre-Chorus | rising, building into the hook]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+  },
+  {
+   "name": "Silence before the drop",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "build > gap > DROP",
+   "what": "Music cuts out for up to a bar just before the drop.",
+   "when": "A held breath that makes the hit bigger.",
+   "suno": "[beat stops] on its own line before [Drop].",
+   "source": "https://www.edmprod.com/ultimate-guide-build-ups"
+  },
+  {
+   "name": "Snare-roll build",
+   "group": "2 Section",
+   "subgroup": "Lifts and builds",
+   "pattern": "quarters > 8ths > 16ths > 32nds",
+   "what": "Snare hits double in speed as the drop nears.",
+   "when": "Mounting pressure.",
+   "suno": "[Build | snare roll speeding up]",
+   "source": "https://www.edmprod.com/ultimate-guide-build-ups"
+  },
+  {
+   "name": "Filtered intro",
+   "group": "2 Section",
+   "subgroup": "Openings",
+   "pattern": "filtered keys then kick",
+   "what": "A muffled loop plays before the full beat arrives.",
+   "when": "Like music heard through a door that then opens.",
+   "suno": "[Intro | filtered keys, kick enters later]",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "Instrumental hook intro",
+   "group": "2 Section",
+   "subgroup": "Openings",
+   "pattern": "Hook (no vocal)",
+   "what": "The intro previews the hook or chorus chords without singing.",
+   "when": "Early recognition when the chorus lands.",
+   "suno": "[Intro | instrumental, plays the chorus melody]",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Layered intro",
+   "group": "2 Section",
+   "subgroup": "Openings",
+   "pattern": "drums > +bass > +chords",
+   "what": "Instruments arrive one at a time.",
+   "when": "Anticipation as the picture fills in.",
+   "suno": "[Intro | one instrument at a time]",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/aaba-and-strophic-form/"
+  },
+  {
+   "name": "Double final chorus",
+   "group": "2 Section",
+   "subgroup": "Payoffs",
+   "pattern": "C C",
+   "what": "The last chorus plays twice, sometimes bigger the second time.",
+   "when": "Celebration at full voice.",
+   "suno": "Paste the chorus twice under [Final Chorus].",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Drop",
+   "group": "2 Section",
+   "subgroup": "Payoffs",
+   "pattern": "full kick + bass + hook",
+   "what": "The high-energy payoff where an instrument or sound often carries the hook.",
+   "when": "Release and movement.",
+   "suno": "[Drop]",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Same-chords drop",
+   "group": "2 Section",
+   "subgroup": "Payoffs",
+   "pattern": "B chords = A chords",
+   "what": "The drop keeps the verse chords but adds layers or a new melody.",
+   "when": "A smooth, natural step up.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.edmprod.com/the-three-ways-to-write-a-drop-a-songwriters-guide-to-the-loop-trap"
+  },
+  {
+   "name": "Second drop variation",
+   "group": "2 Section",
+   "subgroup": "Payoffs",
+   "pattern": "Drop 2 = Drop 1 + new layer",
+   "what": "The drop returns with a new bass or lead layer.",
+   "when": "Recognition plus a new thrill.",
+   "suno": "[Drop | same hook, extra lead layer]",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Backing-vocal echo",
+   "group": "3 Phrase",
+   "subgroup": "Call and answer",
+   "pattern": "line (echo)",
+   "what": "A second voice repeats words right after the lead.",
+   "when": "Warmth and emphasis.",
+   "suno": "Put the echoed words in (parentheses).",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "Call and response",
+   "group": "3 Phrase",
+   "subgroup": "Call and answer",
+   "pattern": "call > response",
+   "what": "One part offers a phrase and another replies.",
+   "when": "Conversation and participation.",
+   "suno": "Put answers in (parentheses) or use [Male vocal] and [Female lead] tags.",
+   "source": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+  },
+  {
+   "name": "Hocket",
+   "group": "3 Phrase",
+   "subgroup": "Call and answer",
+   "pattern": "A . A . / . B . B",
+   "what": "Two parts split one line by taking turns note by note.",
+   "when": "Sparkling, interlocking motion.",
+   "suno": "Style: 'interlocking hocketed vocals'.",
+   "source": "https://en.wikipedia.org/wiki/Hocket"
+  },
+  {
+   "name": "Instrument answers voice",
+   "group": "3 Phrase",
+   "subgroup": "Call and answer",
+   "pattern": "vocal line > riff",
+   "what": "An instrument replies in the gap left by the singer.",
+   "when": "Lively and playful.",
+   "suno": "[guitar answers] on its own line between sung lines.",
+   "source": "https://sessionsheet.com/blog/suno-v6-meta-tags"
+  },
+  {
+   "name": "12-bar lyric (AAB)",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "line, line again, answer",
+   "what": "A line is sung twice and then answered.",
+   "when": "Worry repeated, then settled.",
+   "suno": "Write the first line twice, then a rhyming third line.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/blues-melodies-and-the-blues-scale/"
+  },
+  {
+   "name": "Authentic cadence",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "V > I",
+   "what": "The fifth chord resolves to the home chord.",
+   "when": "A full stop.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/"
+  },
+  {
+   "name": "Doo-wop loop",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "I vi IV V",
+   "what": "A four-chord loop common in old rock ballads.",
+   "when": "Nostalgic and sweet.",
+   "suno": "Style: '1950s doo-wop ballad chords'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/4-chord-schemas/"
+  },
+  {
+   "name": "Double-plagal",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "bVII IV I",
+   "what": "Two falling steps of a fourth lead home.",
+   "when": "Big, rootsy singalong.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/blues-based-schemas/"
+  },
+  {
+   "name": "Half cadence",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "... > V",
+   "what": "The phrase pauses on the fifth chord.",
+   "when": "Waiting for more.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/"
+  },
+  {
+   "name": "Hopscotch loop",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "IV V vi I",
+   "what": "A recent-pop loop that skips up into the home chord.",
+   "when": "Floating, modern lift.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/4-chord-schemas/"
+  },
+  {
+   "name": "Plagal sigh",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "IV iv I",
+   "what": "The four chord turns minor before going home.",
+   "when": "Tender nostalgia.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/blues-based-schemas/"
+  },
+  {
+   "name": "Singer-songwriter loop",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "I V vi IV",
+   "what": "Four chords loop, also heard starting on vi.",
+   "when": "Bittersweet uplift.",
+   "suno": "Cannot be forced; try naming the chords in the style text.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/4-chord-schemas/"
+  },
+  {
+   "name": "Turnaround",
+   "group": "3 Phrase",
+   "subgroup": "Chord loops and endings",
+   "pattern": "... I > V7 > repeat",
+   "what": "A tension chord at the very end pushes back to the top.",
+   "when": "A nudge to go again.",
+   "suno": "Style: 'blues turnarounds'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-form-in-popular-music/"
+  },
+  {
+   "name": "Antecedent plus continuation",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "a b | fragments > end",
+   "what": "A question-like opening followed by a quickening finish.",
+   "when": "Calm start, then a push.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/hybrid-phrase-level-forms/"
+  },
+  {
+   "name": "Four-bar phrase pairs",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "4 + 4 = 8",
+   "what": "Bars group in fours that pair into eights and sixteens.",
+   "when": "Changes feel expected and natural.",
+   "suno": "Write sections in multiples of four lines.",
+   "source": "https://www.nnaud.io/learn/song-structure"
+  },
+  {
+   "name": "Hypermeter in threes",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "1 2 3 | 1 2 3 (bars)",
+   "what": "Bars group in threes instead of fours.",
+   "when": "Slightly off-kilter and restless.",
+   "suno": "Write three-line stanzas; bar counts cannot be forced.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/hypermeter/"
+  },
+  {
+   "name": "Period",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "question (weak end) | answer (strong end)",
+   "what": "Two phrases where the second finishes what the first left open.",
+   "when": "Asked and answered.",
+   "suno": "Write paired lines that start alike and end with a firmer word.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/"
+  },
+  {
+   "name": "Repeated phrase",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "a a",
+   "what": "The whole phrase is played twice.",
+   "when": "Insistence and memorability.",
+   "suno": "Write the line twice.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/"
+  },
+  {
+   "name": "Sentence",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "a a' | break-up > cadence",
+   "what": "A short idea, its repeat, then faster fragments driving to an ending.",
+   "when": "Momentum that builds and lands.",
+   "suno": "Write a line, a near-copy, then two shorter rushing lines.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/"
+  },
+  {
+   "name": "Three-part (aa'b)",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "a a' b",
+   "what": "A line, its repeat, then a different longer line.",
+   "when": "Setup, insist, punchline.",
+   "suno": "Repeat line one, then write a rhyming answer line.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/melody-and-phrasing/"
+  },
+  {
+   "name": "Two-part (aa')",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "a a'",
+   "what": "One phrase then the same music with a different ending.",
+   "when": "Balance and closure.",
+   "suno": "Write two matching lines with different last words.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/melody-and-phrasing/"
+  },
+  {
+   "name": "srdc",
+   "group": "3 Phrase",
+   "subgroup": "Phrase shapes",
+   "pattern": "statement, restatement, departure, conclusion",
+   "what": "Say it, say it again, go somewhere else, then wrap up.",
+   "when": "A complete little story.",
+   "suno": "Four-line stanza with a contrasting third line.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/melody-and-phrasing/"
+  },
+  {
+   "name": "Alternating (ABAB)",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "A B A B",
+   "what": "Every other line rhymes.",
+   "when": "Stable and forward-moving.",
+   "suno": "Write the lyrics in this scheme.",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Ballad rhyme (XAXA)",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "X A X A",
+   "what": "Only lines two and four rhyme.",
+   "when": "Relaxed and conversational.",
+   "suno": "Write the lyrics in this scheme.",
+   "source": "https://en.wikipedia.org/wiki/Rhyme_scheme"
+  },
+  {
+   "name": "Couplets (AABB)",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "A A B B",
+   "what": "Neighbouring lines rhyme in pairs.",
+   "when": "Direct, resolved and quick.",
+   "suno": "Write the lyrics in this scheme.",
+   "source": "https://en.wikipedia.org/wiki/Rhyme_scheme"
+  },
+  {
+   "name": "Envelope (ABBA)",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "A B B A",
+   "what": "The outer lines rhyme around an inner pair.",
+   "when": "Unsettled, because the ending is delayed.",
+   "suno": "Write the lyrics in this scheme.",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Internal rhyme chain",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "..a ..a | ..a",
+   "what": "Rhymes fall inside lines, not only at the ends.",
+   "when": "Bouncy and clever.",
+   "suno": "Write rhymes mid-line; add 'dense internal rhymes, rap' to the style.",
+   "source": "https://en.wikipedia.org/wiki/Internal_rhyme"
+  },
+  {
+   "name": "Monorhyme (AAAA)",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "A A A A",
+   "what": "Every line shares one rhyme.",
+   "when": "Fast, relentless flow.",
+   "suno": "Write the lyrics in this scheme.",
+   "source": "https://en.wikipedia.org/wiki/Rhyme_scheme"
+  },
+  {
+   "name": "Perfect rhyme",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "fire / desire",
+   "what": "Vowel and ending consonants match exactly.",
+   "when": "Certain and finished.",
+   "suno": "Write the lyrics with exact rhymes.",
+   "source": "https://online.berklee.edu/takenote/prosody-in-music-and-songwriting"
+  },
+  {
+   "name": "Slant or vowel rhyme",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "read / cheap",
+   "what": "Words share the vowel but not the final consonant.",
+   "when": "Unresolved, honest doubt.",
+   "suno": "Write the lyrics with near rhymes.",
+   "source": "https://online.berklee.edu/takenote/prosody-in-music-and-songwriting"
+  },
+  {
+   "name": "Uneven final line",
+   "group": "3 Phrase",
+   "subgroup": "Rhyme schemes",
+   "pattern": "4 4 4 2 (stresses)",
+   "what": "The last line is shorter or longer than the others.",
+   "when": "A stumble that signals something is wrong.",
+   "suno": "Shorten or lengthen the last lyric line.",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Long-note 808",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass x...............",
+   "what": "One held note per chord.",
+   "when": "Heavy and spacious.",
+   "suno": "Style: 'long booming 808 bass'.",
+   "source": "https://www.zynthion.com/guides/how-to-write-a-bassline"
+  },
+  {
+   "name": "Octave bounce",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "low x...x...x...x... | high ..x...x...x...x.",
+   "what": "The bass flips between a note and the same note an octave up.",
+   "when": "Disco spring.",
+   "suno": "Style: 'octave disco bass'.",
+   "source": "https://pianorolltheory.com/lessons/how-to-write-a-bass-line"
+  },
+  {
+   "name": "Offbeat bass",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass ..x...x...x...x.",
+   "what": "Bass notes sit between the kicks.",
+   "when": "Pumping bounce.",
+   "suno": "Style: 'offbeat bassline'.",
+   "source": "https://www.zynthion.com/guides/how-to-write-a-bassline"
+  },
+  {
+   "name": "Offbeat pairs",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass ..xx..xx..xx..xx",
+   "what": "Two quick notes after each kick.",
+   "when": "Chugging groove.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.zynthion.com/guides/how-to-write-a-bassline"
+  },
+  {
+   "name": "Rolling bass",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass .xxx.xxx.xxx.xxx",
+   "what": "Bass fills every 16th the kick leaves free.",
+   "when": "Galloping, hypnotic drive.",
+   "suno": "Style: 'rolling bassline'.",
+   "source": "https://www.zynthion.com/guides/how-to-write-a-bassline"
+  },
+  {
+   "name": "Straight-eighth roots",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass x.x.x.x.x.x.x.x.",
+   "what": "The chord's root on every eighth note.",
+   "when": "Driving punk or rock insistence.",
+   "suno": "Style: 'driving eighth-note bass'.",
+   "source": "https://produc.ing/learn/bass-lines/rhythmic-bass-patterns"
+  },
+  {
+   "name": "Syncopated house bass",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass x..x...x..x.....",
+   "what": "Some notes on the beat and some off it.",
+   "when": "Slinky and soulful.",
+   "suno": "Style: 'syncopated deep house bass'.",
+   "source": "https://www.zynthion.com/guides/how-to-write-a-bassline"
+  },
+  {
+   "name": "Tresillo bass",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass x..x..x.x..x..x.",
+   "what": "Notes grouped three, three, two in each half bar.",
+   "when": "Latin-tinged sway.",
+   "suno": "Style: 'tresillo bass pattern'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Walking bass",
+   "group": "4 Bar",
+   "subgroup": "Bass patterns",
+   "pattern": "bass x...x...x...x...",
+   "what": "One note per beat stepping from chord to chord.",
+   "when": "Strolling forward motion.",
+   "suno": "Style: 'walking upright bass'.",
+   "source": "https://hub.yamaha.com/guitars/bass/how-to-construct-walking-basslines"
+  },
+  {
+   "name": "Anticipated chord",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord ..............x.",
+   "what": "The next chord arrives an eighth note early.",
+   "when": "Eager forward tug.",
+   "suno": "cannot be asked directly",
+   "source": "https://jazzguitarworkout.com/practice/jazz-guitar-comping-rhythms"
+  },
+  {
+   "name": "Boom-chick",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "bass x.......x....... | chord ....x.......x...",
+   "what": "Bass note on 1 and 3 answered by chords on 2 and 4.",
+   "when": "Homely country trot.",
+   "suno": "Style: 'boom-chick country piano'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/boom-chick-accompaniment/"
+  },
+  {
+   "name": "Broken-chord arpeggio",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "notes x.x.x.x.x.x.x.x.",
+   "what": "Chord notes played one at a time in eighths.",
+   "when": "Flowing and reflective.",
+   "suno": "Style: 'arpeggiated piano ballad'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/arpeggio-accompaniment/"
+  },
+  {
+   "name": "Charleston",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord x.....x.........",
+   "what": "A chord on beat 1 and another just before beat 3.",
+   "when": "Jaunty push then space.",
+   "suno": "Style: 'Charleston comping'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/charleston-comping-rhythm"
+  },
+  {
+   "name": "Double skank",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord ..x...x...x...x.",
+   "what": "Short chops on every offbeat.",
+   "when": "Bright ska skip.",
+   "suno": "Style: 'ska upstrokes on the offbeats'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/reggae-piano-skank/"
+  },
+  {
+   "name": "Eighth-note piano pulse",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord x.x.x.x.x.x.x.x.",
+   "what": "The same chord restruck every eighth note.",
+   "when": "Anthemic urgency.",
+   "suno": "Style: 'pulsing piano eighths'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/block-chord-accompaniment/"
+  },
+  {
+   "name": "Four to the bar",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord x...x...x...x...",
+   "what": "A short even chord on every beat.",
+   "when": "Steady strolling swing.",
+   "suno": "Style: 'four-to-the-bar rhythm guitar'.",
+   "source": "https://jazzguitarworkout.com/practice/jazz-guitar-comping-rhythms"
+  },
+  {
+   "name": "Funk stabs",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord x.....x.x...x...",
+   "what": "Short chord jabs with long rests between.",
+   "when": "Punchy strut.",
+   "suno": "Style: 'staccato funk keyboard stabs'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/funk-piano-stabs/"
+  },
+  {
+   "name": "Reggae skank",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord ....x.......x...",
+   "what": "Short chops on beats 2 and 4 with silence on 1.",
+   "when": "Relaxed bounce.",
+   "suno": "Style: 'reggae skank guitar'.",
+   "source": "https://chordrhythm.com/accompaniment-patterns/reggae-piano-skank/"
+  },
+  {
+   "name": "Reverse Charleston",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord ..x.....x.......",
+   "what": "The early push comes first and the landing second.",
+   "when": "Off-balance, then settled.",
+   "suno": "cannot be asked directly",
+   "source": "https://jazzguitarworkout.com/practice/jazz-guitar-comping-rhythms"
+  },
+  {
+   "name": "Whole-bar pad",
+   "group": "4 Bar",
+   "subgroup": "Chord rhythms",
+   "pattern": "chord x...............",
+   "what": "One chord held for the bar.",
+   "when": "Calm and wide.",
+   "suno": "Style: 'sustained pads'.",
+   "source": "https://pianorolltheory.com/lessons/how-to-write-a-bass-line"
+  },
+  {
+   "name": "Deep house",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | snap ....x.......x... | ohat ..x...x...x...x. | shaker x.xxx.xxx.xxx.xx | perc ...x.....x......",
+   "what": "Soft snaps and a swung shaker over a steady kick.",
+   "when": "Warm and laid back.",
+   "suno": "Style: 'deep house, finger snaps, swung shaker'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Disco",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | snare ....x.......x... | hat xxxxxxxxxxxxxxxx | ohat ..x...x...x...x.",
+   "what": "House skeleton with a real snare and busy hats.",
+   "when": "Glittering joy.",
+   "suno": "Style: 'disco drums, open hi-hat on the offbeats'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Dubstep half-time",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x............... | snare ........x....... | hat ..x...x...x...x.",
+   "what": "One kick and one huge snare with space for bass.",
+   "when": "Weighty and menacing.",
+   "suno": "Style: 'dubstep, half-time drums, 140 BPM'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Four-on-the-floor house",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | clap ....x.......x... | ohat ..x...x...x...x.",
+   "what": "Kick on every beat, clap on 2 and 4, open hat between.",
+   "when": "Steady lift that keeps you dancing.",
+   "suno": "Style: 'house, four-on-the-floor, offbeat open hats'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Hard techno",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | clap ....x.......x... | hat .x.x.x.x.x.x.x.x | ohat ..x...x...x...x. | perc ...x...x...x...x",
+   "what": "Fast kicks with dense hats and percussion.",
+   "when": "Relentless and aggressive.",
+   "suno": "Style: 'hard techno, 150 BPM'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Jersey club",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x..x..x. | clap ....x.......x... | hat x.x.x.x.x.x.x.x.",
+   "what": "Two straight kicks then three uneven ones.",
+   "when": "Bouncing, cheeky energy.",
+   "suno": "Style: 'Jersey club, bouncing triple kick'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Nu disco",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | snare ....x.......x... | ohat ..x...x...x...x. | hat .x.x.x.x.x.x.x.x | shaker x.x.x.x.x.x.x.x.",
+   "what": "Disco parts with a light swing.",
+   "when": "Sunny and polished.",
+   "suno": "Style: 'nu disco'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Tech house",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | clap ....x.......x... | ohat ..x...x...x...x. | hat xx.xxx.xxx.xxx.x | perc .......x.....x..",
+   "what": "A rolling hat pattern and stray percussion over four kicks.",
+   "when": "Tight, strutting energy.",
+   "suno": "Style: 'tech house, rolling percussion'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Techno",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | hat ..x...x...x...x. | perc ...x.....x....x.",
+   "what": "Kick and offbeat hat with percussion that crosses the beat.",
+   "when": "Machine-like trance.",
+   "suno": "Style: 'techno, driving, no snare'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Trance",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x...x...x...x... | clap ....x.......x... | ohat ..x...x...x...x.",
+   "what": "A clean four-on-the-floor with offbeat open hat.",
+   "when": "Soaring forward drive.",
+   "suno": "Style: 'uplifting trance, 138 BPM'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "UK garage 2-step",
+   "group": "4 Bar",
+   "subgroup": "Drums: dance",
+   "pattern": "kick x.........x..... | snare ....x.......x... | hat ..x.x.x...x.x.x.",
+   "what": "The kick skips beat 3 and lands just after it, with swing.",
+   "when": "Skippy and light-footed.",
+   "suno": "Style: 'UK garage 2-step, swung'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Breakbeat",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.x.......x..... | snare ....x.......x... | ghost .......x.x...... | hat x.x.x.x.x.x.x.x.",
+   "what": "A doubled opening kick and soft snares between backbeats.",
+   "when": "Loose, streetwise bounce.",
+   "suno": "Style: 'breakbeat drums'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "DnB halftime",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.....x......... | snare ........x....... | hat x...x...x...x...",
+   "what": "Fast tempo with only one snare per bar.",
+   "when": "Huge and spacious.",
+   "suno": "Style: 'halftime drum and bass'.",
+   "source": "https://app.dnbacademy.net/learn/drum-and-bass-drum-patterns"
+  },
+  {
+   "name": "DnB rolling",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.....x......... | snare ....x.......x... | tops xxxxxxxxxxxxxxxx",
+   "what": "A simple kick and snare under non-stop 16th percussion.",
+   "when": "Liquid, constant motion.",
+   "suno": "Style: 'liquid drum and bass, rolling breaks'.",
+   "source": "https://app.dnbacademy.net/learn/drum-and-bass-drum-patterns"
+  },
+  {
+   "name": "DnB two-step",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.........x..... | snare ....x.......x... | hat x.x.x.x.x.x.x.x.",
+   "what": "Fast kick on 1 and after 3 with a backbeat.",
+   "when": "Rolling forward rush.",
+   "suno": "Style: 'drum and bass, two-step, 174 BPM'.",
+   "source": "https://app.dnbacademy.net/learn/drum-and-bass-drum-patterns"
+  },
+  {
+   "name": "DnB with ghost snares",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.........x..... | snare ....x.......x... | ghost ..x....x.x.....x | hat x.x.x.x.x.x.x.x.",
+   "what": "Quiet extra snares surround the backbeat.",
+   "when": "Swinging like a live drummer.",
+   "suno": "Style: 'drum and bass with ghost snares'.",
+   "source": "https://app.dnbacademy.net/learn/drum-and-bass-drum-patterns"
+  },
+  {
+   "name": "Jungle (amen style)",
+   "group": "4 Bar",
+   "subgroup": "Drums: drum and bass, breaks",
+   "pattern": "kick x.x.......xx.... | snare ....x..x.x..x..x | ride x...x...x...x...",
+   "what": "A chopped funk break with scattered snares.",
+   "when": "Frantic and nimble.",
+   "suno": "Style: 'jungle, chopped amen breaks'.",
+   "source": "https://www.zynthion.com/tools/drum-patterns"
+  },
+  {
+   "name": "Boom bap",
+   "group": "4 Bar",
+   "subgroup": "Drums: hip-hop",
+   "pattern": "kick x......x.x...... | snare ....x.......x... | hat x.x.x.x.x.x.x.x.",
+   "what": "Punchy kick and snare with swung hats.",
+   "when": "Relaxed head-nod.",
+   "suno": "Style: '90s boom bap, swung drums'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Lo-fi hip-hop",
+   "group": "4 Bar",
+   "subgroup": "Drums: hip-hop",
+   "pattern": "kick x..x......x..... | snare ....x.......x... | ghost ...............x | hat x.x.x.x.x.x.x.x.",
+   "what": "A soft, lazy version of boom bap played behind the beat.",
+   "when": "Sleepy and cosy.",
+   "suno": "Style: 'lo-fi hip hop, lazy swung drums'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Trap",
+   "group": "4 Bar",
+   "subgroup": "Drums: hip-hop",
+   "pattern": "kick x......x......x. | snare ........x....... | hat x.x.x.x.x.x.x.x.",
+   "what": "Snare on beat 3 with kicks following the 808.",
+   "when": "Slow menace at a fast tempo.",
+   "suno": "Style: 'trap, 808s, half-time snare'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "UK drill skip",
+   "group": "4 Bar",
+   "subgroup": "Drums: hip-hop",
+   "pattern": "kick1 x.........x..... | snare1 ........x....... | hat1 x..x..x.x..x..x. | kick2 x......x........ | snare2 ........x..x.... | hat2 x..x..x.x..x..x.",
+   "what": "Two bars with uneven hats and a late extra snare.",
+   "when": "Tense, lurching unease.",
+   "suno": "Style: 'UK drill, sliding 808s, 142 BPM'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Basic rock beat",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "kick x.......x....... | snare ....x.......x... | hat x.x.x.x.x.x.x.x.",
+   "what": "Kick on 1 and 3, snare on 2 and 4, steady eighth hats.",
+   "when": "Solid and head-nodding.",
+   "suno": "Style: 'straight rock backbeat'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Country train beat",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "snare xxxxxxxxxxxxxxxx | accent ....x.......x... | kick x.......x.......",
+   "what": "Snare brushes every 16th with accents on 2 and 4.",
+   "when": "Rolling along the tracks.",
+   "suno": "Style: 'country train beat, brushed snare'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Funk beat",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "kick x.x.......x..x.. | snare ....x.......x... | ghost .......x.x....x. | hat xxxxxxxxxxxxxxxx",
+   "what": "Syncopated kicks and quiet snare taps under 16th hats.",
+   "when": "Itchy, danceable groove.",
+   "suno": "Style: 'syncopated funk drums with ghost notes'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Half-time groove",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "kick x.........x..... | snare ........x....... | hat x.x.x.x.x.x.x.x.",
+   "what": "The snare lands only on beat 3.",
+   "when": "Slow, roomy and heavy.",
+   "suno": "Style: 'half-time drums'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Pushed-kick pop",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "kick x.......x.x..... | snare ....x.......x... | hat x.x.x.x.x.x.x.x.",
+   "what": "One extra kick just after beat 3.",
+   "when": "A gentle forward lean.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Rock with 16th hats",
+   "group": "4 Bar",
+   "subgroup": "Drums: rock, pop and funk",
+   "pattern": "kick x.......x....... | snare ....x.......x... | hat xxxxxxxxxxxxxxxx",
+   "what": "The rock beat with twice as many hat hits.",
+   "when": "Busier and more urgent.",
+   "suno": "Style: '16th-note hi-hats'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Blast beat",
+   "group": "4 Bar",
+   "subgroup": "Drums: world and heavy",
+   "pattern": "kick x.x.x.x.x.x.x.x. | snare .x.x.x.x.x.x.x.x | ride xxxxxxxxxxxxxxxx",
+   "what": "Very fast 16ths split between kick, snare and cymbal.",
+   "when": "Overwhelming aggression.",
+   "suno": "Style: 'black metal, blast beats'.",
+   "source": "https://en.wikipedia.org/wiki/Blast_beat"
+  },
+  {
+   "name": "Dembow (reggaeton)",
+   "group": "4 Bar",
+   "subgroup": "Drums: world and heavy",
+   "pattern": "kick x...x...x...x... | snare ...x..x....x..x.",
+   "what": "Four kicks under a three-three-two snare figure.",
+   "when": "Hip-swinging pull.",
+   "suno": "Style: 'reggaeton, dembow beat'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Reggae one drop",
+   "group": "4 Bar",
+   "subgroup": "Drums: world and heavy",
+   "pattern": "kick ........x....... | rim ........x....... | hat x.x.x.x.x.x.x.x.",
+   "what": "Nothing on beat 1 and kick plus rim on beat 3.",
+   "when": "Floating ease.",
+   "suno": "Style: 'roots reggae, one drop drums'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Bossa nova stick pattern",
+   "group": "4 Bar",
+   "subgroup": "Timelines (clave)",
+   "pattern": "rim x..x..x...x..x..",
+   "what": "Son-like clave with the last hit delayed one step.",
+   "when": "Gentle sway.",
+   "suno": "Style: 'bossa nova, rim clicks'.",
+   "source": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "name": "Rumba clave 3-2",
+   "group": "4 Bar",
+   "subgroup": "Timelines (clave)",
+   "pattern": "clave x..x...x..x.x...",
+   "what": "Like son clave but the third hit comes later.",
+   "when": "Earthier and more off-balance.",
+   "suno": "Style: 'Cuban rumba'.",
+   "source": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "name": "Son clave 2-3",
+   "group": "4 Bar",
+   "subgroup": "Timelines (clave)",
+   "pattern": "clave ..x.x...x..x..x.",
+   "what": "The son clave with its two-hit half first.",
+   "when": "Held back, then busy.",
+   "suno": "Style: 'salsa, 2-3 clave'.",
+   "source": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "name": "Son clave 3-2",
+   "group": "4 Bar",
+   "subgroup": "Timelines (clave)",
+   "pattern": "clave x..x..x...x.x...",
+   "what": "Three uneven hits then two, a core Afro-Cuban guide pattern.",
+   "when": "A sly, rolling pull.",
+   "suno": "Style: 'Afro-Cuban son, clave'.",
+   "source": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "name": "Bar-four fill",
+   "group": "5 Beat",
+   "subgroup": "Fills and drops",
+   "pattern": "snare ....x.......xxxx | kick x.......x.......",
+   "what": "The last beat of every fourth or eighth bar swaps hats for a drum flurry.",
+   "when": "A heads-up that something new is coming.",
+   "suno": "[drum fill] on its own line.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Delayed snare",
+   "group": "5 Beat",
+   "subgroup": "Fills and drops",
+   "pattern": "snare ....x.........x.",
+   "what": "One backbeat arrives late, as in the third bar of the Amen break.",
+   "when": "A playful trip.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Amen_break"
+  },
+  {
+   "name": "Empty downbeat",
+   "group": "5 Beat",
+   "subgroup": "Fills and drops",
+   "pattern": "kick ....x.....x..... | crash ..............x.",
+   "what": "The bar skips beat 1 and crashes early near the end.",
+   "when": "A lurch that grabs attention.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Amen_break"
+  },
+  {
+   "name": "Fourth-bar variation",
+   "group": "5 Beat",
+   "subgroup": "Fills and drops",
+   "pattern": "kick x.......x.....x. | snare ....x.......x...",
+   "what": "One kick or ghost note changes in every fourth bar.",
+   "when": "Alive instead of copy-pasted.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Kick dropout",
+   "group": "5 Beat",
+   "subgroup": "Fills and drops",
+   "pattern": "kick x...x...x....... | clap ....x.......x...",
+   "what": "The kick disappears for the last beat before a new section.",
+   "when": "A small stumble that sharpens the return.",
+   "suno": "[beat stops]",
+   "source": "https://www.edmprod.com/ultimate-guide-build-ups"
+  },
+  {
+   "name": "Backbeat",
+   "group": "5 Beat",
+   "subgroup": "Subdivisions",
+   "pattern": "clap ....x.......x...",
+   "what": "Accents on beats 2 and 4.",
+   "when": "The urge to clap along.",
+   "suno": "Style: 'strong backbeat claps'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Eighth notes",
+   "group": "5 Beat",
+   "subgroup": "Subdivisions",
+   "pattern": "hit x.x.x.x.x.x.x.x.",
+   "what": "Two even hits per beat.",
+   "when": "Relaxed motion.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Offbeats",
+   "group": "5 Beat",
+   "subgroup": "Subdivisions",
+   "pattern": "hit ..x...x...x...x.",
+   "what": "Hits halfway between the beats.",
+   "when": "Buoyant skip.",
+   "suno": "Style: 'offbeat accents'.",
+   "source": "https://www.ethanhein.com/wp/2024/what-is-syncopation"
+  },
+  {
+   "name": "Quarter-note pulse",
+   "group": "5 Beat",
+   "subgroup": "Subdivisions",
+   "pattern": "hit x...x...x...x...",
+   "what": "One hit per beat.",
+   "when": "Walking steadiness.",
+   "suno": "Style: 'steady quarter-note pulse'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Sixteenth notes",
+   "group": "5 Beat",
+   "subgroup": "Subdivisions",
+   "pattern": "hit xxxxxxxxxxxxxxxx",
+   "what": "Four even hits per beat.",
+   "when": "Shimmering urgency.",
+   "suno": "Style: '16th-note hi-hats'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+  },
+  {
+   "name": "Laid-back ghost kick",
+   "group": "5 Beat",
+   "subgroup": "Swing",
+   "pattern": "kick x..x......x..... | snare ....x.......x...",
+   "what": "A quiet kick is nudged slightly late off the grid.",
+   "when": "Drunken, human looseness.",
+   "suno": "Style: 'loose off-grid drums, behind the beat'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Shuffle (triplet swing)",
+   "group": "5 Beat",
+   "subgroup": "Swing",
+   "pattern": "",
+   "what": "Each beat splits in three and only the first and third parts are played (1 . a 2 . a).",
+   "when": "Bluesy rolling gait.",
+   "suno": "Style: 'blues shuffle'.",
+   "source": "https://www.ethanhein.com/wp/2021/swing-primer"
+  },
+  {
+   "name": "Swung eighths",
+   "group": "5 Beat",
+   "subgroup": "Swing",
+   "pattern": "hat x.x.x.x.x.x.x.x.",
+   "what": "Written evenly but each first eighth is held about twice as long as the second.",
+   "when": "Lazy, rubbery lilt.",
+   "suno": "Style: 'swing feel'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/swing-rhythms/"
+  },
+  {
+   "name": "Swung sixteenths",
+   "group": "5 Beat",
+   "subgroup": "Swing",
+   "pattern": "hat xxxxxxxxxxxxxxxx",
+   "what": "The same long-short push applied to 16th notes.",
+   "when": "Funk and hip-hop bounce.",
+   "suno": "Style: 'swung 16ths, MPC swing'.",
+   "source": "https://www.ethanhein.com/wp/2021/swing-primer"
+  },
+  {
+   "name": "All-offbeat run",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit x.x...x...x...x.",
+   "what": "One short note on the beat, then every note after it arrives early.",
+   "when": "Floating, breathless pop phrasing.",
+   "suno": "Style: 'syncopated vocal melody'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Double tresillo",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit x..x..x..x..x.x.",
+   "what": "Groups of 3+3+3+3+2+2 across the whole bar.",
+   "when": "Tumbling forward tension.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Push (anticipation)",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit x.....x.......x.",
+   "what": "A note lands an eighth early instead of on the beat.",
+   "when": "Eagerness and surprise.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Rotated tresillo (3+2+3)",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit x..x.x..x..x.x..",
+   "what": "The short group moves to the middle.",
+   "when": "A different hitch in the step.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Scotch snap",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit xx..xx..xx..xx..",
+   "what": "A short note snaps into a longer one.",
+   "when": "Jerky, lively kick.",
+   "suno": "Style: 'Scottish folk, snapped rhythms'.",
+   "source": "https://en.wikipedia.org/wiki/Lombard_rhythm"
+  },
+  {
+   "name": "Sixteenth syncopation",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit ...x...x...x...x",
+   "what": "Accents on the last 16th of each beat.",
+   "when": "Deep funk jolt.",
+   "suno": "Style: 'syncopated sixteenth funk'.",
+   "source": "https://www.ethanhein.com/wp/2024/what-is-syncopation"
+  },
+  {
+   "name": "Three against four",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "low x...x...x...x... | cross x..x..x..x..x..x",
+   "what": "A group of three steps cycles against four beats.",
+   "when": "Spinning, never-quite-settling pull.",
+   "suno": "Style: 'polymetric groove'.",
+   "source": "https://www.ethanhein.com/wp/2023/polymeter-vs-polyrhythm"
+  },
+  {
+   "name": "Tresillo (3+3+2)",
+   "group": "5 Beat",
+   "subgroup": "Syncopation cells",
+   "pattern": "hit x..x..x.x..x..x.",
+   "what": "Three almost-equal groups in each half bar.",
+   "when": "A catchy lopsided sway.",
+   "suno": "Style: 'tresillo rhythm'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/rhythm-and-meter-in-pop-music/"
+  },
+  {
+   "name": "Eighth-note triplets",
+   "group": "5 Beat",
+   "subgroup": "Triplets and rolls",
+   "pattern": "",
+   "what": "Three even notes per beat, counted 1-trip-let.",
+   "when": "Rolling, galloping sweep.",
+   "suno": "Style: 'triplet feel'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/other-rhythmic-essentials/"
+  },
+  {
+   "name": "Hemiola (3 over 2)",
+   "group": "5 Beat",
+   "subgroup": "Triplets and rolls",
+   "pattern": "",
+   "what": "Three equal hits fill the space of two, laying a three-feel over a two-feel.",
+   "when": "A sudden broadening or tilt.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Hemiola"
+  },
+  {
+   "name": "Quarter-note triplets",
+   "group": "5 Beat",
+   "subgroup": "Triplets and rolls",
+   "pattern": "",
+   "what": "Three even notes stretch across two beats.",
+   "when": "Dragging against the pulse.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/other-rhythmic-essentials/"
+  },
+  {
+   "name": "Trap hat roll",
+   "group": "5 Beat",
+   "subgroup": "Triplets and rolls",
+   "pattern": "hat x.x.x.x.x.x.xxxx",
+   "what": "The last beat of hats doubles into a quick burst.",
+   "when": "Fizzing excitement.",
+   "suno": "Style: 'trap hi-hat rolls'.",
+   "source": "https://www.nnaud.io/learn/drum-patterns"
+  },
+  {
+   "name": "Triplet rap flow",
+   "group": "5 Beat",
+   "subgroup": "Triplets and rolls",
+   "pattern": "",
+   "what": "Rapped syllables come in even groups of three (da-da-da).",
+   "when": "Rapid, rolling swagger.",
+   "suno": "Style: 'triplet flow rap'.",
+   "source": "https://en.wikipedia.org/wiki/Rapping"
+  },
+  {
+   "name": "Anticipation",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "next note early",
+   "what": "A note of the coming chord sounds before the chord does.",
+   "when": "Eagerness to arrive.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Appoggiatura",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "leap to clash, step down",
+   "what": "A leap lands on a clashing strong note that then steps into place.",
+   "when": "A yearning tug.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Escape tone",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "step away, leap back",
+   "what": "A light note steps out and leaps the other way.",
+   "when": "A quick flick.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Neighbour tone",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "E f E",
+   "what": "The line steps away and straight back.",
+   "when": "A small decorative wobble.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Passing tone",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "C d E",
+   "what": "A note fills the step between two chord notes.",
+   "when": "Smooth flow.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Pedal tone",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "one note held under chords",
+   "what": "A single bass note stays while chords change above.",
+   "when": "Suspense and grounding.",
+   "suno": "Style: 'droning pedal bass'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Suspension",
+   "group": "6 Note and word",
+   "subgroup": "Embellishing tones",
+   "pattern": "hold, then step down",
+   "what": "A note held over from the last chord clashes and then falls.",
+   "when": "Ache followed by relief.",
+   "suno": "cannot be asked directly",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+  },
+  {
+   "name": "Arch",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "low > high > low",
+   "what": "The line climbs gradually to a peak and falls away.",
+   "when": "A story with a climax.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Ascending",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "low > high",
+   "what": "The line mostly rises.",
+   "when": "Hope and growing effort.",
+   "suno": "Style: 'rising melody'.",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Blues bent third",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "1 b3 4 #4 5 b7",
+   "what": "The melody uses flattened and passing blue notes.",
+   "when": "Aching grit.",
+   "suno": "Style: 'bluesy blue notes'.",
+   "source": "https://viva.pressbooks.pub/openmusictheory/chapter/blues-melodies-and-the-blues-scale/"
+  },
+  {
+   "name": "Cascading (terrace)",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "falls, restart higher, falls",
+   "what": "Falling phrases each start above where the last ended.",
+   "when": "Waves of emotion.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Chorus leap",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "step ... LEAP",
+   "what": "A jump marks the chorus melody apart from the verse.",
+   "when": "A burst of lift.",
+   "suno": "[Chorus | soaring high notes]",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Descending",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "high > low",
+   "what": "The line mostly falls.",
+   "when": "Settling, sighing, resigned.",
+   "suno": "Style: 'falling melody'.",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Pendulum",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "wide swings up and down",
+   "what": "Large leaps swing across a wide range.",
+   "when": "Dramatic and yodel-like.",
+   "suno": "Style: 'wide leaping melody'.",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Stepwise line",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "1 2 3 2",
+   "what": "Notes move to their neighbours.",
+   "when": "Smooth and easy to sing.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Undulating",
+   "group": "6 Note and word",
+   "subgroup": "Melodic contour",
+   "pattern": "up down up down",
+   "what": "The line waves evenly and usually ends going down.",
+   "when": "Gentle and conversational.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Melodic_motion"
+  },
+  {
+   "name": "Ad-lib",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "line (yeah!)",
+   "what": "Improvised extra shouts or phrases around the lead.",
+   "when": "Loose live energy.",
+   "suno": "Put the ad-libs in (parentheses).",
+   "source": "https://en.wikipedia.org/wiki/Ad_libitum"
+  },
+  {
+   "name": "Belt",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "sustained high and loud",
+   "what": "A powerful held note in the full voice.",
+   "when": "Triumph or desperation.",
+   "suno": "[Chorus | belted]",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Falsetto lift",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "chest > head voice",
+   "what": "The voice flips into a light high register.",
+   "when": "Fragile or ecstatic.",
+   "suno": "[Verse | falsetto]",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Grace note",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "(d)E",
+   "what": "A tiny quick note crushed into the main one.",
+   "when": "A folk or country flick.",
+   "suno": "cannot be asked directly",
+   "source": "https://en.wikipedia.org/wiki/Grace_note"
+  },
+  {
+   "name": "Legato",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "taaa-aaa",
+   "what": "Notes flow into each other.",
+   "when": "Smooth and tender.",
+   "suno": "Style: 'legato vocals'.",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Melisma",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "a-a-a-ah",
+   "what": "Several notes are sung on one syllable.",
+   "when": "Overflowing feeling.",
+   "suno": "Style: 'melismatic vocals'.",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Slide (portamento)",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "A ~> E",
+   "what": "The voice or instrument glides between pitches.",
+   "when": "Longing and swagger.",
+   "suno": "Style: 'sliding vocals' or 'sliding 808s'.",
+   "source": "https://en.wikipedia.org/wiki/Portamento"
+  },
+  {
+   "name": "Staccato",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "ta . ta . ta",
+   "what": "Notes are cut short and separated.",
+   "when": "Crisp and playful.",
+   "suno": "Style: 'staccato delivery'.",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Trill",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "D E D E",
+   "what": "Fast alternation between two neighbouring notes.",
+   "when": "Sparkle and tension.",
+   "suno": "Style: 'vocal trills'.",
+   "source": "https://en.wikipedia.org/wiki/Trill_(music)"
+  },
+  {
+   "name": "Turn",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "D C B C",
+   "what": "A note is circled from above and below.",
+   "when": "An elegant curl.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.clementstheory.com/study/ornaments"
+  },
+  {
+   "name": "Vibrato",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "A~~~~",
+   "what": "A held note wavers slightly in pitch.",
+   "when": "Warmth and intensity.",
+   "suno": "Style: 'rich vibrato'.",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Vocal run",
+   "group": "6 Note and word",
+   "subgroup": "Ornaments and delivery",
+   "pattern": "quick note cascade",
+   "what": "A fast, often improvised string of notes.",
+   "when": "Showy emotional release.",
+   "suno": "Style: 'vocal runs'.",
+   "source": "https://help.suno.com/en/articles/9010177"
+  },
+  {
+   "name": "Delayed start",
+   "group": "6 Note and word",
+   "subgroup": "Pickups and placement",
+   "pattern": ". da da da",
+   "what": "The phrase begins after the downbeat.",
+   "when": "Hesitant and unsettled.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Downbeat start",
+   "group": "6 Note and word",
+   "subgroup": "Pickups and placement",
+   "pattern": "DUM da da",
+   "what": "The phrase begins squarely on beat 1.",
+   "when": "Stable and assured.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Pickup (anacrusis)",
+   "group": "6 Note and word",
+   "subgroup": "Pickups and placement",
+   "pattern": "da-da | DUM",
+   "what": "A few notes lead into the first downbeat.",
+   "when": "A running start.",
+   "suno": "Begin lines with short words like 'and' or 'so'.",
+   "source": "https://en.wikipedia.org/wiki/Anacrusis"
+  },
+  {
+   "name": "End-stressed phrase",
+   "group": "6 Note and word",
+   "subgroup": "Stress and words",
+   "pattern": "come BACK",
+   "what": "A phrase stressed on its second word needs its second note to be strongest.",
+   "when": "Clear meaning, no odd accent.",
+   "suno": "cannot be asked directly",
+   "source": "https://www.patpattison.com/perfect-match"
+  },
+  {
+   "name": "Line with breathing space",
+   "group": "6 Note and word",
+   "subgroup": "Stress and words",
+   "pattern": "key line . . .",
+   "what": "The most important line is followed by a gap.",
+   "when": "The words have time to sink in.",
+   "suno": "Put a blank line or [2-bar gap] after the key line.",
+   "source": "https://www.soundonsound.com/techniques/pat-pattison-writing-better-lyrics"
+  },
+  {
+   "name": "Matched stress",
+   "group": "6 Note and word",
+   "subgroup": "Stress and words",
+   "pattern": "DA da on strong weak",
+   "what": "Stressed syllables fall on strong notes and weak ones on weak notes.",
+   "when": "Natural, like someone really talking.",
+   "suno": "Count stresses when writing lyrics; keep matching lines the same length.",
+   "source": "https://www.patpattison.com/perfect-match"
+  },
+  {
+   "name": "Stressed rhyme",
+   "group": "6 Note and word",
+   "subgroup": "Stress and words",
+   "pattern": "de-SIRE / FIRE",
+   "what": "Rhyming sounds sit in the stressed syllables.",
+   "when": "Rhymes that actually ring.",
+   "suno": "Write rhymes on stressed syllables.",
+   "source": "https://online.berklee.edu/takenote/prosody-in-music-and-songwriting"
+  }
+ ]
+}
