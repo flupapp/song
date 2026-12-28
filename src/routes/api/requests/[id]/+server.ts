@@ -1,19 +1,10 @@
 import { auth } from '$lib/auth';
 import { db } from '$lib/server/db';
-import { account, songRequests } from '$lib/server/db/schema';
+import { songRequests } from '$lib/server/db/schema';
 import { eq } from 'drizzle-orm';
 import { env } from '$env/dynamic/private';
 import type { RequestHandler } from './$types';
-
-function getUserIdFromApiKey(): Promise<string | null> {
-	return db.query.account
-		.findMany({
-			where: eq(account.providerId, 'spotify'),
-			columns: { userId: true },
-			limit: 1
-		})
-		.then((accounts) => (accounts.length > 0 ? accounts[0].userId : null));
-}
+import { resolveSpotifyOwner } from '$lib/server/owner';
 
 async function authenticate(request: Request, url: URL): Promise<{ userId: string } | null> {
 	const apiKey = url.searchParams.get('key');
@@ -22,7 +13,7 @@ async function authenticate(request: Request, url: URL): Promise<{ userId: strin
 	if (apiKey !== null && apiKey !== configuredKey) return null;
 
 	if (apiKey !== null) {
-		const userId = await getUserIdFromApiKey();
+		const userId = await resolveSpotifyOwner(db, env.ALLOWED_EMAIL);
 		if (!userId) return null;
 		return { userId };
 	}
