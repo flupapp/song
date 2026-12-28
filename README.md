@@ -52,7 +52,7 @@ Before deploying the matching update, apply [`migrations/0001_matching_version.s
 
 ### Vercel database isolation
 
-Before deploying this change, configure the database variables in the Vercel project's **Settings → Environment Variables**. Missing or mismatched settings stop the application rather than falling back to another environment.
+Before deploying this change, configure the database variables for the Vercel project. Missing or mismatched settings stop the application rather than falling back to another environment. The flup deployment manages them in Infisical (`prod` syncs to Vercel Production, `staging` to Preview), so do not set them by hand in Vercel there; your own copy can use the project's **Settings → Environment Variables**.
 
 1. Create a separate libSQL/Turso database for previews and a token restricted to that database. Do not copy production data or reuse a production token.
 2. Scope `DATABASE_ENVIRONMENT=production`, the production `DATABASE_URL`, and the production `DATABASE_AUTH_TOKEN` to **Production** only. Remove Preview and Development targets from the production credentials.

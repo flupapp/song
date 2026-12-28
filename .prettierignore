@@ -8,3 +8,6 @@ bun.lockb
 # Miscellaneous
 /static/
 /drizzle/
+
+# Standalone Python and static HTML tool with its own style
+/chat-songs/

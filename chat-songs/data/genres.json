@@ -1,0 +1,205 @@
+{
+  "boom-bap": {
+    "suno": "boom bap hip hop", "bpm": [84, 96], "delivery": "rap",
+    "roles": {"verse": [4, 2.5, 3.5], "pre": [4, 2.0, 3.0], "hook": [4, 1.75, 2.5], "bridge": [4, 2.0, 3.0]},
+    "sound": "dusty drum break with swung hats, warm upright-style bass, chopped soul loop, vinyl grit",
+    "flow": "one bar per line, rhyme lands on beat 4, internal rhyme mid-bar, rest before the punchline",
+    "exclude": ["trap hi-hats", "four-on-the-floor kick"], "suits": "storytellers, long ranters, dry wit"
+  },
+  "trap": {
+    "suno": "trap", "bpm": [132, 150], "delivery": "rap",
+    "roles": {"verse": [4, 1.75, 2.75], "pre": [4, 1.5, 2.25], "hook": [4, 1.25, 2.0], "bridge": [4, 1.5, 2.5]},
+    "sound": "half-time snare, rolling triplet hats, long 808 slides, sparse dark keys",
+    "flow": "triplet runs then a gap, repeat the last word, ad-libs in parentheses fill the space",
+    "exclude": ["rock guitars", "orchestral strings"], "suits": "flexers, one-liners, emote spammers"
+  },
+  "uk-drill": {
+    "suno": "uk drill", "bpm": [138, 145], "delivery": "rap",
+    "roles": {"verse": [4, 2.0, 2.75], "pre": [4, 1.75, 2.5], "hook": [4, 1.5, 2.25], "bridge": [4, 1.75, 2.5]},
+    "sound": "syncopated snare on the fourth beat, sliding 808, skippy hats, minor piano loop",
+    "flow": "off-beat stresses, lines start late, punchy short words, stop-start delivery",
+    "exclude": ["melodic pop hook", "rock guitars"], "suits": "deadpan menace, insults, callouts"
+  },
+  "grime": {
+    "suno": "grime", "bpm": [138, 142], "delivery": "rap",
+    "roles": {"verse": [4, 2.25, 2.9], "pre": [4, 2.0, 2.75], "hook": [4, 1.5, 2.25], "bridge": [4, 2.0, 2.75]},
+    "sound": "square bass stabs, clipped syncopated drums, cold synth, empty space",
+    "flow": "hard consonants on every beat, eight-bar reload, repeat the first word for a run of lines",
+    "exclude": ["pop chorus", "acoustic guitar"], "suits": "aggressive banter, chat beef"
+  },
+  "uk-garage": {
+    "suno": "uk garage", "bpm": [130, 136], "delivery": "sung",
+    "roles": {"verse": [8, 1.0, 1.4], "pre": [8, 0.9, 1.25], "hook": [8, 0.6, 1.0], "bridge": [8, 0.75, 1.1]},
+    "sound": "skippy 2-step drums with swung hats, bouncy sub bass, organ stabs, chopped pitched vocals",
+    "flow": "push lines ahead of the beat, short breaths, hook small enough to chop",
+    "exclude": ["four-on-the-floor kick", "rock guitars"], "suits": "cheeky, flirty, casual"
+  },
+  "drum-and-bass": {
+    "suno": "drum and bass", "bpm": [170, 176], "delivery": "sung",
+    "roles": {"verse": [8, 0.9, 1.3], "pre": [8, 0.75, 1.1], "hook": [8, 0.6, 0.9], "bridge": [8, 0.75, 1.1]},
+    "sound": "rolling breakbeat, heavy reese bass, wide pads",
+    "flow": "vocal moves at half the drum speed, long vowels over fast drums",
+    "exclude": ["piano ballad", "trap hi-hats"], "suits": "restless, late-night, hyper"
+  },
+  "house": {
+    "suno": "house", "bpm": [122, 128], "delivery": "sung",
+    "roles": {"verse": [8, 0.75, 1.15], "pre": [8, 0.6, 1.0], "hook": [8, 0.5, 0.8], "bridge": [8, 0.6, 1.0]},
+    "sound": "four-on-the-floor kick, offbeat open hat, round bass, filtered chords",
+    "flow": "fewer words than you think, one phrase repeated is a hook",
+    "exclude": ["breakbeat", "rock guitars"], "suits": "mantra people, one-word repliers"
+  },
+  "festival-bounce": {
+    "suno": "festival bounce electro house", "bpm": [126, 132], "delivery": "chant",
+    "roles": {"verse": [8, 0.75, 1.15], "pre": [8, 0.6, 1.0], "hook": [8, 0.6, 1.0], "bridge": [8, 0.6, 1.0]},
+    "sound": "punchy four-on-the-floor kick, claps on two and four, rubbery offbeat bounce bass, big detuned synth lead, Latin percussion and horn stabs, chopped vocal samples",
+    "flow": "short chant phrases, open vowels that can be chopped, the drop riff belongs to the synth",
+    "exclude": ["rock guitars", "trap hi-hats"], "suits": "party anthem, chant hooks, meme mantras"
+  },
+  "hardstyle": {
+    "suno": "hardstyle", "bpm": [148, 155], "delivery": "shout",
+    "roles": {"verse": [8, 0.9, 1.3], "pre": [8, 0.75, 1.1], "hook": [8, 0.4, 0.75], "bridge": [8, 0.75, 1.1]},
+    "sound": "distorted reverse-bass kick, screeching lead, festival riser",
+    "flow": "spoken or shouted verses, drop phrase of three to six syllables on the kick",
+    "exclude": ["acoustic guitar", "swing drums"], "suits": "shouters, hype, gym energy"
+  },
+  "phonk": {
+    "suno": "drift phonk", "bpm": [128, 140], "delivery": "chant",
+    "roles": {"verse": [4, 1.25, 2.0], "pre": [4, 1.0, 1.75], "hook": [4, 0.75, 1.5], "bridge": [4, 1.0, 1.75]},
+    "sound": "cowbell melody, clipped distorted 808, memphis-style loop",
+    "flow": "sparse monotone chant, same rhythm every bar",
+    "exclude": ["pop singing", "strings"], "suits": "sigma bit, catchphrase repeaters"
+  },
+  "jersey-club": {
+    "suno": "jersey club", "bpm": [138, 145], "delivery": "chant",
+    "roles": {"verse": [8, 0.9, 1.4], "pre": [8, 0.75, 1.25], "hook": [4, 1.0, 1.75], "bridge": [8, 0.75, 1.25]},
+    "sound": "five-kick bounce, bed-squeak samples, chopped vocal stutters",
+    "flow": "hook fits the kick pattern, stutter the first syllable",
+    "exclude": ["rock guitars", "ballad"], "suits": "meme lines, spam"
+  },
+  "reggaeton": {
+    "suno": "reggaeton", "bpm": [88, 100], "delivery": "rap",
+    "roles": {"verse": [4, 2.0, 3.0], "pre": [4, 1.75, 2.5], "hook": [4, 1.5, 2.25], "bridge": [4, 1.75, 2.5]},
+    "sound": "dembow drums, deep sub, plucked synth hook",
+    "flow": "stress the last syllable against the dembow snare, open vowels, call and answer",
+    "exclude": ["rock guitars", "four-on-the-floor kick"], "suits": "bilingual chatters, party, teasing"
+  },
+  "pop-punk": {
+    "suno": "pop punk", "bpm": [160, 190], "delivery": "sung",
+    "roles": {"verse": [8, 1.1, 1.5], "pre": [8, 1.0, 1.25], "hook": [8, 0.75, 1.4], "bridge": [8, 0.75, 1.25]},
+    "sound": "palm-muted then open power chords, driving live drums, picked bass",
+    "flow": "eighth-note verses, stretched hook vowels, gang shout on the last line",
+    "exclude": ["808", "synth pads"], "suits": "complainers, bratty, fast typers"
+  },
+  "midwest-emo": {
+    "suno": "midwest emo", "bpm": [110, 150], "delivery": "sung",
+    "roles": {"verse": [8, 1.1, 1.6], "pre": [8, 1.0, 1.4], "hook": [8, 0.7, 1.1], "bridge": [8, 0.9, 1.5]},
+    "sound": "clean twinkly tapped guitar, loose live drums, melodic bass, trumpet optional",
+    "flow": "talk-sing, lines spill over the bar, unrhymed confessions, shouted hook",
+    "exclude": ["808", "polished pop"], "suits": "sincere overthinkers, sad and funny"
+  },
+  "garage-rock": {
+    "suno": "garage rock", "bpm": [120, 148], "delivery": "sung",
+    "roles": {"verse": [8, 1.0, 1.4], "pre": [8, 0.9, 1.25], "hook": [8, 0.6, 1.0], "bridge": [8, 0.75, 1.25]},
+    "sound": "fuzz guitar riff, room-mic drums, overdriven bass",
+    "flow": "vocal answers the riff, leave the last beat empty",
+    "exclude": ["autotune", "synths"], "suits": "blunt, grumpy, loud"
+  },
+  "post-punk": {
+    "suno": "post-punk", "bpm": [130, 160], "delivery": "spoken",
+    "roles": {"verse": [8, 0.9, 1.4], "pre": [8, 0.9, 1.3], "hook": [8, 0.6, 1.0], "bridge": [8, 0.9, 1.4]},
+    "sound": "motorik drums, high melodic bass, wiry chorus-pedal guitar",
+    "flow": "deadpan statements, repeat a flat sentence until it turns menacing",
+    "exclude": ["808", "stadium harmonies"], "suits": "deadpan, list-makers, oddly specific"
+  },
+  "grunge": {
+    "suno": "grunge", "bpm": [90, 122], "delivery": "sung",
+    "roles": {"verse": [8, 0.9, 1.3], "pre": [8, 0.75, 1.15], "hook": [8, 0.6, 1.0], "bridge": [8, 0.75, 1.15]},
+    "sound": "quiet verse bass and dry drums, loud distorted chorus",
+    "flow": "mumbled low verses, throat-open hook, quiet-loud contrast",
+    "exclude": ["808", "polished pop"], "suits": "apathetic, tired, sighing"
+  },
+  "metalcore": {
+    "suno": "metalcore", "bpm": [130, 170], "delivery": "shout",
+    "roles": {"verse": [8, 0.8, 1.3], "pre": [8, 0.75, 1.1], "hook": [8, 0.6, 1.0], "bridge": [8, 0.3, 0.6]},
+    "sound": "chugging drop-tuned riffs, double kick, clean-sung chorus, half-time breakdown",
+    "flow": "screamed verses, clean chorus, breakdown lines of two to five syllables",
+    "exclude": ["808 trap", "acoustic"], "suits": "ragers, ALL CAPS"
+  },
+  "nu-metal": {
+    "suno": "nu metal", "bpm": [88, 112], "delivery": "rap",
+    "roles": {"verse": [4, 1.75, 2.75], "pre": [8, 0.9, 1.4], "hook": [8, 0.75, 1.15], "bridge": [4, 1.25, 2.25]},
+    "sound": "down-tuned bouncing riff, turntable scratches, slapped bass",
+    "flow": "rapped verse, sung-screamed hook, whisper into explosion",
+    "exclude": ["808 trap", "synth pads"], "suits": "dramatic, fed up"
+  },
+  "folk-punk": {
+    "suno": "folk punk", "bpm": [140, 180], "delivery": "shout",
+    "roles": {"verse": [8, 1.2, 1.5], "pre": [8, 1.0, 1.4], "hook": [8, 0.75, 1.2], "bridge": [8, 0.9, 1.4]},
+    "sound": "hard-strummed acoustic, fiddle, stomping kick, gang vocals",
+    "flow": "wordy breathless lines, everyone shouts the refrain",
+    "exclude": ["808", "autotune"], "suits": "ranters, chat-as-community"
+  },
+  "country": {
+    "suno": "outlaw country", "bpm": [85, 118], "delivery": "sung",
+    "roles": {"verse": [8, 0.9, 1.4], "pre": [8, 0.9, 1.25], "hook": [8, 0.7, 1.1], "bridge": [8, 0.75, 1.25]},
+    "sound": "train-beat drums, telecaster twang, pedal steel, walking bass",
+    "flow": "plain speech, punchline on the last line of the verse",
+    "exclude": ["stadium rock", "pop polish"], "suits": "work stories, stubborn, earnest"
+  },
+  "country-waltz": {
+    "suno": "honky tonk waltz", "bpm": [84, 108], "delivery": "sung", "beats_per_bar": 3,
+    "roles": {"verse": [6, 1.0, 1.6], "pre": [6, 1.0, 1.5], "hook": [6, 0.8, 1.3], "bridge": [6, 0.9, 1.4]},
+    "sound": "3/4 brushed drums, upright bass on the one, fiddle, barroom piano",
+    "flow": "ONE two three, stress the first word, long held last syllable",
+    "exclude": ["4/4 beat", "808"], "suits": "maudlin about something dumb"
+  },
+  "sea-shanty": {
+    "suno": "sea shanty", "bpm": [92, 116], "delivery": "chant",
+    "roles": {"verse": [8, 1.0, 1.6], "pre": [8, 0.9, 1.4], "hook": [8, 0.9, 1.4], "bridge": [8, 0.9, 1.4]},
+    "sound": "stomps and claps, male choir, concertina",
+    "flow": "leader line then crowd reply, heavy first beat",
+    "exclude": ["electric guitar", "drum machine"], "suits": "group bits, rituals like gm and gn"
+  },
+  "ska-punk": {
+    "suno": "ska punk", "bpm": [150, 176], "delivery": "sung",
+    "roles": {"verse": [8, 1.1, 1.5], "pre": [8, 1.0, 1.3], "hook": [8, 0.75, 1.15], "bridge": [8, 0.9, 1.3]},
+    "sound": "offbeat guitar upstrokes, walking bass, trumpet and trombone",
+    "flow": "bounce off the offbeat, horns answer the vocal",
+    "exclude": ["808", "ballad"], "suits": "goofy but sincere, upbeat roasting"
+  },
+  "funk": {
+    "suno": "funk", "bpm": [98, 118], "delivery": "sung",
+    "roles": {"verse": [8, 1.1, 1.75], "pre": [8, 1.0, 1.5], "hook": [8, 0.6, 1.1], "bridge": [8, 0.75, 1.5]},
+    "sound": "slap bass, scratch guitar, tight dry drums, horn stabs",
+    "flow": "syncopate, hit the ONE hard, leave holes for the bass",
+    "exclude": ["808", "power ballad"], "suits": "smug, playful, confident"
+  },
+  "synthpop": {
+    "suno": "synthpop", "bpm": [100, 124], "delivery": "sung",
+    "roles": {"verse": [8, 0.9, 1.4], "pre": [8, 0.8, 1.2], "hook": [8, 0.7, 1.0], "bridge": [8, 0.75, 1.2]},
+    "sound": "gated drum machine, octave synth bass, bright lead",
+    "flow": "even, clipped verse; hook with two long notes",
+    "exclude": ["rock guitars", "rap"], "suits": "dry sincere, gamer melancholy"
+  },
+  "eurobeat": {
+    "suno": "eurobeat", "bpm": [150, 160], "delivery": "sung",
+    "roles": {"verse": [8, 1.0, 1.4], "pre": [8, 0.9, 1.3], "hook": [8, 0.8, 1.2], "bridge": [8, 0.9, 1.3]},
+    "sound": "galloping synth bass, brass stabs, key change into final hook",
+    "flow": "relentless eighths, huge vowels, zero irony",
+    "exclude": ["acoustic", "lo-fi"], "suits": "speedrunners, hype, big claims"
+  },
+  "hyperpop": {
+    "suno": "hyperpop", "bpm": [150, 172], "delivery": "sung",
+    "roles": {"verse": [8, 1.0, 1.5], "pre": [8, 0.9, 1.3], "hook": [8, 0.6, 1.0], "bridge": [8, 0.75, 1.25]},
+    "sound": "clipping kick, glitch chops, detuned saws, pitched vocals",
+    "flow": "stutter, sudden stops, emote names as vocal chops",
+    "exclude": ["acoustic guitar", "live band"], "suits": "chaotic emote spam"
+  },
+  "lofi-spoken": {
+    "suno": "lo-fi spoken word", "bpm": [68, 90], "delivery": "spoken",
+    "roles": {"verse": [4, 1.5, 2.75], "pre": [4, 1.5, 2.5], "hook": [4, 1.0, 2.0], "bridge": [4, 1.0, 2.75]},
+    "sound": "soft swung drum loop, rhodes, tape hiss",
+    "flow": "talk, pause, trail off",
+    "exclude": ["shouting", "big drums"], "suits": "3am confessions, late-night energy"
+  }
+}

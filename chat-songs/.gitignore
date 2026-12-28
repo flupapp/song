@@ -1,0 +1,18 @@
+# Everything generated or personal stays on your PC: chat logs, lyrics, audio, account details.
+.venv/
+__pycache__/
+/out/
+/library/
+/ledger.json
+/dashboard.html
+/data/suno.json
+/guide/data.js
+/guide/*/
+/analysis/data/
+/topics/data/
+/topics/*.json
+/studies/data.js
+/studies/references/
+/catalog/data.js
+*.mp3
+*.mid
