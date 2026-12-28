@@ -4,6 +4,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 import { createClient } from '@libsql/client';
 import { drizzle } from 'drizzle-orm/libsql';
 import * as schema from '../src/lib/server/db/schema';
@@ -46,10 +47,15 @@ test('a later lookup recovers a provider that failed on the initial lookup', asy
 				}
 			}
 		];
-		mock.module(new URL('../src/lib/server/db/index.ts', import.meta.url).pathname, () => ({ db }));
-		mock.module(new URL('../src/lib/server/platforms/index.ts', import.meta.url).pathname, () => ({
-			providers
+		mock.module(fileURLToPath(new URL('../src/lib/server/db/index.ts', import.meta.url)), () => ({
+			db
 		}));
+		mock.module(
+			fileURLToPath(new URL('../src/lib/server/platforms/index.ts', import.meta.url)),
+			() => ({
+				providers
+			})
+		);
 		// The lookup module must load after its database and providers are replaced.
 		const { lookupSong } = await import('../src/lib/server/lookup');
 		const initial = await lookupSong('https://open.spotify.com/track/123');
