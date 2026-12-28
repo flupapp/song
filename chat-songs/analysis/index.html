@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Song analysis</title>
+<link rel="stylesheet" href="../guide/app.css">
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:10px 0}
+select{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:5px 9px;color:var(--ink);max-width:min(520px,70vw)}
+audio{height:36px;max-width:100%}
+#embed iframe{width:100%;max-width:760px;height:150px;border:0;border-radius:8px}
+th button{border:0;background:none;padding:0;color:inherit;font-weight:600}
+input[type=search]{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:5px 9px;color:var(--ink);width:min(360px,100%)}
+td.na{color:var(--dim);font-style:italic}
+#splits{display:flex;flex-wrap:wrap;gap:1px;align-items:flex-end;margin:8px 0}
+#splits button{width:8px;height:64px;padding:0;border:0;border-radius:0;background:var(--panel);display:flex;align-items:flex-end}
+#splits button.first{margin-left:6px}#splits i{display:block;width:100%;background:var(--dim)}
+#splits button.on i{background:var(--chorus)}#splits button.on{outline:2px solid var(--chorus)}
+table.steps{width:auto;border-collapse:separate;border-spacing:2px;background:none}
+table.steps td{width:28px;height:24px;padding:0;background:var(--panel);border:0;border-radius:3px}
+table.steps td.beat{border-left:3px solid var(--line)}table.steps td.hit{background:var(--link)}
+table.steps td.soft{background:color-mix(in srgb,var(--link) 45%,var(--panel))}
+table.steps td:last-child{width:auto;padding:0 8px}table.steps th{padding:2px 6px;border:0}
+.group{margin-top:22px}
+.deck{position:static}
+.line{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0;cursor:pointer}
+.line.on{border-color:var(--link);border-width:2px}
+.line .text b{text-decoration:underline;text-underline-offset:4px}
+.line .text mark{background:color-mix(in srgb,var(--chorus) 35%,transparent);color:inherit;border-radius:3px}
+.line .nums{color:var(--dim);font-size:.85rem}
+.strip{position:relative;height:46px;margin-top:4px}
+.strip i{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.strip i.one{width:2px;background:var(--ink)}
+.strip i span{position:absolute;bottom:0;left:3px;font-style:normal;font-size:.65rem;color:var(--dim)}
+.strip b{position:absolute;font-weight:400;font-size:.8rem;white-space:nowrap;border-left:2px solid var(--dim);padding-left:2px;line-height:1.1}
+.strip b.stress{font-weight:700;border-color:var(--verse)}.strip b.focus{color:var(--chorus);border-color:var(--chorus)}
+#roll{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px;position:relative}
+#roll canvas{display:block}
+.curve{width:100%;height:80px;background:var(--panel);border:1px solid var(--line);border-radius:6px;display:block}
+#compare td{min-width:170px;max-width:260px;font-size:.82rem}#compare td:first-child{min-width:150px;font-weight:600}
+#compare{max-height:70vh;overflow:auto}#compare th{position:sticky;top:0;background:var(--panel);z-index:1}
+</style>
+</head>
+<body>
+<header>
+  <h1>Song analysis</h1>
+  <nav class="pages"><a href="../dashboard.html">Make a song</a><a href="../guide/index.html">Song anatomy</a><a href="index.html" aria-current="page">Analysis</a><a href="../topics/index.html">Chat topics</a><a href="../training/index.html">Training</a><a href="../studies/index.html">Studies</a><a href="../catalog/index.html">Catalogs</a></nav>
+</header>
+
+<div class="deck">
+  <div class="controls">
+    <label>Song <select id="song"></select></label>
+    <audio id="audio" controls preload="none"></audio>
+    <span id="have"></span>
+  </div>
+  <div id="embed" hidden></div>
+  <nav id="tabs" role="tablist"></nav>
+</div>
+<main id="panel"></main>
+
+<script src="data/index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

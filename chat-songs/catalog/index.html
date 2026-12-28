@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalogs</title>
+<link rel="stylesheet" href="../guide/app.css">
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:12px 18px;margin:12px 0;align-items:end}
+.controls label{display:grid;gap:2px;color:var(--dim);font-size:.85rem}
+select,input{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:5px 9px;color:var(--ink)}
+th button{border:0;background:none;padding:0;color:inherit;font-weight:600}
+td code{white-space:pre;font-size:.8rem;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <h1>Catalogs</h1>
+  <nav class="pages"><a href="../dashboard.html">Make a song</a><a href="../guide/index.html">Song anatomy</a><a href="../analysis/index.html">Analysis</a><a href="../topics/index.html">Chat topics</a><a href="../training/index.html">Training</a><a href="../studies/index.html">Studies</a><a href="index.html" aria-current="page">Catalogs</a></nav>
+</header>
+<nav id="tabs" role="tablist"></nav>
+<main id="panel"></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

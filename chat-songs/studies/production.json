@@ -1,0 +1,654 @@
+{
+  "title": "How producers make songs, and what that means for Suno",
+  "summary": "Producers work in a DAW: they write a loop, build drums, chords and bass, arrange it into sections, work on vocals, mix, then master. Suno does most of that in one step from your words. Your job is to ask clearly, check the result by ear, and fix sections or stems. Learn structure, drum and tempo words, and careful listening first.",
+  "sections": [
+    {
+      "heading": "The short version",
+      "paragraphs": [
+        "A DAW (digital audio workstation) is the program where a producer records, writes, arranges and mixes music. FL Studio, Ableton Live, Logic Pro and Reaper are all DAWs.",
+        "In a DAW the producer controls every part by hand. In Suno you describe what you want, generate, listen, and then repair or reshape. Your main tools are words and your ears (inferred).",
+        "You do not need to learn a whole DAW to make better Suno songs. You do need the words for what you hear, so you can ask for it and check that you got it (inferred)."
+      ],
+      "bullets": [],
+      "table": null
+    },
+    {
+      "heading": "Stages from idea to master",
+      "paragraphs": [
+        "The order below is a teaching order (inferred). Real producers jump back and forth. FL Studio's own manual lists a similar path: load instruments, compose, arrange, mix, export, then master.",
+        "Words used here. Arrangement: putting short patterns into a full song. Mixing: balancing all the parts so they work together. Mastering: the last polish on the finished stereo file, including its loudness. Stereo means two channels, left and right."
+      ],
+      "bullets": [
+        "1. Idea: a feeling, a title, a beat or a melody to start from.",
+        "2. Loop: a short repeating piece with drums, chords and bass.",
+        "3. Writing: melody, lyrics and hook. A hook is the catchy bit people remember.",
+        "4. Sound choice: pick or build the instrument sounds, or take samples.",
+        "5. Arrangement: intro, verses, choruses, builds, drops, outro.",
+        "6. Recording and vocal work: record, pick the best takes, tune, clean up.",
+        "7. Mixing: levels, left-right placement, EQ, compression, reverb.",
+        "8. Mastering and export: final tone and loudness, then save the file."
+      ],
+      "table": null
+    },
+    {
+      "heading": "The parts of a DAW",
+      "paragraphs": [
+        "All four DAWs share the same ideas under different names."
+      ],
+      "bullets": [
+        "Signal chain: the line of effects a sound passes through, one after another. Order matters.",
+        "A common starting order is gate, compressor, EQ, then reverb or delay. It is a habit, not a law. A gate mutes sound that falls below a set level, to clean up gaps.",
+        "FL Studio is a bit different. Its Channel Rack holds instruments. A pattern holds notes for any of them. The Playlist lines up patterns and audio. Playlist lanes are not tied to one mixer channel.",
+        "Logic Pro calls the pieces on a track regions, and each track feeds a channel strip in its mixer.",
+        "Reaper calls the pieces media items. It can record, arrange, mix and master, and loads common plugin formats."
+      ],
+      "table": {
+        "head": [
+          "Part",
+          "What it is",
+          "Why you care"
+        ],
+        "rows": [
+          [
+            "Track",
+            "A lane for one part, such as drums or vocals. It holds clips and effects.",
+            "Separate tracks mean you can change one part without touching the rest (inferred)."
+          ],
+          [
+            "Clip (region, item)",
+            "One piece of music on a track: a drum pattern, a bassline, a vocal line, even a whole song.",
+            "Arranging is mostly copying, moving and removing clips (inferred)."
+          ],
+          [
+            "Audio",
+            "Recorded sound.",
+            "Suno gives you audio."
+          ],
+          [
+            "MIDI",
+            "Instructions such as 'play this note this loud now'. It is not sound. An instrument turns it into sound.",
+            "You can fix one wrong note or swap the instrument."
+          ],
+          [
+            "Piano roll",
+            "A grid editor for MIDI notes. Time runs across, pitch (how high or low) runs up.",
+            "This is where chords, bass and drum hits get drawn."
+          ],
+          [
+            "Mixer",
+            "Volume, pan (left-right position), mute, solo (hear one alone) and sends for each track.",
+            "This is where balance happens."
+          ],
+          [
+            "Send and return",
+            "A send feeds part of a track into a shared effect on a return track.",
+            "One reverb can serve many tracks."
+          ],
+          [
+            "Main (master) track",
+            "Where all tracks end up before the output.",
+            "Final polish goes here."
+          ],
+          [
+            "Plugin (device)",
+            "An add-on instrument (makes sound) or effect (changes sound). VST and Audio Units are common formats.",
+            "Suno Studio does not load VST or Audio Units."
+          ],
+          [
+            "Automation",
+            "A control that moves by itself over the song, such as a volume or filter change.",
+            "It makes sections build and breathe (inferred)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Drums and tempo",
+      "paragraphs": [
+        "Tempo is speed, measured in BPM (beats per minute). A beat is the steady pulse you tap your foot to. A bar is a group of beats, four in most of these examples.",
+        "Producers program drums by switching hits on in a step grid or by drawing them in the piano roll. The kick is the low thump. The snare or clap is the sharp crack. Hats (hi-hats) are the small ticking cymbals."
+      ],
+      "bullets": [
+        "Four on the floor: a kick on every beat. Common in house and techno.",
+        "Backbeat: snare or clap on beats 2 and 4.",
+        "The same pattern can serve different styles. Ableton's lesson shows that a basic rock beat and a classic house beat are very close, with different tempo and small changes in kick and hats.",
+        "Typical ranges from Ableton: hip-hop 60-100 BPM, house 115-130, techno and trance 120-140, dubstep 135-145, drum and bass 160-180."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Notes, chords, bass and melody",
+      "paragraphs": [
+        "A scale is a set of notes in order from low to high. The key is the home note and scale a song is built on. Major tends to sound bright. Minor is the other common type and is often described as darker.",
+        "A chord is several pitches played at the same time. A chord progression is a series of chords. Numbers name chords by their place in the scale.",
+        "A bassline is a pattern of low notes. It often supports the chords and plays against or with the drum rhythm. A melody is the main tune."
+      ],
+      "bullets": [
+        "1-5-6-4 is a progression behind hundreds of pop songs.",
+        "Producers often lock the piano roll to one scale so that wrong notes are hard to place.",
+        "In dance music, a short chord loop often repeats under the hook.",
+        "Nobody owns basic building blocks such as scales, chords and arpeggios (chord notes played one at a time)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Sound design",
+      "paragraphs": [
+        "Sound design is building a sound instead of picking a finished one. The usual tool is a synth (synthesizer), which makes sound electronically."
+      ],
+      "bullets": [
+        "Oscillator: the part of a synth that makes the raw tone (inferred).",
+        "Filter: lets some of the sound through and turns other parts down. A low-pass filter keeps lows and cuts highs. More highs sound brighter, fewer sound darker.",
+        "Cutoff: the point where the filter starts to cut. Sweeping it open or closed is a classic move.",
+        "Envelope: a shape that controls how something changes over one note. The usual four stages are attack, decay, sustain and release (ADSR): how it starts, falls, holds and fades.",
+        "LFO (low-frequency oscillator): a slow repeating wobble applied to another setting, such as pitch."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Sampling",
+      "paragraphs": [
+        "Sampling means putting part of an existing recording into a new one. Producers cut it into slices, move them around, and change speed or pitch (inferred). Live can change a sample's speed without changing its pitch. It calls this warping.",
+        "A recording and the song written inside it are two separate copyrights. Using a sample can need permission from both owners. Interpolation means re-playing part of a song yourself instead of using the recording. It can still need the songwriter's permission."
+      ],
+      "bullets": [
+        "There is no safe number of seconds. The US Copyright Office calls the 'seven seconds is fine' idea false.",
+        "Saying 'no copyright infringement intended' does not protect you.",
+        "Beats bought from beat stores are usually licences with limits. Read them, and ask if the beat contains samples.",
+        "Suno v6 says it can sample a riff from a source you give it. Only feed it material you have the right to use (inferred)."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Vocal chain and tuning",
+      "paragraphs": [
+        "A vocal chain is the set of effects on the voice, in order. Comping means building one best performance from several takes (recorded tries). Tuning (pitch correction) moves sung notes onto the right pitch. Auto-Tune and Melodyne are common tools."
+      ],
+      "bullets": [
+        "Record a clean performance first. Processing cannot replace a good take.",
+        "One example chain from Sound On Sound: gate, de-esser, compressor, second compressor, EQ, light warm distortion. A de-esser turns down harsh 's' sounds.",
+        "Put clean-up tools such as the de-esser before compression, because compression exaggerates problems.",
+        "That article applies pitch correction after the vocal is clean and level. It warns that it is easy to overdo.",
+        "Its compressor starting point: ratio 4:1, up to about 6 dB of turn-down, then a second stage only for the loudest peaks.",
+        "Its EQ starting points: cut unneeded lows below about 100 Hz; if boxy or nasal, cut a little between 200 Hz and 1.5 kHz; for presence, boost a little between 2 and 7 kHz; for 'air', boost above 10 kHz. Hz (hertz) measures pitch region; kHz is thousands of hertz."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Arrangement, builds and drops",
+      "paragraphs": [
+        "Songs are often built in blocks of 4, 8 or 16 bars. Verse: the story part, with new words each time. Pre-chorus: the lift into the chorus. Chorus: the repeated main part. Bridge: a contrasting part. Intro and outro open and close.",
+        "Drop: in electronic music, the moment of most energy. Build: the rising part before it. Breakdown: a quieter part, often with no kick. A riser is a sound that climbs into the next section.",
+        "The key trick is contrast. A drop hits because something was missing just before it. The table is one example plan for a 128 BPM dance track from a company that sells an AI DAW. Treat it as a template, not a rule."
+      ],
+      "bullets": [
+        "Typical build: the snare roll gets twice as fast in steps, a sound rises in pitch, the bass is out, and the kick drops away for the last bar.",
+        "Use one main hook in the drop, not several at once.",
+        "Keep the low notes simple: kick and bass should not fight for the same moment."
+      ],
+      "table": {
+        "head": [
+          "Section",
+          "Bars",
+          "What is playing"
+        ],
+        "rows": [
+          [
+            "Intro",
+            "16",
+            "Kick and hats, a hint of the hook"
+          ],
+          [
+            "Build 1",
+            "8",
+            "Snare roll and riser, bass removed, kick cut in the last bar"
+          ],
+          [
+            "Drop 1",
+            "16",
+            "Kick, sub bass, big chords, lead hook"
+          ],
+          [
+            "Breakdown",
+            "16",
+            "No kick, soft chords and the hook"
+          ],
+          [
+            "Build 2",
+            "8",
+            "Longer, faster roll and a short silence"
+          ],
+          [
+            "Drop 2",
+            "16",
+            "Drop 1 plus one new layer or a changed hook"
+          ],
+          [
+            "Outro",
+            "16",
+            "Layers leave every 4 bars"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Mix tools: EQ, compression, sidechain, reverb",
+      "paragraphs": [
+        "EQ (equalizer) turns chosen pitch regions up or down. A high-pass filter cuts lows below a point. A low-pass filter cuts highs above a point. The high-pass is one of the most useful clean-up tools.",
+        "A compressor turns loud moments down automatically. Threshold: the level where it starts. Ratio: how hard it pushes back. At 4:1, a signal 4 dB over the threshold comes out only 1 dB over. Attack: how fast it reacts. Release: how fast it lets go. dB (decibel) is the unit for level.",
+        "Sidechain compression lets one sound control the compressor on another. The classic dance case: each kick turns the bass and chords down for a moment. This makes room for the kick and creates a pulse called pumping.",
+        "Reverb is the wash of echoes that makes a sound seem to be in a space. Decay time is how long the tail lasts. Pre-delay is a short gap before the reverb starts."
+      ],
+      "bullets": [
+        "Use EQ and compression only with a clear reason. Compare with the effect switched off.",
+        "Longer pre-delay keeps a lead vocal up front and clear.",
+        "Busy, fast parts usually need shorter reverb than slow, sparse ones.",
+        "For pumping: fast attack, and set the release by ear to the tempo. Too long a release blurs the effect."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Mastering and loudness targets",
+      "paragraphs": [
+        "Mastering works on the finished mix. Common tools are EQ, a compressor and a limiter. A limiter is a very strong compressor that sets a ceiling peaks cannot pass. It is how a track is made louder.",
+        "LUFS is a unit for average loudness as people hear it, measured by the ITU 1770 standard. Integrated LUFS means the average over the whole song. True peak is the highest level of the real wave, including peaks between digital samples (inferred).",
+        "Streaming services can turn songs up or down to even them out. This is loudness normalization. Spotify's numbers are below. Its web player and third-party devices such as TVs and speakers do not normalize.",
+        "These are Spotify's figures. Other services have their own rules, which I did not check."
+      ],
+      "bullets": [
+        "Over-processing is the most common mastering mistake. If it is not broken, do not fix it.",
+        "Compare against commercial reference tracks: songs you like in the same style.",
+        "Louder is not automatically better. Spotify turns louder masters down, and very loud ones risk more distortion after conversion."
+      ],
+      "table": {
+        "head": [
+          "Spotify item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Default (Normal) playback level",
+            "-14 LUFS"
+          ],
+          [
+            "Premium listener options",
+            "Loud -11 LUFS, Quiet -19 LUFS"
+          ],
+          [
+            "Suggested master loudness",
+            "-14 LUFS integrated"
+          ],
+          [
+            "True peak ceiling",
+            "Below -1 dB true peak"
+          ],
+          [
+            "If your master is louder than -14 LUFS",
+            "Keep true peak below -2 dB"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What Suno gives you (checked December 2026)",
+      "paragraphs": [
+        "Suno changes often. Features and plan limits may differ by the time you read this. The current models are the v6 family. All older models are retired.",
+        "Custom or Advanced mode lets you write lyrics and a style text (a description of genre, mood, instruments and voice)."
+      ],
+      "bullets": [
+        "v6 can change one section from a plain-language request while keeping the rest, and can change a single word or line.",
+        "Variety slider: it rewrites your style prompt to add variety. Set it to 0 to keep your own style words.",
+        "Weirdness slider: safe to chaos, 50% is normal. Style Influence: how closely it follows the style text. Audio Influence appears when you upload audio.",
+        "Max Mode costs more credits. Suno suggests it for songs over two minutes, close covers and steady vocals.",
+        "Exclude field: list things you do not want.",
+        "Cover: a new style that keeps the melody. The help article says it is for songs you created and needs Pro or Premier.",
+        "Remaster: a new version with small mix changes. Strength is Subtle, Normal or High. It is not for changing lyrics or style.",
+        "Extend adds to a song. Replace Section regenerates a highlighted part. Edit Lyrics makes two new versions, and other parts may sound a little different.",
+        "Stems (separate files per part) need Pro or Premier. Auto Split gives up to 12 stems for 50 credits. Split from Mix pulls one part for 10 credits. Advanced Split is Premier only.",
+        "Suno Studio 2.0 is a browser DAW with MIDI, piano roll, a wavetable synth, automation and effects (compressor, EQ, reverb, delay, distortion, gate, convolution). It exports WAV or MP3. It does not load VST or Audio Units. Its help page lists Premier and Platinum plans."
+      ],
+      "table": null
+    },
+    {
+      "heading": "Stage by stage: producer, Suno, and what to check",
+      "paragraphs": [
+        "'Lyrics tags' means short section labels in square brackets inside the lyrics box, such as a chorus or bridge label. I found no official Suno page that defines them. Treat tags as strong hints, not commands (inferred).",
+        "All Suno matches and listening checks in this table are my judgement unless the feature itself is described in the section above (inferred)."
+      ],
+      "bullets": [],
+      "table": {
+        "head": [
+          "Stage",
+          "What a producer does",
+          "Suno equivalent",
+          "What to check in the result"
+        ],
+        "rows": [
+          [
+            "Idea",
+            "Chooses mood, genre, speed, and a title or hook.",
+            "Style text, plus a title.",
+            "Can you hum or say the hook after one listen? Is the mood right?"
+          ],
+          [
+            "Tempo and drums",
+            "Sets BPM. Programs kick, snare, hats.",
+            "Style text (genre, BPM, drum feel). Exclude for unwanted sounds.",
+            "Tap along. Is the speed right? Is the backbeat there? Does the groove stay steady?"
+          ],
+          [
+            "Chords and key",
+            "Picks key and chord loop.",
+            "Style text (major or minor, mood). Cover keeps the melody when restyling. Exact chords: no reliable control; Studio MIDI if you play them yourself.",
+            "Does it sound as bright or dark as you wanted? Any sour notes?"
+          ],
+          [
+            "Bass",
+            "Writes a low line that supports chords and kick.",
+            "Style text (bass type). Stems to hear it alone.",
+            "Can you hear the bass on headphones and small speakers? Do kick and bass blur together?"
+          ],
+          [
+            "Melody and lyrics",
+            "Writes the tune and words, often around a hook.",
+            "Lyrics box. Lyrics tags for sections. Edit Lyrics for fixes.",
+            "Are words clear and correct? Do syllables fit the rhythm? Does the chorus stand out?"
+          ],
+          [
+            "Sound design",
+            "Builds synth tones with filters, envelopes and LFOs.",
+            "Style text only, in Suno's generator. Studio 2.0 has a synth and effects.",
+            "Does the lead sound like your description, or generic?"
+          ],
+          [
+            "Sampling",
+            "Cuts and reshapes existing audio. Clears the rights.",
+            "Audio upload, v6 sampling request, or Cover.",
+            "Do you have the rights? Is the borrowed part used on purpose?"
+          ],
+          [
+            "Arrangement and drop",
+            "Orders sections, builds tension, takes parts away, drops.",
+            "Lyrics tags, style text, Extend, Replace Section, moving or cropping sections in the song editor.",
+            "Does energy drop before the drop and jump at it? Any section too long? Does the ending finish properly?"
+          ],
+          [
+            "Recording vocals",
+            "Records takes and comps the best one.",
+            "Lyrics box and style text for voice. Voices (your own voice) on Pro or Premier. Regenerate to get new takes.",
+            "Same voice all the way through? Mispronounced words? Odd breaths or glitches?"
+          ],
+          [
+            "Tuning and vocal chain",
+            "Tunes, de-esses, compresses, EQs.",
+            "Nothing direct in the generator. Vocal stem, then Studio effects or another DAW.",
+            "Harsh 's' sounds, robotic pitch, muffled or buried voice."
+          ],
+          [
+            "Mixing",
+            "Balances levels, pan, EQ, compression, sidechain, reverb.",
+            "Style text (dry, wide, punchy). Remaster for small changes. Stems into Studio or a DAW for real control.",
+            "Voice clear over the music? Low end muddy? Too much reverb? Still fine at low volume?"
+          ],
+          [
+            "Mastering and loudness",
+            "Final EQ, compression, limiting. Meets loudness and peak targets.",
+            "Remaster for polish. No Suno setting for a LUFS or true peak target was found in the pages read. Otherwise nothing: measure in a DAW or meter.",
+            "Measure integrated LUFS and true peak. Compare with a reference song at matched volume."
+          ],
+          [
+            "Export",
+            "Renders the final file.",
+            "Download song, or Studio export as WAV or MP3.",
+            "Correct version? Clean start and end? No cut-off reverb tail?"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What to learn first as a Suno user",
+      "paragraphs": [
+        "This ranking is my advice, not a sourced fact (inferred). It puts skills that change what you ask for and what you keep ahead of skills that need hand work in a DAW."
+      ],
+      "bullets": [
+        "First week: after each generation, write down the sections you hear and count bars. This trains your ear for structure (inferred).",
+        "Then make one change per try, so you learn what each word or slider does (inferred).",
+        "Keep two or three reference songs for your style and compare often.",
+        "Try Ableton's free browser lessons Learning Music (beats, chords, bass, structure) and Learning Synths (sound).",
+        "Pick up a DAW only when you want to fix something Suno will not fix by regenerating. Studio 2.0, Reaper (60-day free trial), Ableton, FL Studio or Logic all cover the basics (inferred)."
+      ],
+      "table": {
+        "head": [
+          "Priority",
+          "Skill",
+          "Why"
+        ],
+        "rows": [
+          [
+            "1",
+            "Hearing structure: bars, sections, build, drop",
+            "You can judge and fix arrangement with Extend and section editing."
+          ],
+          [
+            "2",
+            "Tempo, genre and drum vocabulary",
+            "Better style text. Faster to say what is wrong."
+          ],
+          [
+            "3",
+            "Hooks and singable lyrics",
+            "Lyrics are the part you control most exactly."
+          ],
+          [
+            "4",
+            "Critical listening with reference songs",
+            "A banger is mostly picking the best take and rejecting weak ones."
+          ],
+          [
+            "5",
+            "Section editing: replace, extend, crop",
+            "Fixes one weak part without losing a good song."
+          ],
+          [
+            "6",
+            "Key, major and minor, simple progressions",
+            "Helps you describe mood and spot sour notes."
+          ],
+          [
+            "7",
+            "Levels and EQ on stems, then compression and reverb",
+            "Small mix fixes on a song worth keeping."
+          ],
+          [
+            "8",
+            "Loudness metering",
+            "Only matters when you release."
+          ],
+          [
+            "9",
+            "Sound design, MIDI, detailed mixing",
+            "Deep skills. Learn when you want hand control."
+          ]
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "Ableton Live manual: Live Concepts",
+      "url": "https://www.ableton.com/en/manual/live-concepts/"
+    },
+    {
+      "label": "Ableton Live manual: Mixing",
+      "url": "https://www.ableton.com/en/manual/mixing/"
+    },
+    {
+      "label": "Ableton Live manual: Automation",
+      "url": "https://www.ableton.com/en/manual/automation-and-editing-envelopes/"
+    },
+    {
+      "label": "FL Studio manual: basic workflow",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_workflow.htm"
+    },
+    {
+      "label": "Logic Pro help: tracks overview",
+      "url": "https://help.apple.com/logicpro/mac/10.1/en.lproj/lgcpd9638760.html"
+    },
+    {
+      "label": "Reaper: about",
+      "url": "https://www.reaper.fm/about.php"
+    },
+    {
+      "label": "Learning Music: tempo and genre",
+      "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html"
+    },
+    {
+      "label": "Learning Music: backbeats",
+      "url": "https://learningmusic.ableton.com/make-beats/backbeats.html"
+    },
+    {
+      "label": "Learning Music: rock and house",
+      "url": "https://learningmusic.ableton.com/make-beats/rock-and-house.html"
+    },
+    {
+      "label": "Learning Music: keys and scales",
+      "url": "https://learningmusic.ableton.com/notes-and-scales/keys-and-scales.html"
+    },
+    {
+      "label": "Learning Music: 1-5-6-4 progression",
+      "url": "https://learningmusic.ableton.com/chords/1-5-6-4.html"
+    },
+    {
+      "label": "Learning Music: song structure",
+      "url": "https://learningmusic.ableton.com/song-structure/song-structure.html"
+    },
+    {
+      "label": "Learning Music: beat and tempo",
+      "url": "https://learningmusic.ableton.com/make-beats/beat-and-tempo.html"
+    },
+    {
+      "label": "Learning Music: bars",
+      "url": "https://learningmusic.ableton.com/make-beats/bars.html"
+    },
+    {
+      "label": "Learning Music: chords",
+      "url": "https://learningmusic.ableton.com/chords/chords.html"
+    },
+    {
+      "label": "Learning Music: basslines",
+      "url": "https://learningmusic.ableton.com/make-basslines/make-basslines.html"
+    },
+    {
+      "label": "Learning Synths: envelopes",
+      "url": "https://learningsynths.ableton.com/en/envelopes/synthesizer-envelopes"
+    },
+    {
+      "label": "Learning Synths: filters",
+      "url": "https://learningsynths.ableton.com/en/filters/filters-in-synthesizers"
+    },
+    {
+      "label": "Learning Synths: LFOs",
+      "url": "https://learningsynths.ableton.com/en/lfos/modulating-pitch-with-oscillators"
+    },
+    {
+      "label": "Sound On Sound: vocal processing (2008)",
+      "url": "https://www.soundonsound.com/techniques/vocal-processing"
+    },
+    {
+      "label": "Sound On Sound: using plug-ins (2002)",
+      "url": "https://www.soundonsound.com/techniques/using-plug-ins"
+    },
+    {
+      "label": "Sound On Sound: compression controls",
+      "url": "https://www.soundonsound.com/techniques/compression-what-do-all-those-knobs-do"
+    },
+    {
+      "label": "Sound On Sound: side-chain compression (2010)",
+      "url": "https://www.soundonsound.com/techniques/live-side-chain-compression"
+    },
+    {
+      "label": "Sound On Sound: EQ controls",
+      "url": "http://www.soundonsound.com/sound-advice/eq-what-do-all-those-knobs-do"
+    },
+    {
+      "label": "Sound On Sound: reverb controls",
+      "url": "https://www.soundonsound.com/techniques/reverb-what-do-all-those-knobs-do"
+    },
+    {
+      "label": "Sound On Sound: home mastering tips (1999)",
+      "url": "https://www.soundonsound.com/sound-advice/20-tips-home-mastering"
+    },
+    {
+      "label": "Veena Studio: EDM build and drop guide (vendor page)",
+      "url": "https://www.veena.studio/make/edm"
+    },
+    {
+      "label": "US Copyright Office: sampling and interpolation guide (PDF)",
+      "url": "https://www.copyright.gov/music-modernization/educational-materials/Sampling-Interpolations-Beat-Stores-and-More-An-Introduction-for-Musicians-Using-Preexisting.pdf"
+    },
+    {
+      "label": "Spotify for Artists: loudness normalization",
+      "url": "https://support.spotify.com/us/artists/article/loudness-normalization/"
+    },
+    {
+      "label": "Suno: official overview (llms.txt)",
+      "url": "https://suno.com/llms.txt"
+    },
+    {
+      "label": "Suno help: v6 FAQ",
+      "url": "https://help.suno.com/en/articles/13924481"
+    },
+    {
+      "label": "Suno help: Studio 2.0",
+      "url": "https://help.suno.com/en/articles/13670529"
+    },
+    {
+      "label": "Suno help: stems",
+      "url": "https://help.suno.com/en/articles/13925185"
+    },
+    {
+      "label": "Suno help: make a song longer (Extend)",
+      "url": "https://help.suno.com/en/articles/2409601"
+    },
+    {
+      "label": "Suno help: song editor",
+      "url": "https://help.suno.com/en/articles/6141505"
+    },
+    {
+      "label": "Suno help: replace a section",
+      "url": "https://help.suno.com/en/articles/3271873"
+    },
+    {
+      "label": "Suno help: edit lyrics",
+      "url": "https://help.suno.com/en/articles/15021953"
+    },
+    {
+      "label": "Suno help: what is a Cover",
+      "url": "https://help.suno.com/en/articles/2872257"
+    },
+    {
+      "label": "Suno help: Remaster",
+      "url": "https://help.suno.com/en/articles/8105281"
+    },
+    {
+      "label": "Suno help: creative sliders",
+      "url": "https://help.suno.com/en/articles/6141377"
+    },
+    {
+      "label": "Suno help: exclude",
+      "url": "https://help.suno.com/en/articles/3161921"
+    },
+    {
+      "label": "Suno help: music glossary",
+      "url": "https://help.suno.com/en/articles/9010177"
+    }
+  ],
+  "open_questions": [
+    "Which Suno plan do you have? Stems, section editing and Studio are paid features.",
+    "Which styles do you most want to make? Tempo, drums and drop advice depend on it.",
+    "How well does v6 follow bracket section tags and a requested BPM or key? No official figure was found. Test with a few generations.",
+    "Can the Studio 2.0 compressor be side-chained, and does Studio have a limiter or loudness meter? The help page read does not say.",
+    "Where will you release songs? Loudness rules were checked for Spotify only.",
+    "Do you have the rights for any audio you upload or sample? Check Suno's terms before releasing."
+  ]
+}

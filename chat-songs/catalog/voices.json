@@ -1,0 +1,1607 @@
+{
+  "title": "Singing voice",
+  "sites": [
+    {
+      "name": "NCVS tutorials (National Center for Voice and Speech)",
+      "url": "https://ncvs.org/tutorials",
+      "why": "Free science lessons on how sound is made, how the vocal tract filters it, vowel changes and loudness."
+    },
+    {
+      "name": "The Voice Foundation: how voice is produced",
+      "url": "https://voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/",
+      "why": "A short, clear account of breath, vocal fold vibration, resonance and articulation, with a glossary."
+    },
+    {
+      "name": "NIDCD (US National Institutes of Health): taking care of your voice",
+      "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice",
+      "why": "Government advice on keeping a voice healthy. Read it before trying rough effects."
+    },
+    {
+      "name": "SingWise",
+      "url": "https://www.singwise.com/articles",
+      "why": "Long articles by a voice technique teacher on breathing, vowels, registers, belting and voice type."
+    },
+    {
+      "name": "CVT Research Site",
+      "url": "https://cvtresearch.com/",
+      "why": "Research pages from the Complete Vocal Technique school on its four modes and on effects such as distortion, growl and grunt. Parts date from 2016."
+    },
+    {
+      "name": "National Association of Teachers of Singing",
+      "url": "https://www.nats.org/",
+      "why": "Professional body of singing teachers. A place to find training and its journal."
+    },
+    {
+      "name": "VoiceScienceWorks",
+      "url": "https://www.voicescienceworks.org/",
+      "why": "Free, plain explanations of voice research, such as harmonics versus formants."
+    },
+    {
+      "name": "Sound On Sound: recording vocals",
+      "url": "https://www.soundonsound.com/techniques/recording-vocals",
+      "why": "Practical engineering advice on mics, distance, room noise, levels and takes."
+    },
+    {
+      "name": "iZotope Learn: basic vocal chain",
+      "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+      "why": "Plain tutorials on pitch correction, EQ, compression, de-essing, reverb and backing vocals. The maker also sells the plugins shown."
+    },
+    {
+      "name": "Suno Help: Voices, Speech and Personalization",
+      "url": "https://help.suno.com/en/categories/2827969-voices-speech-personalization",
+      "why": "The official pages on Suno's Voice feature, its FAQ and Speech."
+    }
+  ],
+  "columns": [
+    "name",
+    "group",
+    "subgroup",
+    "range",
+    "sound",
+    "genres",
+    "suno",
+    "source"
+  ],
+  "items": [
+    {
+      "name": "Soprano",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "C4–C6 (low end about A3; some roles higher)",
+      "sound": "The highest female voice. Listen for where it sits comfortably, not only its top note.",
+      "genres": "opera, choir, musical theatre (inferred)",
+      "suno": "female soprano vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Mezzo-soprano",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "A3–A5 (extremes F3–C6)",
+      "sound": "The middle female voice. It overlaps both soprano and contralto.",
+      "genres": "opera, musical theatre, pop (inferred)",
+      "suno": "female mezzo-soprano vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Contralto (alto)",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "F3–F5 (extremes D3–B♭5)",
+      "sound": "The lowest female voice. A true operatic contralto is rare.",
+      "genres": "opera, jazz, soul (inferred)",
+      "suno": "deep female alto vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Countertenor",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "about E3 to D5 or E5",
+      "sound": "The highest male voice type. Mostly sung in falsetto, the light upper register. Usually speaks as a tenor or baritone.",
+      "genres": "baroque opera, early music",
+      "suno": "male countertenor, high male falsetto",
+      "source": "https://en.wikipedia.org/wiki/Countertenor"
+    },
+    {
+      "name": "Sopranist (male soprano)",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "about C4–C6",
+      "sound": "A kind of countertenor who reaches soprano pitches, usually in falsetto or head voice.",
+      "genres": "baroque opera (inferred)",
+      "suno": "male soprano vocals",
+      "source": "https://en.wikipedia.org/wiki/Sopranist"
+    },
+    {
+      "name": "Tenor",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "C3–C5 (extremes B♭2–F5)",
+      "sound": "The highest male voice in modal (normal) register.",
+      "genres": "opera, pop, rock, gospel (inferred)",
+      "suno": "male tenor vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Baritone",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "A2–A4 (extremes F2–C5)",
+      "sound": "Between tenor and bass. It is the most common male voice type.",
+      "genres": "pop, country, folk, rock (inferred)",
+      "suno": "male baritone vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Bass",
+      "group": "Voice type",
+      "subgroup": "Classical range",
+      "range": "E2–E4 (extremes C2–G4)",
+      "sound": "The lowest male voice.",
+      "genres": "opera, gospel quartet, country (inferred)",
+      "suno": "deep male bass vocals",
+      "source": "https://en.wikipedia.org/wiki/Voice_type"
+    },
+    {
+      "name": "Lyric coloratura soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about C4–F6",
+      "sound": "Usually a light, high voice that does fast runs and easy high notes.",
+      "genres": "opera",
+      "suno": "operatic coloratura soprano, agile runs",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic coloratura soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about C4–F6",
+      "sound": "Same agility and top notes, with a richer, more dramatic voice.",
+      "genres": "opera",
+      "suno": "dramatic coloratura soprano",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Soubrette",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about C4–C6",
+      "sound": "A sweet, light lyric voice. Often a young soprano's first type.",
+      "genres": "opera",
+      "suno": "light sweet soprano",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about B3–C6",
+      "sound": "Supple and smooth. The basic soprano, at neither extreme.",
+      "genres": "opera",
+      "suno": "lyric soprano, legato",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Spinto soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about A3–C6",
+      "sound": "A lyric voice that can push through big orchestral climaxes.",
+      "genres": "opera",
+      "suno": "spinto soprano, soaring",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about A3–C6",
+      "sound": "A full, powerful soprano (inferred from the name and weight class).",
+      "genres": "opera",
+      "suno": "dramatic soprano, powerful",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "High dramatic soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: soprano (German opera casting type)",
+      "range": "about F3–C6",
+      "sound": "The heaviest soprano type, with the widest range downward.",
+      "genres": "opera",
+      "suno": "huge dramatic soprano",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Coloratura mezzo-soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: mezzo and alto",
+      "range": "about G3–B5",
+      "sound": "A middle female voice with fast, agile runs (inferred from the name).",
+      "genres": "opera",
+      "suno": "agile mezzo-soprano runs",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric mezzo-soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: mezzo and alto",
+      "range": "about G3–B5",
+      "sound": "A smooth, lighter middle female voice (inferred from the name).",
+      "genres": "opera",
+      "suno": "warm lyric mezzo-soprano",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic mezzo-soprano",
+      "group": "Voice type",
+      "subgroup": "Fach: mezzo and alto",
+      "range": "about G3–B5",
+      "sound": "A big, dark-edged middle female voice (inferred from the name).",
+      "genres": "opera",
+      "suno": "dramatic mezzo-soprano",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic contralto",
+      "group": "Voice type",
+      "subgroup": "Fach: mezzo and alto",
+      "range": "about F3–A5",
+      "sound": "A powerful low female voice (inferred from the name).",
+      "genres": "opera",
+      "suno": "dramatic contralto",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Deep contralto",
+      "group": "Voice type",
+      "subgroup": "Fach: mezzo and alto",
+      "range": "about C3–E5",
+      "sound": "The lowest female opera type.",
+      "genres": "opera",
+      "suno": "very deep female voice",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric tenor",
+      "group": "Voice type",
+      "subgroup": "Fach: tenor",
+      "range": "about C3–C5",
+      "sound": "A smooth, lighter tenor (inferred from the name).",
+      "genres": "opera",
+      "suno": "lyric tenor",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Youthful heroic tenor (spinto)",
+      "group": "Voice type",
+      "subgroup": "Fach: tenor",
+      "range": "about C3–C5",
+      "sound": "Between lyric and dramatic. Lyric tone with extra push.",
+      "genres": "opera",
+      "suno": "spinto tenor, soaring",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Character tenor",
+      "group": "Voice type",
+      "subgroup": "Fach: tenor",
+      "range": "about B2–C5",
+      "sound": "A tenor cast for character parts. Acting matters as much as tone.",
+      "genres": "opera",
+      "suno": "theatrical character tenor",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Heldentenor (heroic tenor)",
+      "group": "Voice type",
+      "subgroup": "Fach: tenor",
+      "range": "about B2–C5",
+      "sound": "A heavy, heroic dramatic tenor.",
+      "genres": "opera",
+      "suno": "heroic dramatic tenor",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Tenor buffo (comic tenor)",
+      "group": "Voice type",
+      "subgroup": "Fach: tenor",
+      "range": "about B2–B4",
+      "sound": "A light comic tenor.",
+      "genres": "opera",
+      "suno": "comic tenor, playful",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Light baritone (baryton-Martin)",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about B2–B4",
+      "sound": "A high, light baritone.",
+      "genres": "opera",
+      "suno": "light high baritone",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric baritone",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about A2–A4",
+      "sound": "A smooth baritone (inferred from the name).",
+      "genres": "opera",
+      "suno": "lyric baritone, smooth",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Cavalier baritone",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about A2–G4",
+      "sound": "A baritone type between lyric and Verdi in the Fach list (inferred).",
+      "genres": "opera",
+      "suno": "noble baritone",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Verdi baritone",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about A2–G4",
+      "sound": "A strong baritone type for Verdi-style opera roles (inferred from the name).",
+      "genres": "opera",
+      "suno": "powerful Verdi-style baritone",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic baritone (Heldenbaritone)",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about G2–F4",
+      "sound": "A heavy, heroic baritone (inferred from the name).",
+      "genres": "opera",
+      "suno": "dramatic baritone",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric bass-baritone",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about F2–F4",
+      "sound": "A voice between baritone and bass, on the lighter side.",
+      "genres": "opera",
+      "suno": "bass-baritone, warm",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic bass-baritone",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about E2–F4",
+      "sound": "A powerful voice between bass and baritone.",
+      "genres": "opera",
+      "suno": "powerful bass-baritone",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Young bass",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about E2–F4",
+      "sound": "A bass type for younger-sounding roles (inferred from the name).",
+      "genres": "opera",
+      "suno": "young bass voice",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Lyric comic bass (bass buffo)",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about E2–F4",
+      "sound": "A light, comic low voice.",
+      "genres": "opera",
+      "suno": "comic bass, playful",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic comic bass",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about C2–F4",
+      "sound": "A heavier comic bass.",
+      "genres": "opera",
+      "suno": "booming comic bass",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Low bass (basso profondo)",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about C2–F4",
+      "sound": "The very low bass type. Listen for notes around two octaves below middle C.",
+      "genres": "opera",
+      "suno": "basso profondo, very deep bass",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Dramatic low bass",
+      "group": "Voice type",
+      "subgroup": "Fach: baritone and bass",
+      "range": "about C2–F4",
+      "sound": "A powerful very low bass.",
+      "genres": "opera",
+      "suno": "powerful basso profundo",
+      "source": "https://en.wikipedia.org/wiki/Fach"
+    },
+    {
+      "name": "Male / female vocal",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "Suno's own basic choice. In Custom mode it is the Vocal Gender control.",
+      "genres": "any",
+      "suno": "male vocals; female vocals",
+      "source": "https://help.suno.com/en/articles/10153473"
+    },
+    {
+      "name": "Baritenor",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "A blend word: baritone plus tenor. A baritone with almost a tenor range.",
+      "genres": "musical theatre, pop, rock (inferred)",
+      "suno": "high baritone, baritenor",
+      "source": "https://en.wikipedia.org/wiki/Baritenor"
+    },
+    {
+      "name": "Lyric (light) voice",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "Lighter voices are usually brighter and more agile.",
+      "genres": "pop, classical (inferred)",
+      "suno": "light bright vocals",
+      "source": "https://en.wikipedia.org/wiki/Vocal_weight"
+    },
+    {
+      "name": "Dramatic (heavy) voice",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "Heavier voices are usually powerful, rich and darker.",
+      "genres": "rock, soul, opera (inferred)",
+      "suno": "powerful rich dark vocals",
+      "source": "https://en.wikipedia.org/wiki/Vocal_weight"
+    },
+    {
+      "name": "Lead vocalist",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "The main voice carrying the melody and words (inferred).",
+      "genres": "any",
+      "suno": "lead vocal",
+      "source": "https://en.wikipedia.org/wiki/Backing_vocalist"
+    },
+    {
+      "name": "Backing vocalist",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "Sings harmony with the lead, a counter-melody, or a short lead-in.",
+      "genres": "pop, country, rock, soul",
+      "suno": "backing vocals, backing harmonies",
+      "source": "https://en.wikipedia.org/wiki/Backing_vocalist"
+    },
+    {
+      "name": "Crooner",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "A smooth, intimate singer who works close to the microphone.",
+      "genres": "big band, jazz-pop, lounge",
+      "suno": "crooner vocals, smooth intimate",
+      "source": "https://en.wikipedia.org/wiki/Crooner"
+    },
+    {
+      "name": "Belter",
+      "group": "Voice type",
+      "subgroup": "Contemporary label",
+      "range": "",
+      "sound": "A singer who carries a loud, call-like chest sound high up.",
+      "genres": "musical theatre, pop, rock, gospel",
+      "suno": "big belted vocals",
+      "source": "https://en.wikipedia.org/wiki/Belt_(music)"
+    },
+    {
+      "name": "Vocal fry (pulse)",
+      "group": "Register",
+      "subgroup": "Core register",
+      "range": "lowest register; below modal",
+      "sound": "A low popping or rattling sound, like slow bubbles.",
+      "genres": "R&B, pop, country phrase starts (inferred)",
+      "suno": "vocal fry, creaky low delivery",
+      "source": "https://en.wikipedia.org/wiki/Vocal_fry_register"
+    },
+    {
+      "name": "Modal (normal) voice",
+      "group": "Register",
+      "subgroup": "Core register",
+      "range": "middle of the voice; overlaps fry and falsetto",
+      "sound": "Your everyday speaking and singing sound, with full vocal fold vibration.",
+      "genres": "any",
+      "suno": "natural full voice",
+      "source": "https://en.wikipedia.org/wiki/Modal_voice"
+    },
+    {
+      "name": "Falsetto",
+      "group": "Register",
+      "subgroup": "Core register",
+      "range": "overlaps modal by about an octave and goes higher",
+      "sound": "Often breathy and flute-like. Only the edges of the vocal folds vibrate.",
+      "genres": "pop, R&B, funk, indie (inferred)",
+      "suno": "falsetto; [Falsetto]",
+      "source": "https://en.wikipedia.org/wiki/Falsetto"
+    },
+    {
+      "name": "Whistle register",
+      "group": "Register",
+      "subgroup": "Core register",
+      "range": "mostly above D6, to about D7",
+      "sound": "A very high whistle-like tone.",
+      "genres": "pop showpiece, coloratura (inferred)",
+      "suno": "whistle register high notes",
+      "source": "https://en.wikipedia.org/wiki/Whistle_register"
+    },
+    {
+      "name": "Chest voice",
+      "group": "Register",
+      "subgroup": "Singer's term",
+      "range": "lower part",
+      "sound": "Teachers use this for the strong lower sound. You may feel buzz in the chest. Usage varies between teachers.",
+      "genres": "any",
+      "suno": "chest voice, warm low delivery",
+      "source": "https://en.wikipedia.org/wiki/Chest_voice"
+    },
+    {
+      "name": "Head voice",
+      "group": "Register",
+      "subgroup": "Singer's term",
+      "range": "upper part",
+      "sound": "A lighter upper sound. You may feel buzz in the head. Usage varies between teachers.",
+      "genres": "classical, musical theatre, ballads (inferred)",
+      "suno": "head voice, light high vocals",
+      "source": "https://en.wikipedia.org/wiki/Head_voice"
+    },
+    {
+      "name": "Mixed (middle) voice",
+      "group": "Register",
+      "subgroup": "Singer's term",
+      "range": "between chest and head",
+      "sound": "A blend of chest and head, used to cross the middle without a jump.",
+      "genres": "pop, musical theatre (inferred)",
+      "suno": "mixed voice, smooth high notes",
+      "source": "https://www.singwise.com/articles/understanding-vocal-range-vocal-registers-and-voice-type-a-glossary-of-vocal-terms"
+    },
+    {
+      "name": "Passaggio (register change area)",
+      "group": "Register",
+      "subgroup": "Transition",
+      "range": "varies by voice",
+      "sound": "Italian for passage: the pitches where the voice shifts gear. Sirens slowly from low to high and notice where it wobbles (inferred).",
+      "genres": "all",
+      "suno": "",
+      "source": "https://en.wikipedia.org/wiki/Passaggio"
+    },
+    {
+      "name": "Vocal break (flip)",
+      "group": "Register",
+      "subgroup": "Transition",
+      "range": "",
+      "sound": "An abrupt change of sound. It can be an accident or a chosen effect.",
+      "genres": "country, folk, pop, yodel (inferred)",
+      "suno": "voice cracks, emotional breaks",
+      "source": "https://cvtresearch.com/effects/vocal-breaks"
+    },
+    {
+      "name": "Breathy",
+      "group": "Vocal quality",
+      "subgroup": "Phonation (what the vocal folds do)",
+      "range": "",
+      "sound": "The folds vibrate but let extra air through. A sighing sound.",
+      "genres": "indie, bedroom pop, jazz, R&B (inferred)",
+      "suno": "breathy vocals, soft airy",
+      "source": "https://en.wikipedia.org/wiki/Breathy_voice"
+    },
+    {
+      "name": "Whisper",
+      "group": "Vocal quality",
+      "subgroup": "Phonation (what the vocal folds do)",
+      "range": "",
+      "sound": "No fold vibration at all. Only air noise shaped into words.",
+      "genres": "ambient, intros, dark pop (inferred)",
+      "suno": "whispered vocals; [Whispered]",
+      "source": "https://en.wikipedia.org/wiki/Whispering"
+    },
+    {
+      "name": "Creaky",
+      "group": "Vocal quality",
+      "subgroup": "Phonation (what the vocal folds do)",
+      "range": "",
+      "sound": "Low and scratchy. The folds are squeezed and slack.",
+      "genres": "pop, indie (inferred)",
+      "suno": "creaky voice",
+      "source": "https://en.wikipedia.org/wiki/Creaky_voice"
+    },
+    {
+      "name": "Harsh / pressed",
+      "group": "Vocal quality",
+      "subgroup": "Phonation (what the vocal folds do)",
+      "range": "",
+      "sound": "A squeezed throat. The false vocal folds (flaps above the real ones) get involved.",
+      "genres": "punk, metal (inferred)",
+      "suno": "harsh strained vocals",
+      "source": "https://en.wikipedia.org/wiki/Harsh_voice"
+    },
+    {
+      "name": "Intimate air added",
+      "group": "Vocal quality",
+      "subgroup": "Phonation (what the vocal folds do)",
+      "range": "low volume",
+      "sound": "Extra breath on a quiet note. It gives closeness, especially near a mic.",
+      "genres": "ballad, folk, pop",
+      "suno": "intimate close-mic breathy vocals",
+      "source": "https://cvtresearch.com/effects/air-added-to-the-voice"
+    },
+    {
+      "name": "Twang",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "A bright, focused, ringing edge from narrowing the funnel just above the folds. Try a duck quack.",
+      "genres": "country, pop, musical theatre",
+      "suno": "twangy vocals",
+      "source": "https://en.wikipedia.org/wiki/Twang"
+    },
+    {
+      "name": "Ring (squillo, singer's formant)",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "peak about 2–5 kHz",
+      "sound": "The trumpet-like ping that lets opera singers carry over an orchestra.",
+      "genres": "opera",
+      "suno": "ringing operatic projection",
+      "source": "https://en.wikipedia.org/wiki/Singer%27s_formant"
+    },
+    {
+      "name": "Nasal",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "Sound with a nose-like colour. Pinch your nose on a vowel; if the sound changes, air is going through the nose (inferred).",
+      "genres": "folk, punk, some rap (inferred)",
+      "suno": "nasal vocals",
+      "source": "https://en.wikipedia.org/wiki/Nasal_voice"
+    },
+    {
+      "name": "Dark / covered",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "Longer throat or rounded lips lower the resonances. Try a yawn shape.",
+      "genres": "classical, goth, baritone ballad (inferred)",
+      "suno": "dark warm covered tone",
+      "source": "https://ncvs.org/tutorials/rules-for-modifying-vowels"
+    },
+    {
+      "name": "Bright",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "Shorter tract or spread lips raise the resonances. Try a smile shape.",
+      "genres": "pop, dance (inferred)",
+      "suno": "bright forward vocals",
+      "source": "https://ncvs.org/tutorials/rules-for-modifying-vowels"
+    },
+    {
+      "name": "Gritty",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "Rough edge in the tone. Suno's help page uses this word for voice style.",
+      "genres": "blues rock, soul",
+      "suno": "gritty vocals",
+      "source": "https://help.suno.com/en/articles/10153473"
+    },
+    {
+      "name": "Soft",
+      "group": "Vocal quality",
+      "subgroup": "Resonance colour (what the throat and mouth do)",
+      "range": "",
+      "sound": "Gentle, low-force tone. Suno's help page uses this word for voice style.",
+      "genres": "folk, lo-fi, ballad (inferred)",
+      "suno": "soft vocals",
+      "source": "https://help.suno.com/en/articles/10153473"
+    },
+    {
+      "name": "Neutral",
+      "group": "Vocal quality",
+      "subgroup": "CVT mode (Complete Vocal Technique, one school's four gears)",
+      "range": "usually quiet",
+      "sound": "Non-metallic and soft. Can be breathy. Metallic means a hard, direct edge.",
+      "genres": "ballad, jazz, classical",
+      "suno": "soft gentle non-belted vocals",
+      "source": "https://www.ev-pop-institut.de/fileadmin/Websites/ev-pop-institut.de/downloads/CVT_Handout_4.3.pdf"
+    },
+    {
+      "name": "Curbing",
+      "group": "Vocal quality",
+      "subgroup": "CVT mode (Complete Vocal Technique, one school's four gears)",
+      "range": "",
+      "sound": "Held-back, slightly plaintive, partly metallic.",
+      "genres": "R&B, soul, pop (inferred)",
+      "suno": "restrained plaintive vocals",
+      "source": "https://www.ev-pop-institut.de/fileadmin/Websites/ev-pop-institut.de/downloads/CVT_Handout_4.3.pdf"
+    },
+    {
+      "name": "Overdrive",
+      "group": "Vocal quality",
+      "subgroup": "CVT mode (Complete Vocal Technique, one school's four gears)",
+      "range": "",
+      "sound": "Clear, direct and shouty, like calling 'hey' to someone across the street.",
+      "genres": "rock, gospel (inferred)",
+      "suno": "shouty powerful rock vocals",
+      "source": "https://www.ev-pop-institut.de/fileadmin/Websites/ev-pop-institut.de/downloads/CVT_Handout_4.3.pdf"
+    },
+    {
+      "name": "Edge",
+      "group": "Vocal quality",
+      "subgroup": "CVT mode (Complete Vocal Technique, one school's four gears)",
+      "range": "",
+      "sound": "Bright and sharp, lighter than Overdrive, with clear twang.",
+      "genres": "metal, musical theatre, pop (inferred)",
+      "suno": "bright piercing belt",
+      "source": "https://www.ev-pop-institut.de/fileadmin/Websites/ev-pop-institut.de/downloads/CVT_Handout_4.3.pdf"
+    },
+    {
+      "name": "Appoggio (breath support)",
+      "group": "Technique or effect",
+      "subgroup": "Breath and support",
+      "range": "",
+      "sound": "Keeping the ribs open so air leaves slowly. You hear steady tone to the end of a long line (inferred).",
+      "genres": "classical, all styles",
+      "suno": "sustained controlled long notes",
+      "source": "https://www.singwise.com/articles/breath-management-support-of-the-singing-voice"
+    },
+    {
+      "name": "Belting",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "high in chest or mixed voice",
+      "sound": "Big, loud, call-like sound carried above the usual register change.",
+      "genres": "musical theatre, pop, rock, gospel",
+      "suno": "belted chorus; [Chorus | belted]",
+      "source": "https://en.wikipedia.org/wiki/Belt_(music)"
+    },
+    {
+      "name": "Vibrato",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "",
+      "sound": "A regular pulse in pitch. Compare the start and the end of a held note.",
+      "genres": "opera, gospel, soul, musical theatre (inferred)",
+      "suno": "wide vibrato",
+      "source": "https://en.wikipedia.org/wiki/Vibrato"
+    },
+    {
+      "name": "Straight tone",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "",
+      "sound": "A held note with no pulse (inferred).",
+      "genres": "indie, early music, pop (inferred)",
+      "suno": "straight tone, no vibrato",
+      "source": "https://en.wikipedia.org/wiki/Vibrato"
+    },
+    {
+      "name": "Portamento (slide)",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "",
+      "sound": "A slide in pitch from one note to the next.",
+      "genres": "jazz, soul, opera (inferred)",
+      "suno": "sliding notes, scoops",
+      "source": "https://en.wikipedia.org/wiki/Portamento"
+    },
+    {
+      "name": "Legato",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "",
+      "sound": "Notes joined with no silence between.",
+      "genres": "ballad, classical",
+      "suno": "smooth legato vocals",
+      "source": "https://en.wikipedia.org/wiki/Legato"
+    },
+    {
+      "name": "Staccato",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "",
+      "sound": "Short, detached notes.",
+      "genres": "pop hooks, opera showpieces (inferred)",
+      "suno": "staccato vocals",
+      "source": "https://en.wikipedia.org/wiki/Staccato"
+    },
+    {
+      "name": "Messa di voce",
+      "group": "Technique or effect",
+      "subgroup": "Power and pitch",
+      "range": "one held note",
+      "sound": "One pitch swells louder and then fades, with nothing else changing.",
+      "genres": "bel canto, classical",
+      "suno": "swelling long note",
+      "source": "https://en.wikipedia.org/wiki/Messa_di_voce"
+    },
+    {
+      "name": "Melisma (vocal run)",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "",
+      "sound": "One syllable sung across several notes in a row.",
+      "genres": "gospel, R&B, baroque",
+      "suno": "vocal runs, melismatic",
+      "source": "https://en.wikipedia.org/wiki/Melisma"
+    },
+    {
+      "name": "Coloratura",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "",
+      "sound": "Fast, decorated passages of runs and trills.",
+      "genres": "opera",
+      "suno": "coloratura runs",
+      "source": "https://en.wikipedia.org/wiki/Coloratura"
+    },
+    {
+      "name": "Trill",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "",
+      "sound": "Fast alternation between two neighbouring notes.",
+      "genres": "classical, baroque",
+      "suno": "vocal trill",
+      "source": "https://en.wikipedia.org/wiki/Trill_(music)"
+    },
+    {
+      "name": "Appoggiatura",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "",
+      "sound": "A leaning note outside the chord that resolves to the chord note.",
+      "genres": "classical, ballads (inferred)",
+      "suno": "",
+      "source": "https://en.wikipedia.org/wiki/Appoggiatura"
+    },
+    {
+      "name": "Yodel",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "",
+      "sound": "Rapid repeated flips between chest voice and head voice or falsetto.",
+      "genres": "Alpine folk, country",
+      "suno": "yodel; [Yodel]",
+      "source": "https://en.wikipedia.org/wiki/Yodeling"
+    },
+    {
+      "name": "Vowel modification",
+      "group": "Technique or effect",
+      "subgroup": "Ornament",
+      "range": "mainly high or loud notes",
+      "sound": "The vowel is nudged so it rings and does not strain. High 'ee' may drift toward a rounder shape (inferred).",
+      "genres": "classical, belting",
+      "suno": "",
+      "source": "https://www.singwise.com/articles/vowels-formants-modifications"
+    },
+    {
+      "name": "Distortion",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "",
+      "sound": "A mix of noise and clear tone. More noise sounds more strained.",
+      "genres": "rock, blues, soul",
+      "suno": "distorted raspy vocals",
+      "source": "https://cvtresearch.com/effects/distortion"
+    },
+    {
+      "name": "Growl (CVT sense)",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "",
+      "sound": "A coarser cousin of distortion, used for emotion.",
+      "genres": "traditional jazz, R&B, gospel",
+      "suno": "soulful growl",
+      "source": "https://cvtresearch.com/description-and-sound-of-growl"
+    },
+    {
+      "name": "Grunt",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "often low",
+      "sound": "Dark, very noisy, 'demonic'. The whole voice box vibrates.",
+      "genres": "death metal, black metal",
+      "suno": "guttural grunts",
+      "source": "https://cvtresearch.com/description-and-sound-of-grunt"
+    },
+    {
+      "name": "Rattle",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "",
+      "sound": "A rattling noise made high in the throat, used alone or with other effects.",
+      "genres": "rock, soul (inferred)",
+      "suno": "raspy rattle",
+      "source": "https://cvtresearch.com/description-and-sound-of-rattle"
+    },
+    {
+      "name": "Creak and creaking",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "low volume",
+      "sound": "A delicate creak, often at the start or end of a phrase, close to the mic.",
+      "genres": "pop, rock ballad (inferred)",
+      "suno": "creaky phrase onsets",
+      "source": "https://cvtresearch.com/description-and-sound-of-creak-creaking"
+    },
+    {
+      "name": "Sung scream",
+      "group": "Technique or effect",
+      "subgroup": "Noise effects (learn only with a teacher)",
+      "range": "high",
+      "sound": "A sudden, loud, high note, sometimes with distortion on it.",
+      "genres": "rock, metal, soul",
+      "suno": "high rock scream; [Scream]",
+      "source": "https://cvtresearch.com/effects/scream"
+    },
+    {
+      "name": "Scat singing",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "",
+      "sound": "Improvised singing on nonsense syllables.",
+      "genres": "jazz",
+      "suno": "scat singing; [Scat Solo]",
+      "source": "https://en.wikipedia.org/wiki/Scat_singing"
+    },
+    {
+      "name": "Beatboxing",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "",
+      "sound": "Drum-machine sounds made with mouth, lips, tongue and throat.",
+      "genres": "hip hop",
+      "suno": "beatbox; [Beatbox Break]",
+      "source": "https://en.wikipedia.org/wiki/Beatboxing"
+    },
+    {
+      "name": "Overtone singing",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "",
+      "sound": "One singer, two pitches at once: a drone plus a whistling overtone.",
+      "genres": "folk traditions, ambient (inferred)",
+      "suno": "overtone singing",
+      "source": "https://en.wikipedia.org/wiki/Overtone_singing"
+    },
+    {
+      "name": "Tuvan throat singing (khoomei)",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "",
+      "sound": "A throat-singing family that uses overtones or undertones.",
+      "genres": "Tuvan and Mongolian music",
+      "suno": "Tuvan throat singing",
+      "source": "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+    },
+    {
+      "name": "Ululation",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "high",
+      "sound": "A long, wavering high cry with fast tongue movement.",
+      "genres": "celebration and ritual music",
+      "suno": "ululation",
+      "source": "https://en.wikipedia.org/wiki/Ululation"
+    },
+    {
+      "name": "Kulning (herding call)",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "high",
+      "sound": "Piercing Nordic herding call without vibrato.",
+      "genres": "Nordic folk",
+      "suno": "Nordic kulning herding call",
+      "source": "https://en.wikipedia.org/wiki/Kulning"
+    },
+    {
+      "name": "Call and response",
+      "group": "Technique or effect",
+      "subgroup": "Traditions and voice-as-instrument",
+      "range": "",
+      "sound": "One voice calls; others answer.",
+      "genres": "gospel, blues, chants",
+      "suno": "call and response; answers in (parentheses) (inferred)",
+      "source": "https://en.wikipedia.org/wiki/Call_and_response"
+    },
+    {
+      "name": "Rapping",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Rhythmic, rhymed speech over a beat. Judge the flow (rhythm and rhyme) and the delivery (tone and cadence).",
+      "genres": "hip hop",
+      "suno": "rap vocals; [Rap Verse]",
+      "source": "https://en.wikipedia.org/wiki/Rapping"
+    },
+    {
+      "name": "Chopper flow",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Very fast rapping. Count the syllables per beat (inferred).",
+      "genres": "chopper rap",
+      "suno": "fast chopper flow",
+      "source": "https://en.wikipedia.org/wiki/Chopper_(rap)"
+    },
+    {
+      "name": "Triplet flow",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Three syllables packed into one beat: 'da-da-da' (the example is inferred).",
+      "genres": "trap, southern hip hop",
+      "suno": "triplet flow",
+      "source": "https://en.wikipedia.org/wiki/Rapping"
+    },
+    {
+      "name": "Mumble rap",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Deliberately loose, unclear diction. The sound of the voice matters more than each word (inferred).",
+      "genres": "trap, SoundCloud-era hip hop",
+      "suno": "mumbled laid-back rap",
+      "source": "https://en.wikipedia.org/wiki/Mumble_rap"
+    },
+    {
+      "name": "Rap-singing (melodic rap)",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Rap mixed with sung or pitch-altered lines.",
+      "genres": "hip hop, R&B, pop",
+      "suno": "melodic rap, sing-rap",
+      "source": "https://en.wikipedia.org/wiki/Rap-singing"
+    },
+    {
+      "name": "Drill deadpan",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "A grim, flat delivery, often with pitch correction.",
+      "genres": "drill",
+      "suno": "deadpan drill rap",
+      "source": "https://en.wikipedia.org/wiki/Drill_music"
+    },
+    {
+      "name": "Grime MCing",
+      "group": "Delivery style",
+      "subgroup": "Rap",
+      "range": "",
+      "sound": "Emceeing (rapping as host and performer) over fast syncopated beats around 140 BPM (beats per minute).",
+      "genres": "grime",
+      "suno": "grime MC, 140 bpm",
+      "source": "https://en.wikipedia.org/wiki/Grime_music"
+    },
+    {
+      "name": "Toasting (deejaying)",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "Talking or chanting, often on a near-single pitch, over a rhythm.",
+      "genres": "reggae, dancehall",
+      "suno": "toasting, reggae deejay chat",
+      "source": "https://en.wikipedia.org/wiki/Toasting_(Jamaican_music)"
+    },
+    {
+      "name": "Singjay",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "A mix of toasting and singing with rhythmic ornaments.",
+      "genres": "reggae, dancehall",
+      "suno": "singjay style",
+      "source": "https://en.wikipedia.org/wiki/Singjay"
+    },
+    {
+      "name": "Spoken word",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "Poetry said aloud, shaped by intonation and voice inflection.",
+      "genres": "poetry, hip hop, jazz poetry",
+      "suno": "spoken word; [Spoken Word]",
+      "source": "https://en.wikipedia.org/wiki/Spoken_word"
+    },
+    {
+      "name": "Sprechgesang (talk-sung)",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "Between singing and speaking: pitches are sung, but words move loosely like speech.",
+      "genres": "opera, cabaret, post-punk (inferred)",
+      "suno": "talk-singing, sprechgesang",
+      "source": "https://en.wikipedia.org/wiki/Sprechgesang"
+    },
+    {
+      "name": "Sprechstimme (pitched speech)",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "Closer to speech. Exact pitch is not stressed.",
+      "genres": "modernist classical",
+      "suno": "half-spoken delivery",
+      "source": "https://en.wikipedia.org/wiki/Sprechgesang"
+    },
+    {
+      "name": "Recitative",
+      "group": "Delivery style",
+      "subgroup": "Jamaican and spoken",
+      "range": "",
+      "sound": "Sung in the rhythm of ordinary speech, to move a story along.",
+      "genres": "opera, oratorio",
+      "suno": "operatic recitative",
+      "source": "https://en.wikipedia.org/wiki/Recitative"
+    },
+    {
+      "name": "Crooning",
+      "group": "Delivery style",
+      "subgroup": "Sung styles",
+      "range": "low to moderate volume",
+      "sound": "Smooth and close, made possible by the microphone.",
+      "genres": "big band, jazz-pop",
+      "suno": "crooning; smooth close-mic",
+      "source": "https://en.wikipedia.org/wiki/Crooner"
+    },
+    {
+      "name": "Bel canto",
+      "group": "Delivery style",
+      "subgroup": "Sung styles",
+      "range": "",
+      "sound": "Italian 'beautiful singing': even tone, joined phrases, agile decoration.",
+      "genres": "opera",
+      "suno": "bel canto operatic",
+      "source": "https://en.wikipedia.org/wiki/Bel_canto"
+    },
+    {
+      "name": "Gospel lead",
+      "group": "Delivery style",
+      "subgroup": "Sung styles",
+      "range": "",
+      "sound": "Dominant lead voice with strong harmonies around it.",
+      "genres": "gospel",
+      "suno": "gospel lead, gospel choir",
+      "source": "https://en.wikipedia.org/wiki/Gospel_music"
+    },
+    {
+      "name": "Chant",
+      "group": "Delivery style",
+      "subgroup": "Sung styles",
+      "range": "",
+      "sound": "Words repeated or sung mostly on one or two pitches.",
+      "genres": "liturgical, crowd chants",
+      "suno": "chant; group chant",
+      "source": "https://en.wikipedia.org/wiki/Chant"
+    },
+    {
+      "name": "Hardcore shout",
+      "group": "Delivery style",
+      "subgroup": "Shout and scream",
+      "range": "",
+      "sound": "Frantic shouting, close to rapping or a sports crowd.",
+      "genres": "hardcore punk",
+      "suno": "shouted hardcore punk vocals",
+      "source": "https://en.wikipedia.org/wiki/Screaming_(music)"
+    },
+    {
+      "name": "Gang vocals",
+      "group": "Delivery style",
+      "subgroup": "Shout and scream",
+      "range": "",
+      "sound": "A group shouting along with the lead.",
+      "genres": "punk, Oi!",
+      "suno": "gang vocals; [Gang Vocals]",
+      "source": "https://en.wikipedia.org/wiki/Screaming_(music)"
+    },
+    {
+      "name": "Screamo / screamed vocals",
+      "group": "Delivery style",
+      "subgroup": "Shout and scream",
+      "range": "",
+      "sound": "Screaming as the main way to deliver words.",
+      "genres": "screamo, emotional hardcore",
+      "suno": "screamed vocals",
+      "source": "https://en.wikipedia.org/wiki/Screaming_(music)"
+    },
+    {
+      "name": "Death growl",
+      "group": "Delivery style",
+      "subgroup": "Shout and scream",
+      "range": "low",
+      "sound": "Very deep, guttural and hard to understand.",
+      "genres": "death metal",
+      "suno": "death growl; guttural harsh vocals",
+      "source": "https://en.wikipedia.org/wiki/Death_growl"
+    },
+    {
+      "name": "Pig squeal",
+      "group": "Delivery style",
+      "subgroup": "Shout and scream",
+      "range": "high",
+      "sound": "A squealing harsh sound.",
+      "genres": "deathcore",
+      "suno": "pig squeals",
+      "source": "https://en.wikipedia.org/wiki/Screaming_(music)"
+    },
+    {
+      "name": "Comping",
+      "group": "Studio processing",
+      "subgroup": "Cleanup and editing",
+      "range": "",
+      "sound": "The best bits of several takes are joined into one. You should not hear the joins (inferred).",
+      "genres": "any",
+      "suno": "",
+      "source": "https://izotope.com/community/blog/mixing-vocals-what-makes-a-professional-vocal-sound"
+    },
+    {
+      "name": "Noise reduction",
+      "group": "Studio processing",
+      "subgroup": "Cleanup and editing",
+      "range": "",
+      "sound": "Removes steady noise such as air conditioning.",
+      "genres": "any",
+      "suno": "clean studio vocal",
+      "source": "https://izotope.com/community/blog/mixing-vocals-what-makes-a-professional-vocal-sound"
+    },
+    {
+      "name": "Noise gate",
+      "group": "Studio processing",
+      "subgroup": "Cleanup and editing",
+      "range": "",
+      "sound": "Turns the signal down when it falls below a set level, so gaps go quiet.",
+      "genres": "any",
+      "suno": "",
+      "source": "https://en.wikipedia.org/wiki/Noise_gate"
+    },
+    {
+      "name": "Gentle pitch correction",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "Notes are nudged into tune while the voice still sounds natural.",
+      "genres": "pop and most modern styles",
+      "suno": "polished tuned vocals",
+      "source": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain"
+    },
+    {
+      "name": "Hard-tune (strong Auto-Tune)",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "Fast correction. Notes jump in steps and sound robotic.",
+      "genres": "trap, pop, hyperpop (inferred)",
+      "suno": "heavy auto-tune",
+      "source": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain"
+    },
+    {
+      "name": "Pitch shifting",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "The voice is moved up or down in pitch.",
+      "genres": "electronic, hip hop (inferred)",
+      "suno": "pitched-up vocals; pitched-down vocals",
+      "source": "https://en.wikipedia.org/wiki/Pitch_shifting"
+    },
+    {
+      "name": "Formant shifting",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "Changes how big or small the voice seems. Compare with plain pitching, which can sound cartoonish.",
+      "genres": "electronic, pop",
+      "suno": "formant-shifted vocals",
+      "source": "https://www.tracklib.com/blog/what-are-vocal-chops"
+    },
+    {
+      "name": "Vocoder",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "A device that analyses a voice and rebuilds it as a synthetic sound.",
+      "genres": "electro, funk, synth-pop (inferred)",
+      "suno": "vocoder vocals",
+      "source": "https://en.wikipedia.org/wiki/Vocoder"
+    },
+    {
+      "name": "Talk box",
+      "group": "Studio processing",
+      "subgroup": "Pitch and formant (formant: a resonance that gives a voice its size and vowel)",
+      "range": "",
+      "sound": "A tube sends an instrument into the mouth, which shapes it into speech-like sounds.",
+      "genres": "funk, rock (inferred)",
+      "suno": "talk box",
+      "source": "https://en.wikipedia.org/wiki/Talk_box"
+    },
+    {
+      "name": "Compression",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "",
+      "sound": "Loud parts get quieter relative to quiet parts, so the vocal stays level and close.",
+      "genres": "any",
+      "suno": "upfront compressed vocal",
+      "source": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain"
+    },
+    {
+      "name": "Parallel compression",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "",
+      "sound": "A heavily squashed copy is blended under the dry voice.",
+      "genres": "pop, rock, rap (inferred)",
+      "suno": "thick dense vocal",
+      "source": "https://en.wikipedia.org/wiki/Parallel_compression"
+    },
+    {
+      "name": "Limiting",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "",
+      "sound": "A firm ceiling that stops peaks going higher.",
+      "genres": "any",
+      "suno": "",
+      "source": "https://en.wikipedia.org/wiki/Limiter"
+    },
+    {
+      "name": "EQ (equalisation)",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "",
+      "sound": "Frequency bands are turned up or down to change tone.",
+      "genres": "any",
+      "suno": "warm vocal; airy vocal; bright vocal",
+      "source": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain"
+    },
+    {
+      "name": "De-essing",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "roughly 4–10 kHz",
+      "sound": "Turns down harsh 's' and 'sh' sounds.",
+      "genres": "any",
+      "suno": "smooth sibilance",
+      "source": "https://izotope.com/community/blog/the-dos-and-donts-of-de-essing"
+    },
+    {
+      "name": "Proximity effect",
+      "group": "Studio processing",
+      "subgroup": "Level and tone",
+      "range": "",
+      "sound": "More bass when the singer is very close to a directional mic.",
+      "genres": "crooning, rap, ASMR-like pop (inferred)",
+      "suno": "close-mic warm vocal",
+      "source": "https://en.wikipedia.org/wiki/Proximity_effect_(audio)"
+    },
+    {
+      "name": "Reverb",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "The tail of reflections that makes a voice sound in a room or hall.",
+      "genres": "any",
+      "suno": "reverb-drenched vocals; dry vocals",
+      "source": "https://en.wikipedia.org/wiki/Reverberation"
+    },
+    {
+      "name": "Delay (echo)",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "The voice repeats after a short gap, sometimes many times.",
+      "genres": "dub, pop, rock",
+      "suno": "echoing vocals, delay throws",
+      "source": "https://en.wikipedia.org/wiki/Delay_(audio_effect)"
+    },
+    {
+      "name": "Slapback echo",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "One quick echo, about 60–250 ms (milliseconds) late, repeated little or not at all. It thickens the voice.",
+      "genres": "early rock and roll, rockabilly (inferred)",
+      "suno": "slapback echo vocals",
+      "source": "https://en.wikipedia.org/wiki/Delay_(audio_effect)"
+    },
+    {
+      "name": "Reverse reverb / echo",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "A swell that rises before the word arrives.",
+      "genres": "shoegaze, horror, trailer music (inferred)",
+      "suno": "reverse reverb swell",
+      "source": "https://en.wikipedia.org/wiki/Reverse_echo"
+    },
+    {
+      "name": "Gated reverb",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "Big reverb whose tail is chopped off suddenly. Mostly used on drums.",
+      "genres": "1980s pop and rock (inferred)",
+      "suno": "gated reverb",
+      "source": "https://en.wikipedia.org/wiki/Gated_reverb"
+    },
+    {
+      "name": "Ducking",
+      "group": "Studio processing",
+      "subgroup": "Space and time",
+      "range": "",
+      "sound": "One sound is turned down whenever another plays, such as echoes under the lead.",
+      "genres": "radio, pop, dance",
+      "suno": "",
+      "source": "https://en.wikipedia.org/wiki/Ducking"
+    },
+    {
+      "name": "Double tracking",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "The singer records the same line again. Thicker, with tiny differences.",
+      "genres": "pop, rock, rap",
+      "suno": "double-tracked vocals",
+      "source": "https://en.wikipedia.org/wiki/Double_tracking"
+    },
+    {
+      "name": "Automatic double tracking",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "A machine-made double using a delayed copy with slightly varying speed.",
+      "genres": "1960s pop and rock",
+      "suno": "artificial double tracking",
+      "source": "https://en.wikipedia.org/wiki/Automatic_double_tracking"
+    },
+    {
+      "name": "Chorus effect",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "Copies with close timing and pitch make one voice sound like several.",
+      "genres": "synth-pop, dream pop (inferred)",
+      "suno": "chorus effect vocals",
+      "source": "https://en.wikipedia.org/wiki/Chorus_(audio_effect)"
+    },
+    {
+      "name": "Flanger",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "A moving, jet-like sweep from a very short changing delay (jet-like is inferred).",
+      "genres": "psychedelic rock (inferred)",
+      "suno": "flanged vocals",
+      "source": "https://en.wikipedia.org/wiki/Flanging"
+    },
+    {
+      "name": "Phaser",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "A swirling sweep made by moving peaks and dips in the tone.",
+      "genres": "psychedelic, funk (inferred)",
+      "suno": "phaser vocals",
+      "source": "https://en.wikipedia.org/wiki/Phaser_(effect)"
+    },
+    {
+      "name": "Stacked background vocals",
+      "group": "Studio processing",
+      "subgroup": "Doubling and width",
+      "range": "",
+      "sound": "Several takes layered and spread left and right.",
+      "genres": "pop, R&B, rock",
+      "suno": "layered harmonies, vocal stacks",
+      "source": "https://www.izotope.com/en/learn/background-vocals"
+    },
+    {
+      "name": "Exciter",
+      "group": "Studio processing",
+      "subgroup": "Colour and character",
+      "range": "",
+      "sound": "Adds sheen by creating a little high-frequency distortion.",
+      "genres": "pop (inferred)",
+      "suno": "airy glossy vocal",
+      "source": "https://en.wikipedia.org/wiki/Exciter_(effect)"
+    },
+    {
+      "name": "Distortion / overdrive on voice",
+      "group": "Studio processing",
+      "subgroup": "Colour and character",
+      "range": "",
+      "sound": "The signal is driven until it turns fuzzy or gritty.",
+      "genres": "industrial, garage rock, punk (inferred)",
+      "suno": "distorted vocal effect",
+      "source": "https://en.wikipedia.org/wiki/Distortion_(music)"
+    },
+    {
+      "name": "Bitcrusher",
+      "group": "Studio processing",
+      "subgroup": "Colour and character",
+      "range": "",
+      "sound": "Lower digital resolution gives harsh or muffled grain.",
+      "genres": "lo-fi, glitch, chiptune",
+      "suno": "lo-fi bitcrushed vocals",
+      "source": "https://en.wikipedia.org/wiki/Bitcrusher"
+    },
+    {
+      "name": "Ring modulation",
+      "group": "Studio processing",
+      "subgroup": "Colour and character",
+      "range": "",
+      "sound": "The voice is multiplied with a tone, giving a metallic robot sound (description inferred).",
+      "genres": "experimental, sci-fi (inferred)",
+      "suno": "metallic robot voice",
+      "source": "https://en.wikipedia.org/wiki/Ring_modulation"
+    },
+    {
+      "name": "Telephone effect",
+      "group": "Studio processing",
+      "subgroup": "Colour and character",
+      "range": "about 300 Hz–3.4 kHz",
+      "sound": "Thin and boxy: no low end, no sparkle, often with compression and light distortion, in mono (one channel).",
+      "genres": "intros, breakdowns (inferred)",
+      "suno": "telephone voice intro",
+      "source": "https://gazillionindustries.com/telephone-effect-on-vocals/"
+    },
+    {
+      "name": "Vocal chops",
+      "group": "Studio processing",
+      "subgroup": "Sampling and speed",
+      "range": "",
+      "sound": "Short slices of a recorded vocal rearranged into a new melody or rhythm.",
+      "genres": "EDM, pop, hip hop (inferred)",
+      "suno": "vocal chops",
+      "source": "https://www.tracklib.com/blog/what-are-vocal-chops"
+    },
+    {
+      "name": "Chopped and screwed",
+      "group": "Studio processing",
+      "subgroup": "Sampling and speed",
+      "range": "",
+      "sound": "Slowed down, with skips and repeats.",
+      "genres": "Houston hip hop",
+      "suno": "chopped and screwed",
+      "source": "https://en.wikipedia.org/wiki/Chopped_and_screwed"
+    },
+    {
+      "name": "Sped up (nightcore)",
+      "group": "Studio processing",
+      "subgroup": "Sampling and speed",
+      "range": "",
+      "sound": "About 35% faster, so the pitch rises too.",
+      "genres": "nightcore, social media edits",
+      "suno": "sped-up, nightcore",
+      "source": "https://en.wikipedia.org/wiki/Nightcore"
+    }
+  ]
+}

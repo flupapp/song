@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Road to a ranked finish</title>
+<link rel="stylesheet" href="../guide/app.css">
+<style>
+.drill{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:14px 0}
+.drill .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.drill blockquote{margin:4px 0;padding-left:12px;border-left:4px solid var(--link);font-size:1.1rem}
+.score{color:var(--dim)}
+input,select{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:4px 8px;color:var(--ink)}
+input.short{width:11em}
+</style>
+</head>
+<body>
+<header>
+  <h1>Road to a ranked finish</h1>
+  <nav class="pages"><a href="../dashboard.html">Make a song</a><a href="../guide/index.html">Song anatomy</a><a href="../analysis/index.html">Analysis</a><a href="../topics/index.html">Chat topics</a><a href="index.html" aria-current="page">Training</a><a href="../studies/index.html">Studies</a><a href="../catalog/index.html">Catalogs</a></nav>
+</header>
+
+<h2>The target</h2>
+<p><b>Be named a semi-finalist, then a finalist, in the <a href="https://www.aisongcontest.com/" target="_blank" rel="noopener">AI Song Contest</a>.</b>
+It is an international contest for songs made by people working with AI. In 2026 it had 365 entries, 60 semi-finalists and 14 finalists, all listed by name. That listing is your proof.</p>
+<p>What it proves: a top-100 place among that year's entrants. It does not rank every songwriter on Earth; no list does.
+By count alone 16% of entries made the semi-final and 4% the final, and the field more than doubled from 2025.</p>
+<p>The jury scores four things: the song, pushing creative expression, your workflow and collaboration, and ethics and culture. A winner is half jury, half public vote.
+So a one-prompt Suno song will not place, while your pipeline from real chat logs is a story worth telling. Everyone you quote must agree before you enter.</p>
+<p>The 2027 edition is not announced yet. 2026 entries closed on 27 September, so plan for September 2027 and check the site when it opens, including whether Suno output and cloned voices are allowed.</p>
+
+<h2>Where to put the hours</h2>
+<p>Investment is my estimate, not a measurement.</p>
+<div class="scroll"><table>
+  <thead><tr><th>Skill</th><th>Why it pays</th><th>Investment</th><th>Measured by</th></tr></thead>
+  <tbody>
+    <tr><td><b>Picking the premise and hook</b></td><td>A meme song stands or falls on it, and you already know your chat.</td><td>Low</td><td>Poll predictions below</td></tr>
+    <tr><td><b>Picking the best take</b></td><td>Suno makes two or more; choosing well is free quality.</td><td>Low</td><td>Poll predictions below</td></tr>
+    <tr><td><b>Writing down your process</b></td><td>One of the four things the jury scores.</td><td>Low</td><td>Jury result</td></tr>
+    <tr><td><b>Lyric editing: rhyme and line length</b></td><td>Lines that fit are lines Suno sings cleanly.</td><td>Medium</td><td>Rhyme drill, <code>compose.py flow</code></td></tr>
+    <tr><td><b>Directing the sound</b></td><td>Getting what you asked for. On Stream Sniped Fix, 120 BPM came out 127.5.</td><td>Medium</td><td>Ear drills, asked against heard</td></tr>
+    <tr><td>Skip: singing, instruments, mixing, deep theory</td><td>Years of work, and Suno covers most of it.</td><td>High</td><td></td></tr>
+  </tbody>
+</table></div>
+
+<h2>The year, with a gate at each step</h2>
+<div class="scroll"><table>
+  <thead><tr><th>When</th><th>Do</th><th>Move on when</th></tr></thead>
+  <tbody>
+    <tr><td>January and February</td><td>Set a baseline on every drill. One song a week. Two takes into a blind chat poll.</td><td>10 polls logged</td></tr>
+    <tr><td>March to May</td><td>Hooks and take picking. Try covers on your best songs.</td><td>You call the poll winner 7 times in 10 over your last 20</td></tr>
+    <tr><td>June and July</td><td>Choose the contest idea, for example a song a whole chat wrote. Get permission from everyone quoted.</td><td>A poll of people outside your chat beats your best older song</td></tr>
+    <tr><td>August and September</td><td>Build the entry and its process write-up. Submit.</td><td>Submitted</td></tr>
+    <tr><td>October and November</td><td>Jury results, then rally the public vote.</td><td>Your name on the list, or the jury's scores to train against</td></tr>
+  </tbody>
+</table></div>
+<p>Practice: three drill sessions of 15 minutes a week and one song. The drills build ear and craft; only polls and the contest tell you how good you are.</p>
+
+<h2>Drills</h2>
+<p>Scores stay in this browser. Targets are ones I chose. All sound drills use Stream Sniped Fix, so after a few rounds you will know the song; ask for more songs then.</p>
+
+<section class="drill" id="ear">
+  <h3>Name the section by ear</h3>
+  <p>A 6-second clip plays. Which part of the song is it? Target: 9 of 10.</p>
+  <div class="row"><button type="button" data-start>Start 10 rounds</button><button type="button" data-replay hidden>Play it again</button></div>
+  <div class="row" data-answers></div>
+  <p data-say></p><p class="score" data-score></p>
+</section>
+
+<section class="drill" id="rhyme">
+  <h3>Perfect, slant or no rhyme</h3>
+  <p>Look at how the two lines end. Target: 11 of 12.</p>
+  <div class="row"><button type="button" data-start>Start 12 rounds</button></div>
+  <div data-lines></div>
+  <div class="row" data-answers></div>
+  <p data-say></p><p class="score" data-score></p>
+</section>
+
+<section class="drill" id="tap">
+  <h3>Tap the beat</h3>
+  <p>Tap the button or the space bar on every beat for 20 seconds. The score is how much your taps wobble, in thousandths of a second, so speaker delay does not count against you. Lower is better. Target: 25 or less.</p>
+  <div class="row"><button type="button" data-start>Start 20 seconds</button><button type="button" data-tap hidden>Tap</button></div>
+  <p data-say></p><p class="score" data-score></p>
+</section>
+
+<section class="drill" id="poll">
+  <h3>Call the chat poll</h3>
+  <p>Before a poll between two takes or two hooks, write your pick. Afterwards, write what chat chose. This is your real taste score. Guessing scores about 5 in 10.</p>
+  <div class="row">
+    <input class="short" data-what placeholder="song or hook" aria-label="What was polled">
+    <label>I pick <select data-pick><option>A</option><option>B</option></select></label>
+    <label>Chat chose <select data-won><option>A</option><option>B</option></select></label>
+    <button type="button" data-log>Log it</button><button type="button" data-undo>Remove last</button>
+  </div>
+  <div data-rows></div><p class="score" data-score></p>
+</section>
+
+<audio id="audio" preload="auto"></audio>
+<script src="../guide/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
