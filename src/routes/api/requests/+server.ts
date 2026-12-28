@@ -1,22 +1,13 @@
 import { auth } from '$lib/auth';
 import { db } from '$lib/server/db';
-import { account, songRequests } from '$lib/server/db/schema';
+import { songRequests } from '$lib/server/db/schema';
 import { eq, desc, asc } from 'drizzle-orm';
 import { env } from '$env/dynamic/private';
 import { lookupSong } from '$lib/server/lookup';
 import { providers } from '$lib/server/platforms';
 import { findYouTubeUrl } from '$lib/server/youtube-lookup';
 import type { RequestHandler } from './$types';
-
-function getUserIdFromApiKey(): Promise<string | null> {
-	return db.query.account
-		.findMany({
-			where: eq(account.providerId, 'spotify'),
-			columns: { userId: true },
-			limit: 1
-		})
-		.then((accounts) => (accounts.length > 0 ? accounts[0].userId : null));
-}
+import { resolveSpotifyOwner } from '$lib/server/owner';
 
 async function authenticate(
 	request: Request,
@@ -28,7 +19,7 @@ async function authenticate(
 	if (apiKey !== null && apiKey !== configuredKey) return null;
 
 	if (apiKey !== null) {
-		const userId = await getUserIdFromApiKey();
+		const userId = await resolveSpotifyOwner(db, env.ALLOWED_EMAIL);
 		if (!userId) return null;
 		return { userId, userName: 'API' };
 	}
@@ -177,10 +168,10 @@ export const POST: RequestHandler = async ({ request, url }) => {
 		.returning();
 
 	if (inserted.spotifyTrackId) {
+		let queued = false;
 		try {
 			const accessTokenResult = await auth.api.getAccessToken({
-				body: { providerId: 'spotify', userId: auth_.userId },
-				headers: request.headers
+				body: { providerId: 'spotify', userId: auth_.userId }
 			});
 
 			if (accessTokenResult?.accessToken) {
@@ -192,16 +183,20 @@ export const POST: RequestHandler = async ({ request, url }) => {
 					}
 				);
 
-				if (queueRes.ok) {
-					await db
-						.update(songRequests)
-						.set({ status: 'queued' })
-						.where(eq(songRequests.id, inserted.id));
-					inserted.status = 'queued';
-				}
+				queued = queueRes.ok;
+				if (!queued) console.error('Spotify queue request failed with status', queueRes.status);
+			} else {
+				console.error('Spotify queue access token unavailable');
 			}
 		} catch {
-			// Non-critical — request still goes through as pending if queue push fails
+			console.error('Spotify queue request failed');
+		}
+		if (queued) {
+			await db
+				.update(songRequests)
+				.set({ status: 'queued' })
+				.where(eq(songRequests.id, inserted.id));
+			inserted.status = 'queued';
 		}
 	}
 

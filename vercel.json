@@ -1,4 +1,4 @@
 {
 	"$schema": "https://openapi.vercel.sh/vercel.json",
-	"buildCommand": "bun run lint && bun run check && bun test && bun run build"
+	"buildCommand": "bun run lint && bun run check && bun test --isolate && bun run build"
 }
