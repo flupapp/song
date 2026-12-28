@@ -9,10 +9,14 @@ const JSON_HEADERS = {
 };
 
 export const GET: RequestHandler = async ({ url }) => {
+	const rawLimit = url.searchParams.get('limit');
+	const parsedLimit = rawLimit?.trim() ? Number(rawLimit) : NaN;
+	const limit = Number.isFinite(parsedLimit)
+		? Math.min(100, Math.max(1, Math.floor(parsedLimit)))
+		: 50;
+
 	const access = await getSpotifyAccess();
 	if (access.state === 'missing') return new Response('[]', { headers: JSON_HEADERS });
-
-	const limit = Math.min(parseInt(url.searchParams.get('limit') ?? '50'), 100);
 
 	// Spotify lists every recent play, including those while nobody had this site open. Plays
 	// recorded here are the fallback when Spotify refuses, for example before the
