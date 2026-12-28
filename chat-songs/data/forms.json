@@ -1,0 +1,139 @@
+{
+  "burst": {
+    "idea": "Short chat bursts, a shouted drop where it all goes wrong, a deadpan aftermath.",
+    "sections": [
+      {"name": "Cold Hook", "role": "hook", "shape": "hook", "lines": "FFFS", "cue": "full band from the first beat, gang shout"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "SSSFSSSF", "cue": "bratty roll call, palm-muted"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFFS", "cue": "gang shout"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "SSSFSSSF", "cue": "building, faster and nervous"},
+      {"name": "Drop", "role": "bridge", "lines": "TTTT", "cue": "band cuts out, one voice screams each line"},
+      {"name": "Aftermath", "role": "verse", "lines": "SSSF", "cue": "quiet, deadpan, bass only"},
+      {"name": "Final Hook", "role": "hook", "shape": "hook", "lines": "FFFS", "cue": "biggest, whole gang"},
+      {"name": "Tag", "role": "hook", "lines": "TT", "cue": "band stops dead, spoken"}
+    ]
+  },
+  "festival": {
+    "idea": "Chant hook up front, builds that end on a disaster line, synth-only drop, honest breakdown.",
+    "sections": [
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFFF", "cue": "full beat from bar one, chopped vocal hook"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFSFFFS", "cue": "bouncy, over bass and claps"},
+      {"name": "Build", "role": "pre", "lines": "SSSS", "cue": "snare roll and riser"},
+      {"name": "Drop", "role": "hook", "shape": "hook", "lines": "FFFF", "cue": "gang chant over bounce bass"},
+      {"name": "Synth Drop", "role": "instrumental", "bars": 8, "cue": "lead synth riff with chopped vocal"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFSFFFS", "cue": "more percussion"},
+      {"name": "Build", "role": "pre", "lines": "SSSS", "cue": "longer riser"},
+      {"name": "Drop", "role": "hook", "shape": "hook", "lines": "FFFF", "cue": "gang chant over bounce bass"},
+      {"name": "Breakdown", "role": "bridge", "lines": "SSSF", "cue": "piano and voice, honest, then riser"},
+      {"name": "Final Drop", "role": "hook", "shape": "hook", "lines": "FFFF", "cue": "biggest, everyone"},
+      {"name": "Tag", "role": "hook", "lines": "TT", "cue": "beat stops, spoken"}
+    ]
+  },
+  "cold-hook": {
+    "idea": "Hook first, no intro. Two verses, a switch, then the hook collapses into a tag.",
+    "sections": [
+      {"name": "Cold Hook", "role": "hook", "shape": "hook", "lines": "FFFS", "cue": "starts cold, full voice, no intro"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFFFFSF", "cue": "conversational, drums lean back"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFFS", "cue": "full voice"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFFFFSF", "cue": "harder, busier drums"},
+      {"name": "Switch", "role": "bridge", "lines": "SSSF", "cue": "half-time, drums drop to bass and voice"},
+      {"name": "Final Hook", "role": "hook", "shape": "hook", "lines": "FFFSFFFS", "cue": "twice through, biggest, gang doubles"},
+      {"name": "Tag", "role": "hook", "lines": "TT", "cue": "music stops, spoken"}
+    ]
+  },
+  "refrain-strophic": {
+    "idea": "No chorus. Three verses that escalate, each ending on the same refrain line.",
+    "sections": [
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFFFFFS", "cue": "bare, voice and one instrument"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFFFFFS", "cue": "band joins"},
+      {"name": "Break", "role": "instrumental", "bars": 8, "cue": "lead instrument takes the verse melody"},
+      {"name": "Verse 3", "role": "verse", "shape": "verse", "lines": "FFFFFFFS", "cue": "everything, shouted along"},
+      {"name": "Outro", "role": "hook", "lines": "SS", "cue": "refrain twice, alone"}
+    ]
+  },
+  "escalator": {
+    "idea": "Through-composed: nothing repeats until the last chant. Each part is shorter and louder.",
+    "sections": [
+      {"name": "Part 1", "role": "verse", "lines": "FFFFFFFF", "cue": "calm, matter of fact"},
+      {"name": "Part 2", "role": "verse", "lines": "FFFSFFFS", "cue": "irritated, drums tighten"},
+      {"name": "Part 3", "role": "pre", "lines": "SSSS", "cue": "losing it, riser"},
+      {"name": "Chant", "role": "hook", "lines": "SSSSSSSS", "cue": "everyone, repetitive, maximum"},
+      {"name": "Outro", "role": "spoken", "lines": "F", "cue": "music cuts, one deadpan spoken line"}
+    ]
+  },
+  "late-hook": {
+    "idea": "The hook is withheld until after two verses, then returns twice.",
+    "sections": [
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFSFFFS", "cue": "close and dry"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFSFFFS", "cue": "more band"},
+      {"name": "Rise", "role": "pre", "lines": "SSSF", "cue": "building, snare roll"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FSFSFSFS", "cue": "first time, wide open"},
+      {"name": "Verse 3", "role": "verse", "lines": "FFSF", "cue": "stripped, half as long"},
+      {"name": "Final Hook", "role": "hook", "shape": "hook", "lines": "FSFSFSFS", "cue": "biggest, extra ad-libs"}
+    ]
+  },
+  "call-response": {
+    "idea": "Lead says it, the chat answers. Answers are the short lines.",
+    "sections": [
+      {"name": "Call", "role": "hook", "shape": "hook", "lines": "FTFTFTFT", "cue": "leader and crowd answer"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFSFFFF", "cue": "leader alone"},
+      {"name": "Call", "role": "hook", "shape": "hook", "lines": "FTFTFTFT", "cue": "leader and crowd answer"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFSFFFF", "cue": "leader alone, crowd interjects"},
+      {"name": "Breakdown", "role": "bridge", "lines": "TTTF", "cue": "claps only"},
+      {"name": "Final Call", "role": "hook", "shape": "hook", "lines": "FTFTFTFT", "cue": "loudest"}
+    ]
+  },
+  "beat-switch": {
+    "idea": "Two songs in one. Part B changes genre (use --switch) and answers part A.",
+    "sections": [
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FSFS", "cue": "immediate"},
+      {"name": "Verse 1", "role": "verse", "lines": "FFFFFFFF", "cue": "long unbroken run"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FSFS", "cue": "same as before"},
+      {"name": "Beat Switch", "role": "bridge", "slot": "switch", "lines": "FF", "cue": "record stop, new groove"},
+      {"name": "Verse 2", "role": "verse", "slot": "switch", "lines": "FFFFFFSF", "cue": "new genre, new attitude"},
+      {"name": "Outro", "role": "hook", "slot": "switch", "lines": "SSSS", "cue": "old hook words over the new beat"}
+    ]
+  },
+  "drop": {
+    "idea": "Club shape: verses build, the drop is the joke. No sung chorus.",
+    "sections": [
+      {"name": "Intro", "role": "spoken", "lines": "FF", "cue": "filtered beat, spoken"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFF", "cue": "tight and close"},
+      {"name": "Build", "role": "pre", "shape": "build", "lines": "SSSS", "cue": "riser, snare roll, each line higher"},
+      {"name": "Drop", "role": "hook", "shape": "hook", "lines": "STST", "cue": "full drop, chopped vocal"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFF", "cue": "tight and close"},
+      {"name": "Build", "role": "pre", "shape": "build", "lines": "SSSS", "cue": "longer riser"},
+      {"name": "Final Drop", "role": "hook", "shape": "hook", "lines": "STST", "cue": "double energy"}
+    ]
+  },
+  "aaba": {
+    "idea": "32-bar standard: the title is the last line of each A; B looks at it from outside.",
+    "sections": [
+      {"name": "A1", "role": "verse", "shape": "a", "lines": "FFFS", "cue": "intimate"},
+      {"name": "A2", "role": "verse", "shape": "a", "lines": "FFFS", "cue": "fuller"},
+      {"name": "B", "role": "bridge", "lines": "FFFF", "cue": "new chords, lift"},
+      {"name": "A3", "role": "verse", "shape": "a", "lines": "FFFS", "cue": "return, quieter"},
+      {"name": "Solo", "role": "instrumental", "bars": 8, "cue": "solo over A"},
+      {"name": "A4", "role": "verse", "shape": "a", "lines": "FFFS", "cue": "biggest, hold the last note"}
+    ]
+  },
+  "skit-frame": {
+    "idea": "Spoken chat moment at both ends; the song is what happens in their head between.",
+    "sections": [
+      {"name": "Skit", "role": "spoken", "lines": "FS", "cue": "spoken, keyboard noise, no music"},
+      {"name": "Verse 1", "role": "verse", "shape": "verse", "lines": "FFFFFFFS", "cue": "music slams in"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFST", "cue": "full voice"},
+      {"name": "Verse 2", "role": "verse", "shape": "verse", "lines": "FFFFFFFS", "cue": "things get worse"},
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFST", "cue": "full voice"},
+      {"name": "Solo", "role": "instrumental", "bars": 8, "cue": "lead break"},
+      {"name": "Skit Out", "role": "spoken", "lines": "S", "cue": "spoken, music gone"}
+    ]
+  },
+  "short-loop": {
+    "idea": "Under two minutes: hook, one long verse, hook. For one-joke premises.",
+    "sections": [
+      {"name": "Hook", "role": "hook", "shape": "hook", "lines": "FFFT", "cue": "immediate"},
+      {"name": "Verse", "role": "verse", "lines": "FFFFFFSF", "cue": "one unbroken verse, rising"},
+      {"name": "Final Hook", "role": "hook", "shape": "hook", "lines": "FFFT", "cue": "biggest, cold stop"}
+    ]
+  }
+}
