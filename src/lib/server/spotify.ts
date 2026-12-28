@@ -1,7 +1,7 @@
 import { auth } from '$lib/auth';
 import { db } from '$lib/server/db';
-import { account } from '$lib/server/db/schema';
-import { eq } from 'drizzle-orm';
+import { env } from '$env/dynamic/private';
+import { resolveSpotifyOwner } from '$lib/server/owner';
 
 export type SpotifyAccess =
 	| { state: 'missing' }
@@ -38,26 +38,22 @@ interface RawTrack {
 
 /** The one linked Spotify account, and a valid access token for it when there is one. */
 export async function getSpotifyAccess(): Promise<SpotifyAccess> {
-	const [linked] = await db.query.account.findMany({
-		where: eq(account.providerId, 'spotify'),
-		columns: { userId: true },
-		limit: 1
-	});
-	if (!linked) return { state: 'missing' };
+	const userId = await resolveSpotifyOwner(db, env.ALLOWED_EMAIL);
+	if (!userId) return { state: 'missing' };
 
 	try {
 		// No request headers on purpose: with headers present better-auth demands the
 		// caller's own session and rejects every anonymous visitor.
 		const result = await auth.api.getAccessToken({
-			body: { providerId: 'spotify', userId: linked.userId }
+			body: { providerId: 'spotify', userId }
 		});
 		if (result?.accessToken) {
-			return { state: 'ready', userId: linked.userId, accessToken: result.accessToken };
+			return { state: 'ready', userId, accessToken: result.accessToken };
 		}
 	} catch (err) {
 		console.error('Spotify access token unavailable:', err);
 	}
-	return { state: 'reconnect', userId: linked.userId };
+	return { state: 'reconnect', userId };
 }
 
 export function spotifyGet(accessToken: string, path: string): Promise<Response> {
