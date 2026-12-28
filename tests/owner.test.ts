@@ -10,6 +10,7 @@ test('signup requires the configured owner email', () => {
 	assert.equal(isAllowedOwner('owner@example.com', ''), false);
 	assert.equal(isAllowedOwner('other@example.com', 'owner@example.com'), false);
 	assert.equal(isAllowedOwner('owner@example.com', 'owner@example.com'), true);
+	assert.equal(isAllowedOwner('owner@example.com', 'Owner@Example.com'), true);
 });
 
 test('only an unambiguous linked Spotify owner is resolved', async () => {
@@ -25,6 +26,7 @@ test('only an unambiguous linked Spotify owner is resolved', async () => {
 		assert.equal(await resolveSpotifyOwner(db, undefined), null);
 		assert.equal(await resolveSpotifyOwner(db, 'missing@example.com'), null);
 		assert.equal(await resolveSpotifyOwner(db, 'owner@example.com'), 'owner');
+		assert.equal(await resolveSpotifyOwner(db, 'Owner@Example.com'), 'owner');
 		await client.execute("INSERT INTO account VALUES ('c', 'owner', 'spotify')");
 		assert.equal(await resolveSpotifyOwner(db, 'owner@example.com'), null);
 	} finally {
