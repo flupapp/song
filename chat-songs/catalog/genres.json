@@ -1,0 +1,3792 @@
+{
+ "title": "Genres and styles",
+ "sites": [
+  {
+   "name": "Musicmap",
+   "url": "https://musicmap.info/",
+   "why": "One zoomable family tree of popular genres with dates, short histories and example playlists, so it is the best place to start."
+  },
+  {
+   "name": "Ishkur's Guide to Electronic Music",
+   "url": "https://music.ishkur.com/",
+   "why": "A map of electronic styles where each one has a plain, funny explanation and audio examples."
+  },
+  {
+   "name": "Genrology",
+   "url": "https://genrology.com/genres/",
+   "why": "One page per genre showing where it came from, its relatives and the named sources behind each claim."
+  },
+  {
+   "name": "Wikipedia: List of music genres and styles",
+   "url": "https://en.wikipedia.org/wiki/List_of_music_genres_and_styles",
+   "why": "The widest free index, with linked articles that often give tempo, instruments and history."
+  },
+  {
+   "name": "Ableton Learning Music: Tempo and genre",
+   "url": "https://learningmusic.ableton.com/make-beats/tempo-and-genre.html",
+   "why": "Lets a beginner change the speed of a beat in the browser and hear how tempo shapes a genre."
+  },
+  {
+   "name": "Suno Help: Music Glossary",
+   "url": "https://help.suno.com/en/articles/9010177",
+   "why": "Suno's own list of genre, tempo, vocal and production words to put in a prompt."
+  },
+  {
+   "name": "AllMusic: Genres",
+   "url": "https://www.allmusic.com/genres",
+   "why": "Edited genre and style guides with moods and well-known artists to listen to."
+  },
+  {
+   "name": "Chosic: List of Music Genres",
+   "url": "https://www.chosic.com/list-of-music-genres/",
+   "why": "Thousands of micro-styles grouped under parent genres, each with music examples."
+  },
+  {
+   "name": "Attack Magazine: Beat Dissected",
+   "url": "https://www.attackmagazine.com/technique/beat-dissected/",
+   "why": "Shows the actual drum grids behind dance styles, so you can see what makes them differ."
+  },
+  {
+   "name": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/",
+   "why": "Articles and genre lists from current underground scenes, good for finding new sounds by ear."
+  }
+ ],
+ "columns": [
+  "name",
+  "group",
+  "subgroup",
+  "bpm",
+  "what",
+  "instruments",
+  "suno"
+ ],
+ "items": [
+  {
+   "name": "Classic blues",
+   "group": "Blues",
+   "subgroup": "Acoustic",
+   "bpm": "",
+   "what": "1920s blues sung by a strong lead with small jazz backing.",
+   "instruments": "voice, piano, cornet",
+   "suno": "1920s classic blues, female belter, vintage"
+  },
+  {
+   "name": "Country blues",
+   "group": "Blues",
+   "subgroup": "Acoustic",
+   "bpm": "",
+   "what": "Early acoustic blues with a storytelling feel.",
+   "instruments": "acoustic guitar, voice",
+   "suno": "country blues, acoustic, porch storytelling"
+  },
+  {
+   "name": "Delta blues",
+   "group": "Blues",
+   "subgroup": "Acoustic",
+   "bpm": "",
+   "what": "Raw solo voice and slide guitar from rural Mississippi.",
+   "instruments": "acoustic slide guitar, voice, harmonica",
+   "suno": "delta blues, raw slide guitar, weathered vocal"
+  },
+  {
+   "name": "Piedmont blues",
+   "group": "Blues",
+   "subgroup": "Acoustic",
+   "bpm": "",
+   "what": "Nimble fingerpicked blues with a ragtime bounce.",
+   "instruments": "acoustic guitar, harmonica",
+   "suno": "piedmont blues, fingerpicked ragtime guitar"
+  },
+  {
+   "name": "British blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Louder 60s British take on electric blues.",
+   "instruments": "overdriven guitar, bass, drums",
+   "suno": "60s british blues, overdriven guitar, organ"
+  },
+  {
+   "name": "Chicago blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Amplified band blues with wailing harmonica.",
+   "instruments": "electric guitar, harmonica, piano, bass, drums",
+   "suno": "chicago blues, amplified harmonica, shuffle band"
+  },
+  {
+   "name": "Jump blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Fast, swinging horn-driven party blues.",
+   "instruments": "saxophones, piano, upright bass, drums",
+   "suno": "jump blues, swinging horns, shouted vocal"
+  },
+  {
+   "name": "Memphis blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Loose blues with jug-band and later electric flavours.",
+   "instruments": "guitar, horns, piano",
+   "suno": "memphis blues, loose groove, horns"
+  },
+  {
+   "name": "Soul blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Blues with soul vocals and horn arrangements.",
+   "instruments": "horns, organ, guitar",
+   "suno": "soul blues, horns, heartfelt vocal"
+  },
+  {
+   "name": "Swamp blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Slow, murky Louisiana blues with echo.",
+   "instruments": "tremolo guitar, harmonica, sparse drums",
+   "suno": "swamp blues, tremolo guitar, humid slow groove"
+  },
+  {
+   "name": "Texas blues",
+   "group": "Blues",
+   "subgroup": "Electric",
+   "bpm": "",
+   "what": "Swinging electric blues with fluid single-note solos.",
+   "instruments": "electric guitar, bass, drums",
+   "suno": "texas blues, swinging shuffle, stinging guitar"
+  },
+  {
+   "name": "Boogie-woogie",
+   "group": "Blues",
+   "subgroup": "Piano",
+   "bpm": "",
+   "what": "Piano with a rolling, repeating left-hand bass.",
+   "instruments": "piano, drums",
+   "suno": "boogie-woogie piano, rolling left hand"
+  },
+  {
+   "name": "Baroque",
+   "group": "Classical",
+   "subgroup": "Common practice",
+   "bpm": "",
+   "what": "Ornate, steady music with busy counterpoint.",
+   "instruments": "harpsichord, strings, oboe, organ",
+   "suno": "baroque, harpsichord, counterpoint, strings"
+  },
+  {
+   "name": "Classical period",
+   "group": "Classical",
+   "subgroup": "Common practice",
+   "bpm": "",
+   "what": "Clear, balanced, elegant melodies from the late 1700s.",
+   "instruments": "string ensemble, piano, woodwinds",
+   "suno": "classical era, elegant string orchestra"
+  },
+  {
+   "name": "Romantic",
+   "group": "Classical",
+   "subgroup": "Common practice",
+   "bpm": "",
+   "what": "Sweeping, emotional orchestral music.",
+   "instruments": "large orchestra, piano",
+   "suno": "romantic era orchestra, sweeping, emotional"
+  },
+  {
+   "name": "Medieval chant",
+   "group": "Classical",
+   "subgroup": "Early music",
+   "bpm": "",
+   "what": "Unaccompanied single-line sacred singing.",
+   "instruments": "voices",
+   "suno": "gregorian style chant, monks, cathedral reverb"
+  },
+  {
+   "name": "Renaissance",
+   "group": "Classical",
+   "subgroup": "Early music",
+   "bpm": "",
+   "what": "Interweaving vocal lines and early instruments.",
+   "instruments": "choir, lute, viols, recorder",
+   "suno": "renaissance polyphony, lute, choir"
+  },
+  {
+   "name": "Chamber music",
+   "group": "Classical",
+   "subgroup": "Instrumental forms",
+   "bpm": "",
+   "what": "Intimate music for a few players.",
+   "instruments": "string quartet, piano",
+   "suno": "string quartet, intimate chamber"
+  },
+  {
+   "name": "Concerto",
+   "group": "Classical",
+   "subgroup": "Instrumental forms",
+   "bpm": "",
+   "what": "A soloist in dialogue with an orchestra.",
+   "instruments": "solo violin or piano, orchestra",
+   "suno": "violin concerto, virtuoso solo, orchestra"
+  },
+  {
+   "name": "March",
+   "group": "Classical",
+   "subgroup": "Instrumental forms",
+   "bpm": "110-120",
+   "what": "Strict two-beat music for walking in step.",
+   "instruments": "brass, snare, cymbals",
+   "suno": "military march, brass band, snare"
+  },
+  {
+   "name": "Solo piano",
+   "group": "Classical",
+   "subgroup": "Instrumental forms",
+   "bpm": "",
+   "what": "One piano carrying melody and harmony.",
+   "instruments": "piano",
+   "suno": "solo classical piano, expressive, nocturne"
+  },
+  {
+   "name": "Symphony",
+   "group": "Classical",
+   "subgroup": "Instrumental forms",
+   "bpm": "",
+   "what": "Large multi-part work for full orchestra.",
+   "instruments": "full orchestra",
+   "suno": "symphonic, full orchestra, grand"
+  },
+  {
+   "name": "Impressionism",
+   "group": "Classical",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Blurred, colourful harmonies that suggest scenes.",
+   "instruments": "piano, flute, harp, strings",
+   "suno": "impressionist piano, hazy harmonies"
+  },
+  {
+   "name": "Minimalism",
+   "group": "Classical",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Small patterns repeating and shifting gradually.",
+   "instruments": "marimba, pianos, strings",
+   "suno": "minimalism, repeating patterns, gradual shifts"
+  },
+  {
+   "name": "Modernism",
+   "group": "Classical",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Dissonant, rule-breaking 20th century concert music.",
+   "instruments": "orchestra, percussion",
+   "suno": "modernist, dissonant, angular orchestra"
+  },
+  {
+   "name": "Neoclassical",
+   "group": "Classical",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Calm modern piano and strings with simple, emotive themes.",
+   "instruments": "felt piano, strings, soft electronics",
+   "suno": "modern classical, felt piano, intimate strings"
+  },
+  {
+   "name": "Choral",
+   "group": "Classical",
+   "subgroup": "Vocal",
+   "bpm": "",
+   "what": "Music for many voices in harmony.",
+   "instruments": "choir, organ",
+   "suno": "choral, mixed choir, sacred reverb"
+  },
+  {
+   "name": "Opera",
+   "group": "Classical",
+   "subgroup": "Vocal",
+   "bpm": "",
+   "what": "Staged drama sung in powerful trained voices.",
+   "instruments": "operatic voices, orchestra, choir",
+   "suno": "operatic, soprano, dramatic orchestra"
+  },
+  {
+   "name": "Alternative country",
+   "group": "Country",
+   "subgroup": "Alternative",
+   "bpm": "",
+   "what": "Raw, indie-minded country outside the radio mould.",
+   "instruments": "guitars, steel, drums",
+   "suno": "alt-country, rough-edged, indie twang"
+  },
+  {
+   "name": "Americana",
+   "group": "Country",
+   "subgroup": "Alternative",
+   "bpm": "",
+   "what": "Warm blend of country, folk and blues roots.",
+   "instruments": "acoustic guitar, mandolin, organ",
+   "suno": "americana, warm rootsy, storytelling"
+  },
+  {
+   "name": "Outlaw country",
+   "group": "Country",
+   "subgroup": "Alternative",
+   "bpm": "",
+   "what": "Rough, rebellious 70s country.",
+   "instruments": "electric and acoustic guitar, harmonica",
+   "suno": "outlaw country, gritty baritone, rebel"
+  },
+  {
+   "name": "Red dirt",
+   "group": "Country",
+   "subgroup": "Alternative",
+   "bpm": "",
+   "what": "Oklahoma and Texas bar-band country rock.",
+   "instruments": "guitars, fiddle, drums",
+   "suno": "red dirt country, bar band, gravelly"
+  },
+  {
+   "name": "Bakersfield sound",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Bright, electric, unpolished West Coast country.",
+   "instruments": "telecaster, steel guitar, drums",
+   "suno": "bakersfield sound, twangy telecaster"
+  },
+  {
+   "name": "Bro-country",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Party anthems about trucks, beer and summer.",
+   "instruments": "loud guitars, drum loops, banjo",
+   "suno": "bro-country, party anthem, truck, summer"
+  },
+  {
+   "name": "Country pop",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Country storytelling with pop polish.",
+   "instruments": "acoustic guitar, drums, synth pads",
+   "suno": "country pop, catchy chorus, radio polish"
+  },
+  {
+   "name": "Country rap",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Country twang with rapped verses and trap drums.",
+   "instruments": "banjo, acoustic guitar, 808",
+   "suno": "country trap, banjo, 808, rap verses"
+  },
+  {
+   "name": "Country rock",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Country songs played with rock drive.",
+   "instruments": "electric guitar, steel guitar, drums",
+   "suno": "country rock, driving twang"
+  },
+  {
+   "name": "Nashville sound",
+   "group": "Country",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Smooth 50s and 60s country with strings and choirs.",
+   "instruments": "strings, backing choir, piano",
+   "suno": "nashville sound, smooth strings, crooner"
+  },
+  {
+   "name": "Bluegrass",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "",
+   "what": "Fast acoustic picking with high harmony singing.",
+   "instruments": "banjo, mandolin, fiddle, upright bass, guitar",
+   "suno": "bluegrass, rolling banjo, high lonesome harmony"
+  },
+  {
+   "name": "Cowboy western",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "",
+   "what": "Trail songs with yodels and campfire feel.",
+   "instruments": "acoustic guitar, harmonica",
+   "suno": "cowboy song, campfire guitar, yodel"
+  },
+  {
+   "name": "Honky-tonk",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "",
+   "what": "Barroom country about drinking and heartbreak.",
+   "instruments": "steel guitar, fiddle, piano",
+   "suno": "honky tonk, barroom piano, crying steel"
+  },
+  {
+   "name": "Old-time",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "",
+   "what": "Early Appalachian dance music led by fiddle and banjo.",
+   "instruments": "fiddle, banjo, guitar",
+   "suno": "old-time appalachian, fiddle, clawhammer banjo"
+  },
+  {
+   "name": "Traditional country",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "80-120",
+   "what": "Plainspoken songs with twang, steel guitar and fiddle.",
+   "instruments": "steel guitar, fiddle, acoustic guitar",
+   "suno": "traditional country, pedal steel, twangy vocal"
+  },
+  {
+   "name": "Western swing",
+   "group": "Country",
+   "subgroup": "Roots",
+   "bpm": "",
+   "what": "Country played with a jazz swing band.",
+   "instruments": "fiddles, steel guitar, horns, piano",
+   "suno": "western swing, swinging fiddle, steel"
+  },
+  {
+   "name": "Ambient",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "60-100",
+   "what": "Floating sound with little or no beat, meant to set a mood.",
+   "instruments": "synth pads, field recordings, piano, reverb",
+   "suno": "ambient, floating pads, no drums, calm"
+  },
+  {
+   "name": "Chill-out",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "90-110",
+   "what": "Gentle, smooth electronic music for winding down.",
+   "instruments": "pads, soft guitar, light percussion",
+   "suno": "chill-out, gentle grooves, sunset mood"
+  },
+  {
+   "name": "Dark ambient",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "",
+   "what": "Ominous drones and distant rumbles.",
+   "instruments": "drones, field recordings, processed sounds",
+   "suno": "dark ambient, ominous drone, cavernous"
+  },
+  {
+   "name": "Downtempo",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "60-90",
+   "what": "Slow, relaxed beats with atmospheric layers.",
+   "instruments": "soft drum loops, pads, bass, samples",
+   "suno": "downtempo, mellow beat, warm atmosphere"
+  },
+  {
+   "name": "Glitch",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "",
+   "what": "Music made from clicks, skips and digital errors.",
+   "instruments": "digital errors, clicks, processed samples",
+   "suno": "glitch, clicks and cuts, digital artifacts"
+  },
+  {
+   "name": "IDM",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "",
+   "what": "Intricate, brainy electronics with unpredictable rhythms.",
+   "instruments": "synths, complex programmed drums, effects",
+   "suno": "idm, intricate glitchy rhythms, warm melodies"
+  },
+  {
+   "name": "Trip hop",
+   "group": "Electronic",
+   "subgroup": "Ambient and downtempo",
+   "bpm": "",
+   "what": "Slow, smoky hip hop beats with a haunting mood.",
+   "instruments": "dusty breakbeats, strings, turntable scratches, bass",
+   "suno": "trip hop, dusty slow breaks, haunting female vocal"
+  },
+  {
+   "name": "Electro",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "115-130",
+   "what": "Robotic broken beat with 808 drums and machine voices.",
+   "instruments": "808 drum machine, vocoder, synth bass",
+   "suno": "80s electro, 808 broken beat, vocoder"
+  },
+  {
+   "name": "Electroclash",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "",
+   "what": "Cold, retro synth pop with deadpan vocals and club beats.",
+   "instruments": "cheap synths, drum machine, deadpan vocals",
+   "suno": "electroclash, deadpan vocal, gritty 80s synths"
+  },
+  {
+   "name": "Eurodance",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "120-150",
+   "what": "90s dance pop with a rapped verse and big sung chorus.",
+   "instruments": "synth riffs, drum machine, female hook, male rap",
+   "suno": "90s eurodance, catchy synth riff, female chorus, rap verse"
+  },
+  {
+   "name": "Hi-NRG",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "120-140",
+   "what": "Fast, driving disco with a pulsing sequenced bass.",
+   "instruments": "sequenced synth bass, drum machine, diva vocals",
+   "suno": "hi-nrg, driving octave bass, 80s dance vocal"
+  },
+  {
+   "name": "Italo disco",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "110-120",
+   "what": "Glossy 80s European disco with robotic bass and romantic melodies.",
+   "instruments": "analog synths, drum machine, vocoder",
+   "suno": "italo disco, 80s analog synths, romantic melody"
+  },
+  {
+   "name": "Nu-disco",
+   "group": "Electronic",
+   "subgroup": "Disco and electro",
+   "bpm": "",
+   "what": "Modern take on disco with clean production and funky bass.",
+   "instruments": "bass guitar, rhythm guitar, synths, drum kit",
+   "suno": "nu-disco, funky bass, glossy synths"
+  },
+  {
+   "name": "Big beat",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "100-140",
+   "what": "Huge rock-sized breakbeats with distorted loops and shouted hooks.",
+   "instruments": "heavy breakbeats, distorted synth, guitar samples",
+   "suno": "big beat, heavy breaks, distorted hook"
+  },
+  {
+   "name": "Breakbeat",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "110-175",
+   "what": "Dance music with a broken, syncopated drum pattern instead of a steady kick.",
+   "instruments": "sampled breaks, synth bass, stabs",
+   "suno": "breakbeat, syncopated drums, funky bass"
+  },
+  {
+   "name": "Breakcore",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "",
+   "what": "Chaotic, extremely fast chopped breaks that jump unpredictably.",
+   "instruments": "hyper-chopped breaks, noise, samples, pads",
+   "suno": "breakcore, frantic chopped breaks, emotional pads"
+  },
+  {
+   "name": "Drum and bass",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "160-180",
+   "what": "Very fast breakbeats over a deep, slower-feeling bass.",
+   "instruments": "chopped breakbeats, sub bass, synths",
+   "suno": "drum and bass, fast breakbeats, deep sub bass"
+  },
+  {
+   "name": "Jungle",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "155-175",
+   "what": "Frantic chopped breakbeats with booming reggae-style bass.",
+   "instruments": "sliced breakbeats, sub bass, ragga vocal samples",
+   "suno": "90s jungle, chopped amen breaks, ragga vocals"
+  },
+  {
+   "name": "Liquid drum and bass",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "170-174",
+   "what": "Smooth, musical drum and bass with soulful vocals and soft keys.",
+   "instruments": "breakbeats, electric piano, strings, sub bass",
+   "suno": "liquid drum and bass, soulful vocal, lush keys"
+  },
+  {
+   "name": "Neurofunk",
+   "group": "Electronic",
+   "subgroup": "Drum and bass and breaks",
+   "bpm": "174-180",
+   "what": "Technical, dark drum and bass with twisted growling bass.",
+   "instruments": "processed bass, tight breakbeats, sci-fi effects",
+   "suno": "neurofunk, growling reese bass, dark sci-fi"
+  },
+  {
+   "name": "Gabber",
+   "group": "Electronic",
+   "subgroup": "Hard dance",
+   "bpm": "140-190",
+   "what": "Extremely fast, distorted kick drum that dominates everything.",
+   "instruments": "distorted kick, rave stabs, shouts",
+   "suno": "gabber, brutal distorted kick, rave stabs"
+  },
+  {
+   "name": "Happy hardcore",
+   "group": "Electronic",
+   "subgroup": "Hard dance",
+   "bpm": "",
+   "what": "Very fast rave with cheerful piano and high-pitched vocals.",
+   "instruments": "piano, fast kicks, pitched-up vocals",
+   "suno": "happy hardcore, bouncy piano, pitched-up vocals"
+  },
+  {
+   "name": "Hardstyle",
+   "group": "Electronic",
+   "subgroup": "Hard dance",
+   "bpm": "150-160",
+   "what": "Heavy pitched kick with big melodic breakdowns.",
+   "instruments": "distorted pitched kick, supersaws, vocals",
+   "suno": "hardstyle, punchy distorted kick, epic melody"
+  },
+  {
+   "name": "Speedcore",
+   "group": "Electronic",
+   "subgroup": "Hard dance",
+   "bpm": "300-600",
+   "what": "Kick drums so fast they almost blur into a tone.",
+   "instruments": "distorted kick, noise, samples",
+   "suno": "speedcore, extremely fast distorted kicks"
+  },
+  {
+   "name": "Acid house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "",
+   "what": "House built around a squelchy, twisting synth bass line.",
+   "instruments": "TB-303 bass synth, drum machine",
+   "suno": "acid house, squelchy 303 bassline, hypnotic groove"
+  },
+  {
+   "name": "Afro house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "80-122",
+   "what": "Deep house groove driven by African hand percussion and chants.",
+   "instruments": "djembe, shakers, synth bass, chant vocals",
+   "suno": "afro house, tribal percussion, deep hypnotic groove, chants"
+  },
+  {
+   "name": "Amapiano",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "110-115",
+   "what": "South African groove with soft shakers and a booming, sliding log drum.",
+   "instruments": "log drum, shakers, jazzy piano, pads",
+   "suno": "amapiano, log drum bass, shakers, jazzy keys"
+  },
+  {
+   "name": "Chicago house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "",
+   "what": "Raw early house with simple drum machine beats and repeated vocal lines.",
+   "instruments": "drum machine, synth bass, organ, vocal samples",
+   "suno": "raw chicago house, drum machine, jacking groove"
+  },
+  {
+   "name": "Deep house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "110-125",
+   "what": "Softer, warmer house with jazzy chords and a rolling low bass.",
+   "instruments": "electric piano, synth pads, deep bass, drum machine",
+   "suno": "deep house, warm jazzy chords, rolling bass, smoky vocal"
+  },
+  {
+   "name": "Disco house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "",
+   "what": "Chopped disco strings and vocals looped over a house kick.",
+   "instruments": "disco samples, strings, bass guitar, drum machine",
+   "suno": "disco house, funky strings, looped vocal hook"
+  },
+  {
+   "name": "Electro house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "125-135",
+   "what": "Loud, buzzing synth riffs over a heavy kick, made for big drops.",
+   "instruments": "distorted synths, big kick, risers",
+   "suno": "electro house, buzzy synth riff, big drop"
+  },
+  {
+   "name": "French house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "110-130",
+   "what": "Filtered disco loops that sweep from muffled to bright.",
+   "instruments": "disco samples, filter effects, drum machine, bass guitar",
+   "suno": "french house, filtered disco loop, sidechain pump"
+  },
+  {
+   "name": "Future house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "120-130",
+   "what": "Bouncy metallic bass stabs that answer the kick in the drop.",
+   "instruments": "FM synth bass, drum machine, vocal chops",
+   "suno": "future house, bouncy metallic bass, catchy vocal chops"
+  },
+  {
+   "name": "Garage house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "",
+   "what": "Gospel-flavoured New York house with big sung vocals.",
+   "instruments": "piano, organ, drum machine, diva vocals",
+   "suno": "garage house, gospel vocal, organ bass, uplifting"
+  },
+  {
+   "name": "Gqom",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "",
+   "what": "Dark, sparse South African club beat with heavy broken kicks.",
+   "instruments": "heavy kick, toms, vocal chants, synth stabs",
+   "suno": "gqom, dark broken kick, raw chants, minimal"
+  },
+  {
+   "name": "House",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "115-130",
+   "what": "Steady kick on every beat with claps on 2 and 4 and a warm, looping groove.",
+   "instruments": "drum machine, synth bass, piano chords, vocal samples",
+   "suno": "classic house, four-on-the-floor, piano chords, soulful vocal"
+  },
+  {
+   "name": "Melbourne bounce",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "128",
+   "what": "Jumpy festival beat with a rubbery offbeat bass.",
+   "instruments": "bouncy synth bass, brass stabs, big kick",
+   "suno": "melbourne bounce, offbeat bass, festival energy"
+  },
+  {
+   "name": "Progressive house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "126-132",
+   "what": "Long builds where layers slowly stack into a wide, emotional peak.",
+   "instruments": "synth pads, plucks, piano, drum machine",
+   "suno": "progressive house, slow build, lush pads, euphoric drop"
+  },
+  {
+   "name": "Tech house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "120-130",
+   "what": "Lean, percussive house with a punchy bass groove and few melodies.",
+   "instruments": "drum machine, percussion loops, synth bass, vocal chops",
+   "suno": "tech house, punchy bassline, crisp percussion, club groove"
+  },
+  {
+   "name": "Tropical house",
+   "group": "Electronic",
+   "subgroup": "House",
+   "bpm": "100-120",
+   "what": "Relaxed beachy house with soft mallet or flute-like leads.",
+   "instruments": "marimba, steel drums, pan flute, soft kick",
+   "suno": "tropical house, marimba lead, breezy summer vibe"
+  },
+  {
+   "name": "EBM",
+   "group": "Electronic",
+   "subgroup": "Industrial",
+   "bpm": "",
+   "what": "Stomping, militant synth beat with barked vocals.",
+   "instruments": "sequenced bass, drum machine, shouted vocals",
+   "suno": "ebm, stomping sequenced bass, shouted vocal"
+  },
+  {
+   "name": "Industrial",
+   "group": "Electronic",
+   "subgroup": "Industrial",
+   "bpm": "",
+   "what": "Harsh mechanical noise and rhythm with a bleak mood.",
+   "instruments": "noise, metal percussion, distorted synths, tapes",
+   "suno": "industrial, mechanical rhythm, harsh noise, bleak"
+  },
+  {
+   "name": "Chiptune",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Bleeping melodies that sound like old video game consoles.",
+   "instruments": "square waves, noise channel, sound chips",
+   "suno": "chiptune, 8-bit square leads, retro game"
+  },
+  {
+   "name": "Darksynth",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Horror-tinged, aggressive synthwave.",
+   "instruments": "distorted synths, heavy drums",
+   "suno": "darksynth, aggressive retro synths, horror mood"
+  },
+  {
+   "name": "Hyperpop",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Exaggerated, glitchy pop with pitched vocals and clipping bass.",
+   "instruments": "distorted synths, auto-tune, 808s",
+   "suno": "hyperpop, pitched auto-tune vocal, glitchy maximal"
+  },
+  {
+   "name": "Nightcore",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "160-180",
+   "what": "Existing-style pop sped up so voices sound high and bright.",
+   "instruments": "sped-up vocals, dance drums",
+   "suno": "nightcore, sped-up high vocal, energetic dance"
+  },
+  {
+   "name": "Phonk",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Dark, distorted beat with cowbell melodies and old Memphis rap samples.",
+   "instruments": "cowbell, distorted 808, vocal samples",
+   "suno": "phonk, cowbell melody, distorted 808, dark"
+  },
+  {
+   "name": "Synthwave",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "80-118",
+   "what": "Neon 80s soundtrack sound with pulsing bass and gated drums.",
+   "instruments": "analog synths, arpeggiators, gated drums",
+   "suno": "synthwave, neon 80s, pulsing bass, gated reverb drums"
+  },
+  {
+   "name": "Vaporwave",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Slowed, dreamy loops of old smooth music with a mall-like haze.",
+   "instruments": "slowed samples, reverb, soft saxophone",
+   "suno": "vaporwave, slowed smooth jazz sample, hazy nostalgia"
+  },
+  {
+   "name": "Witch house",
+   "group": "Electronic",
+   "subgroup": "Retro and internet",
+   "bpm": "",
+   "what": "Slow, murky, occult-sounding beats with slowed vocals.",
+   "instruments": "slowed vocals, dark synths, trap drums",
+   "suno": "witch house, murky slowed vocals, occult synths"
+  },
+  {
+   "name": "Acid techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "",
+   "what": "Hard techno with screaming squelchy bass lines.",
+   "instruments": "TB-303 bass synth, drum machine",
+   "suno": "acid techno, screaming 303, pounding kick"
+  },
+  {
+   "name": "Detroit techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "128-135",
+   "what": "Futuristic, soulful techno with string-like synth chords over crisp drums.",
+   "instruments": "drum machine, analog synths, string pads",
+   "suno": "detroit techno, futuristic strings, crisp 909 drums"
+  },
+  {
+   "name": "Dub techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "110-125",
+   "what": "Muffled chords echoing into deep space over a soft pulse.",
+   "instruments": "chord stabs, tape delay, reverb, sub bass",
+   "suno": "dub techno, echoing chords, deep hazy atmosphere"
+  },
+  {
+   "name": "Hard techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "140-155",
+   "what": "Fast, pounding techno with rumbling distorted kicks.",
+   "instruments": "distorted kick, rave stabs, noise sweeps",
+   "suno": "hard techno, fast pounding kick, rave stabs"
+  },
+  {
+   "name": "Industrial techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "",
+   "what": "Distorted, metallic techno that sounds like a factory.",
+   "instruments": "distorted kick, metal percussion, noise",
+   "suno": "industrial techno, distorted kick, metallic noise, dark"
+  },
+  {
+   "name": "Melodic techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "120-128",
+   "what": "Techno with big moody melodies and slow dramatic breakdowns.",
+   "instruments": "analog synth arpeggios, pads, drum machine",
+   "suno": "melodic techno, moody arpeggios, cinematic breakdown"
+  },
+  {
+   "name": "Minimal techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "125-130",
+   "what": "Very few sounds, changing slowly and subtly over a tight kick.",
+   "instruments": "kick, clicks, sub bass, sparse synth",
+   "suno": "minimal techno, sparse clicks, subtle evolving loop"
+  },
+  {
+   "name": "Techno",
+   "group": "Electronic",
+   "subgroup": "Techno",
+   "bpm": "120-150",
+   "what": "Relentless machine beat with repeating, hypnotic synth patterns.",
+   "instruments": "drum machine, analog synths, sequencer",
+   "suno": "driving techno, hypnotic synths, warehouse"
+  },
+  {
+   "name": "Goa trance",
+   "group": "Electronic",
+   "subgroup": "Trance",
+   "bpm": "130-150",
+   "what": "Early psychedelic trance with winding Eastern-sounding melodies.",
+   "instruments": "layered arpeggios, acid synths, samples",
+   "suno": "goa trance, eastern melodies, layered acid arpeggios"
+  },
+  {
+   "name": "Progressive trance",
+   "group": "Electronic",
+   "subgroup": "Trance",
+   "bpm": "",
+   "what": "Smoother, slower trance that unfolds gradually.",
+   "instruments": "synth pads, plucks, rolling bass",
+   "suno": "progressive trance, rolling bass, gradual build"
+  },
+  {
+   "name": "Psytrance",
+   "group": "Electronic",
+   "subgroup": "Trance",
+   "bpm": "125-150",
+   "what": "Fast rolling bass between kicks with trippy, alien sound effects.",
+   "instruments": "rolling synth bass, acid effects, drum machine",
+   "suno": "psytrance, rolling bassline, trippy effects"
+  },
+  {
+   "name": "Trance",
+   "group": "Electronic",
+   "subgroup": "Trance",
+   "bpm": "120-150",
+   "what": "Soaring synth melodies and long breakdowns that build to a euphoric release.",
+   "instruments": "supersaw synths, arpeggios, pads, drum machine",
+   "suno": "uplifting trance, soaring supersaw, euphoric breakdown"
+  },
+  {
+   "name": "Uplifting trance",
+   "group": "Electronic",
+   "subgroup": "Trance",
+   "bpm": "135-140",
+   "what": "Bright, emotional trance with huge melodic peaks.",
+   "instruments": "supersaws, strings, piano, snare rolls",
+   "suno": "uplifting trance, emotional melody, snare roll build"
+  },
+  {
+   "name": "2-step garage",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130-138",
+   "what": "Garage that drops some kicks so the beat lurches and bounces.",
+   "instruments": "syncopated drums, sub bass, R&B vocals",
+   "suno": "2-step garage, syncopated swing, silky vocal"
+  },
+  {
+   "name": "Baltimore club",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130",
+   "what": "Raw, looping breakbeats with shouted call-outs.",
+   "instruments": "chopped breaks, shouts, horn stabs",
+   "suno": "baltimore club, looped breaks, shouted chants"
+  },
+  {
+   "name": "Bassline",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "135-142",
+   "what": "Northern English garage with a loud, wobbling bass melody.",
+   "instruments": "wobble bass, 4x4 drums, vocals",
+   "suno": "bassline, wobbly bass melody, four-on-the-floor"
+  },
+  {
+   "name": "Brostep",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "",
+   "what": "Aggressive American dubstep with screeching, robotic bass drops.",
+   "instruments": "growl synths, heavy drums, risers",
+   "suno": "aggressive dubstep, screeching bass drop"
+  },
+  {
+   "name": "Dubstep",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "132-142",
+   "what": "Half-time beat with huge sub bass and lots of space.",
+   "instruments": "sub bass, wobble synth, sparse drums",
+   "suno": "dubstep, deep sub bass, half-time, spacious"
+  },
+  {
+   "name": "Footwork",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "150-165",
+   "what": "Very fast, jittery Chicago dance beat with stuttering samples.",
+   "instruments": "808 drums, stuttered samples, sub bass",
+   "suno": "footwork, rapid stuttering samples, skittering 808s"
+  },
+  {
+   "name": "Future bass",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130-175",
+   "what": "Bright, wobbling chord stacks with chopped vocal melodies.",
+   "instruments": "supersaw chords, vocal chops, 808 bass",
+   "suno": "future bass, wobbly bright chords, vocal chops"
+  },
+  {
+   "name": "Future garage",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "125-135",
+   "what": "Hazy, emotional garage beats with distant vocal fragments.",
+   "instruments": "swung drums, pads, pitched vocals, rain textures",
+   "suno": "future garage, ethereal vocal chops, rainy night"
+  },
+  {
+   "name": "Glitch hop",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "105-115",
+   "what": "Mid-tempo funky beats full of digital stutters.",
+   "instruments": "synth bass, glitch effects, hip hop drums",
+   "suno": "glitch hop, stuttering edits, funky mid-tempo bass"
+  },
+  {
+   "name": "Jersey club",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130-140",
+   "what": "Bouncing triplet kick pattern with chopped vocals and bed-squeak sounds.",
+   "instruments": "kick patterns, vocal chops, squeak samples",
+   "suno": "jersey club, bouncy kick triplets, chopped vocals"
+  },
+  {
+   "name": "Juke",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "150-165",
+   "what": "Bouncy, stripped Chicago club music that footwork grew from.",
+   "instruments": "808 drums, repeated vocal hooks, bass",
+   "suno": "juke, fast chicago club, repeated vocal hook"
+  },
+  {
+   "name": "Moombahton",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "108",
+   "what": "Slowed-down club house with a reggaeton bounce.",
+   "instruments": "dembow drums, synth leads, vocal samples",
+   "suno": "moombahton, dembow bounce, big synth lead"
+  },
+  {
+   "name": "Riddim dubstep",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "140-150",
+   "what": "Repetitive, gritty dubstep built on one churning bass loop.",
+   "instruments": "gritty bass loop, half-time drums",
+   "suno": "riddim dubstep, repetitive gritty wobble"
+  },
+  {
+   "name": "Speed garage",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130",
+   "what": "Faster garage with warping bass and dub-style effects.",
+   "instruments": "warped bassline, drum machine, reggae vocal samples",
+   "suno": "speed garage, warping bass, shuffled drums"
+  },
+  {
+   "name": "UK funky",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "",
+   "what": "London club beat mixing house with Caribbean and African rhythms.",
+   "instruments": "syncopated drums, percussion, synth stabs",
+   "suno": "uk funky, syncopated percussion, soca swing"
+  },
+  {
+   "name": "UK garage",
+   "group": "Electronic",
+   "subgroup": "UK bass and club",
+   "bpm": "130-138",
+   "what": "Swung, skippy drums with pitched vocal snippets and warm bass.",
+   "instruments": "shuffled drums, organ bass, chopped vocals",
+   "suno": "uk garage, skippy swung drums, chopped vocals"
+  },
+  {
+   "name": "Celtic",
+   "group": "Folk",
+   "subgroup": "Celtic",
+   "bpm": "",
+   "what": "Airy or lively music with harp, pipes and fiddle.",
+   "instruments": "harp, whistle, fiddle",
+   "suno": "celtic, ethereal harp and whistle"
+  },
+  {
+   "name": "Irish traditional",
+   "group": "Folk",
+   "subgroup": "Celtic",
+   "bpm": "",
+   "what": "Lilting jigs and reels played fast in unison.",
+   "instruments": "fiddle, tin whistle, uilleann pipes, bodhran",
+   "suno": "irish traditional, lively jig, fiddle and whistle"
+  },
+  {
+   "name": "Scottish traditional",
+   "group": "Folk",
+   "subgroup": "Celtic",
+   "bpm": "",
+   "what": "Bagpipe and fiddle dance tunes and airs.",
+   "instruments": "bagpipes, fiddle, accordion",
+   "suno": "scottish folk, bagpipes, reel"
+  },
+  {
+   "name": "Mountain yodel",
+   "group": "Folk",
+   "subgroup": "European dances",
+   "bpm": "",
+   "what": "Alpine singing that flips between low and high voice.",
+   "instruments": "yodel, accordion, alphorn",
+   "suno": "alpine yodel, accordion, mountain"
+  },
+  {
+   "name": "Polka",
+   "group": "Folk",
+   "subgroup": "European dances",
+   "bpm": "",
+   "what": "Bouncy two-beat dance with accordion.",
+   "instruments": "accordion, tuba, clarinet",
+   "suno": "polka, oompah, accordion, bouncy"
+  },
+  {
+   "name": "Waltz",
+   "group": "Folk",
+   "subgroup": "European dances",
+   "bpm": "84-96",
+   "what": "Swaying three-beat dance.",
+   "instruments": "strings, accordion, piano",
+   "suno": "waltz, three-quarter time, swaying"
+  },
+  {
+   "name": "Fado",
+   "group": "Folk",
+   "subgroup": "Iberian",
+   "bpm": "",
+   "what": "Mournful Portuguese song of longing.",
+   "instruments": "portuguese guitar, classical guitar, voice",
+   "suno": "fado, portuguese guitar, melancholic vocal"
+  },
+  {
+   "name": "Flamenco",
+   "group": "Folk",
+   "subgroup": "Iberian",
+   "bpm": "",
+   "what": "Passionate Spanish song with rapid guitar and handclaps.",
+   "instruments": "flamenco guitar, palmas, cajon, voice",
+   "suno": "flamenco, passionate vocal, palmas, spanish guitar"
+  },
+  {
+   "name": "Balkan brass",
+   "group": "Folk",
+   "subgroup": "Jewish and Balkan",
+   "bpm": "",
+   "what": "Frantic brass bands in odd rhythms.",
+   "instruments": "trumpets, tubas, drums",
+   "suno": "balkan brass, frantic horns, odd meter"
+  },
+  {
+   "name": "Klezmer",
+   "group": "Folk",
+   "subgroup": "Jewish and Balkan",
+   "bpm": "",
+   "what": "Expressive Jewish celebration music with wailing clarinet.",
+   "instruments": "clarinet, violin, accordion",
+   "suno": "klezmer, wailing clarinet, accelerating dance"
+  },
+  {
+   "name": "Folk pop",
+   "group": "Folk",
+   "subgroup": "Modern folk",
+   "bpm": "",
+   "what": "Stomping, singalong acoustic pop.",
+   "instruments": "acoustic guitar, mandolin, kick drum, claps",
+   "suno": "folk pop, stomp and clap, singalong"
+  },
+  {
+   "name": "Freak folk",
+   "group": "Folk",
+   "subgroup": "Modern folk",
+   "bpm": "",
+   "what": "Odd, psychedelic acoustic music.",
+   "instruments": "acoustic instruments, toys, hand percussion",
+   "suno": "freak folk, quirky, psychedelic acoustic"
+  },
+  {
+   "name": "Indie folk",
+   "group": "Folk",
+   "subgroup": "Modern folk",
+   "bpm": "",
+   "what": "Soft, layered acoustic music with airy harmonies.",
+   "instruments": "acoustic guitar, banjo, strings, harmonies",
+   "suno": "indie folk, airy harmonies, gentle acoustic"
+  },
+  {
+   "name": "American folk",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "",
+   "what": "Simple acoustic songs passed down or written to sound that way.",
+   "instruments": "acoustic guitar, banjo, harmonica",
+   "suno": "american folk, fingerpicked guitar, storytelling"
+  },
+  {
+   "name": "Contemporary folk",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "60-100",
+   "what": "Modern songwriting in an acoustic folk style.",
+   "instruments": "acoustic guitar, voice",
+   "suno": "contemporary folk, intimate acoustic"
+  },
+  {
+   "name": "English folk",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "",
+   "what": "Ballads and morris tunes from England.",
+   "instruments": "concertina, fiddle, voice",
+   "suno": "english folk ballad, concertina"
+  },
+  {
+   "name": "Nordic folk",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "",
+   "what": "Stark, droning Scandinavian melodies.",
+   "instruments": "nyckelharpa, fiddle, frame drum",
+   "suno": "nordic folk, drone, frame drum, haunting vocal"
+  },
+  {
+   "name": "Sea shanty",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "",
+   "what": "Call-and-response work songs sung by a crew.",
+   "instruments": "male choir, stomps, concertina",
+   "suno": "sea shanty, call and response, male choir, stomping"
+  },
+  {
+   "name": "Slavic folk",
+   "group": "Folk",
+   "subgroup": "Traditions and revival",
+   "bpm": "",
+   "what": "Strong open-voiced choirs and dance tunes.",
+   "instruments": "balalaika, accordion, choir",
+   "suno": "slavic folk, open-throated choir, balalaika"
+  },
+  {
+   "name": "French rap",
+   "group": "Hip hop",
+   "subgroup": "Crossovers",
+   "bpm": "",
+   "what": "French-language rap, often melodic and trap-influenced.",
+   "instruments": "808, synths, piano",
+   "suno": "french rap, melodic flow, moody trap beat"
+  },
+  {
+   "name": "Grime",
+   "group": "Hip hop",
+   "subgroup": "Crossovers",
+   "bpm": "140",
+   "what": "Fast British MC music with cold square-wave synths.",
+   "instruments": "square synth bass, sparse drums, strings",
+   "suno": "grime, cold synth stabs, rapid mc flow"
+  },
+  {
+   "name": "Pop rap",
+   "group": "Hip hop",
+   "subgroup": "Crossovers",
+   "bpm": "",
+   "what": "Radio-friendly rap with bright sung choruses.",
+   "instruments": "synths, 808, pop vocal hooks",
+   "suno": "pop rap, bright sung chorus, upbeat"
+  },
+  {
+   "name": "Rap rock",
+   "group": "Hip hop",
+   "subgroup": "Crossovers",
+   "bpm": "",
+   "what": "Rapping over distorted guitars and live drums.",
+   "instruments": "electric guitar, bass, drum kit, turntables",
+   "suno": "rap rock, heavy riffs, shouted rap"
+  },
+  {
+   "name": "Boom bap",
+   "group": "Hip hop",
+   "subgroup": "Foundations",
+   "bpm": "85-95",
+   "what": "Hard kick and snare with dusty jazz or soul samples.",
+   "instruments": "sampled drums, vinyl samples, bass, scratches",
+   "suno": "90s boom bap, dusty soul sample, hard snare"
+  },
+  {
+   "name": "Old school hip hop",
+   "group": "Hip hop",
+   "subgroup": "Foundations",
+   "bpm": "",
+   "what": "Party rhymes in a simple, bouncy flow over funk breaks.",
+   "instruments": "drum machine, turntables, funk samples",
+   "suno": "old school hip hop, party rap, funk break, scratching"
+  },
+  {
+   "name": "Bounce",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "New Orleans call-and-response party rap on a looping beat.",
+   "instruments": "sampled loop, 808, chants",
+   "suno": "new orleans bounce, call and response, fast party"
+  },
+  {
+   "name": "Chopped and screwed",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "60-70",
+   "what": "Tracks slowed way down with stutters and skips.",
+   "instruments": "slowed vocals, turntable edits, deep bass",
+   "suno": "chopped and screwed, slowed pitched-down vocals"
+  },
+  {
+   "name": "Crunk",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "75",
+   "what": "Shouted chants over booming bass made to hype a club.",
+   "instruments": "808, synth stabs, group shouts",
+   "suno": "crunk, shouted chants, booming 808, club hype"
+  },
+  {
+   "name": "East Coast hip hop",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "Lyric-heavy New York rap over gritty sampled beats.",
+   "instruments": "sampled loops, drums, scratches",
+   "suno": "east coast rap, gritty jazz loop, lyrical flow"
+  },
+  {
+   "name": "G-funk",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "90-100",
+   "what": "Smooth, slow funk-based rap with a high gliding synth.",
+   "instruments": "portamento synth lead, deep bass, female hooks",
+   "suno": "g-funk, gliding synth lead, smooth bassline"
+  },
+  {
+   "name": "Hyphy",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "Energetic Bay Area rap with bouncy, sparse synths.",
+   "instruments": "synth stabs, claps, 808",
+   "suno": "hyphy, bouncy bay area beat, energetic"
+  },
+  {
+   "name": "Memphis rap",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "Lo-fi, eerie rap with cowbells and hypnotic repeated chants.",
+   "instruments": "808, cowbell, horror samples",
+   "suno": "memphis rap, lo-fi tape hiss, cowbell, eerie"
+  },
+  {
+   "name": "Miami bass",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "125-130",
+   "what": "Fast electro beat with window-rattling bass and party chants.",
+   "instruments": "808 bass, electro drums, chants",
+   "suno": "miami bass, booming 808, fast electro party"
+  },
+  {
+   "name": "Southern hip hop",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "Heavy bass and drawled delivery from the American South.",
+   "instruments": "808 drums, synths, chants",
+   "suno": "southern rap, heavy 808, slow drawl"
+  },
+  {
+   "name": "West Coast hip hop",
+   "group": "Hip hop",
+   "subgroup": "Regional",
+   "bpm": "",
+   "what": "Laid-back California rap with funky bass and whining synth leads.",
+   "instruments": "synth bass, high synth lead, drum machine, talk box",
+   "suno": "west coast rap, laid-back funk bass, synth whistle"
+  },
+  {
+   "name": "Abstract hip hop",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Unusual, poetic rap over strange, off-grid beats.",
+   "instruments": "odd samples, loose drums",
+   "suno": "abstract hip hop, offbeat loops, poetic flow"
+  },
+  {
+   "name": "Comedy rap",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Joke lyrics delivered with real rap rhythm.",
+   "instruments": "bright beat, sound effects",
+   "suno": "comedy rap, playful beat, punchline lyrics"
+  },
+  {
+   "name": "Conscious hip hop",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Thoughtful lyrics about society over soulful beats.",
+   "instruments": "soul samples, live drums, keys",
+   "suno": "conscious rap, thoughtful lyrics, soulful sample"
+  },
+  {
+   "name": "Gangsta rap",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Hard street storytelling with a confrontational tone.",
+   "instruments": "heavy drums, bass, soul samples",
+   "suno": "gangsta rap, street storytelling, hard beat"
+  },
+  {
+   "name": "Horrorcore",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Horror-film themes and dark, eerie beats.",
+   "instruments": "minor-key synths, heavy drums, sound effects",
+   "suno": "horrorcore, eerie strings, horror theme rap"
+  },
+  {
+   "name": "Instrumental hip hop",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Beats as the main event, with samples instead of rapping.",
+   "instruments": "sampler, drums, turntables",
+   "suno": "instrumental hip hop, sample collage, head-nod beat"
+  },
+  {
+   "name": "Jazz rap",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "",
+   "what": "Rap over swinging jazz samples with upright bass.",
+   "instruments": "upright bass, horns, piano, brushed drums",
+   "suno": "jazz rap, upright bass, horn sample, relaxed"
+  },
+  {
+   "name": "Lo-fi hip hop",
+   "group": "Hip hop",
+   "subgroup": "Styles",
+   "bpm": "70-90",
+   "what": "Mellow instrumental beats with vinyl crackle for studying.",
+   "instruments": "soft drums, electric piano, vinyl noise, guitar",
+   "suno": "lo-fi hip hop, vinyl crackle, mellow keys, instrumental"
+  },
+  {
+   "name": "Brooklyn drill",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "",
+   "what": "New York drill with booming slides and aggressive shout-along hooks.",
+   "instruments": "808 slides, choir or vocal samples, hi-hats",
+   "suno": "brooklyn drill, aggressive hook, sliding 808"
+  },
+  {
+   "name": "Cloud rap",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "75-95",
+   "what": "Hazy, floating beats with relaxed, spacey rapping.",
+   "instruments": "reverb pads, soft 808, vocal samples",
+   "suno": "cloud rap, hazy dreamy pads, laid-back flow"
+  },
+  {
+   "name": "Drill",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "138-145",
+   "what": "Grim, deadpan rap with sliding bass and off-kilter snares.",
+   "instruments": "sliding 808, sparse piano, hi-hats",
+   "suno": "drill, sliding 808, menacing piano, deadpan flow"
+  },
+  {
+   "name": "Emo rap",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "",
+   "what": "Sad, sung rap over guitar loops.",
+   "instruments": "guitar loop, 808, auto-tuned vocals",
+   "suno": "emo rap, melancholy guitar loop, sung auto-tune"
+  },
+  {
+   "name": "Melodic rap",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "",
+   "what": "Half-sung rapping with catchy auto-tuned melodies.",
+   "instruments": "auto-tune vocals, piano or guitar, 808",
+   "suno": "melodic rap, auto-tuned hooks, atmospheric trap"
+  },
+  {
+   "name": "Plugg",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "",
+   "what": "Soft, airy trap with mellow synth chimes.",
+   "instruments": "soft synth bells, 808, snaps",
+   "suno": "pluggnb, airy chimes, mellow 808, soft vocal"
+  },
+  {
+   "name": "Rage",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "",
+   "what": "Hyped trap with loud looping synth leads and shouted ad-libs.",
+   "instruments": "distorted synth lead, 808, ad-libs",
+   "suno": "rage trap, distorted synth lead, hyped ad-libs"
+  },
+  {
+   "name": "Trap",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "130-160",
+   "what": "Rattling fast hi-hats, deep 808 bass and dark synth or bell melodies.",
+   "instruments": "808 bass, hi-hat rolls, synth bells, brass stabs",
+   "suno": "trap, booming 808, rapid hi-hats, dark melody"
+  },
+  {
+   "name": "UK drill",
+   "group": "Hip hop",
+   "subgroup": "Trap and drill",
+   "bpm": "138-151",
+   "what": "British drill with bouncy sliding bass and syncopated snares.",
+   "instruments": "sliding 808, syncopated drums, strings",
+   "suno": "uk drill, sliding bass, skippy snares, london accent"
+  },
+  {
+   "name": "Big band",
+   "group": "Jazz",
+   "subgroup": "Early",
+   "bpm": "",
+   "what": "Large ensemble with punchy sectional horn arrangements.",
+   "instruments": "brass, saxophones, rhythm section",
+   "suno": "big band jazz, punchy brass sections"
+  },
+  {
+   "name": "Dixieland",
+   "group": "Jazz",
+   "subgroup": "Early",
+   "bpm": "",
+   "what": "Lively New Orleans ensemble with horns improvising at once.",
+   "instruments": "trumpet, clarinet, trombone, banjo, tuba, drums",
+   "suno": "dixieland, new orleans brass, collective improvisation"
+  },
+  {
+   "name": "Gypsy jazz",
+   "group": "Jazz",
+   "subgroup": "Early",
+   "bpm": "",
+   "what": "Fast acoustic swing with percussive strummed guitars and violin.",
+   "instruments": "acoustic guitars, violin, upright bass",
+   "suno": "gypsy jazz, manouche guitar, violin, swing"
+  },
+  {
+   "name": "Ragtime",
+   "group": "Jazz",
+   "subgroup": "Early",
+   "bpm": "",
+   "what": "Syncopated march-like piano from around 1900.",
+   "instruments": "piano",
+   "suno": "ragtime, syncopated stride piano, vintage"
+  },
+  {
+   "name": "Swing",
+   "group": "Jazz",
+   "subgroup": "Early",
+   "bpm": "",
+   "what": "Danceable big band jazz with a bouncing swing rhythm.",
+   "instruments": "saxophones, trumpets, trombones, piano, bass, drums",
+   "suno": "1930s swing, big band, brass riffs, dancing"
+  },
+  {
+   "name": "Acid jazz",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Danceable mix of jazz, funk and hip hop.",
+   "instruments": "organ, horns, breakbeats, bass",
+   "suno": "acid jazz, organ, funky breakbeat"
+  },
+  {
+   "name": "Bossa nova",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "90-130",
+   "what": "Soft Brazilian samba-jazz with whispered vocals.",
+   "instruments": "nylon guitar, light percussion, piano",
+   "suno": "bossa nova, nylon guitar, soft breathy vocal"
+  },
+  {
+   "name": "Electro swing",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Vintage swing samples over modern club beats.",
+   "instruments": "swing horns, electronic drums, bass",
+   "suno": "electro swing, vintage brass, modern beat"
+  },
+  {
+   "name": "Jazz funk",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Jazz solos over a funk rhythm.",
+   "instruments": "clavinet, electric bass, horns",
+   "suno": "jazz funk, clavinet groove, horn solos"
+  },
+  {
+   "name": "Jazz fusion",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Jazz improvisation with electric rock and funk instruments.",
+   "instruments": "electric piano, electric bass, guitar, drums",
+   "suno": "jazz fusion, electric, complex groove"
+  },
+  {
+   "name": "Latin jazz",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Jazz harmony over Afro-Cuban rhythms.",
+   "instruments": "congas, timbales, piano, horns",
+   "suno": "latin jazz, clave, congas, horn solos"
+  },
+  {
+   "name": "Nu jazz",
+   "group": "Jazz",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Jazz blended with electronic beats.",
+   "instruments": "electric piano, programmed drums, horns",
+   "suno": "nu jazz, electronic beats, jazzy keys"
+  },
+  {
+   "name": "Bebop",
+   "group": "Jazz",
+   "subgroup": "Modern",
+   "bpm": "200+",
+   "what": "Very fast, complex small-group jazz with virtuoso solos.",
+   "instruments": "saxophone, trumpet, piano, bass, drums",
+   "suno": "bebop, blazing sax solo, walking bass"
+  },
+  {
+   "name": "Cool jazz",
+   "group": "Jazz",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Relaxed, restrained jazz with soft tones.",
+   "instruments": "trumpet, saxophone, piano, brushed drums",
+   "suno": "cool jazz, mellow horn, brushed drums"
+  },
+  {
+   "name": "Free jazz",
+   "group": "Jazz",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Improvisation without fixed chords or metre.",
+   "instruments": "saxophone, drums, bass",
+   "suno": "free jazz, atonal, wild improvisation"
+  },
+  {
+   "name": "Hard bop",
+   "group": "Jazz",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Bluesy, gospel-tinged bebop with strong grooves.",
+   "instruments": "trumpet, tenor sax, piano, bass, drums",
+   "suno": "hard bop, bluesy horns, driving swing"
+  },
+  {
+   "name": "Modal jazz",
+   "group": "Jazz",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Spacious jazz that stays on one scale for long stretches.",
+   "instruments": "trumpet, saxophone, piano, bass",
+   "suno": "modal jazz, spacious, contemplative horns"
+  },
+  {
+   "name": "Lounge",
+   "group": "Jazz",
+   "subgroup": "Vocal and lounge",
+   "bpm": "",
+   "what": "Cocktail-bar easy jazz and exotica.",
+   "instruments": "vibraphone, piano, soft percussion",
+   "suno": "lounge, vibraphone, cocktail bar, retro"
+  },
+  {
+   "name": "Smooth jazz",
+   "group": "Jazz",
+   "subgroup": "Vocal and lounge",
+   "bpm": "90-105",
+   "what": "Polished, mellow instrumental jazz-pop.",
+   "instruments": "saxophone, electric piano, soft drum machine",
+   "suno": "smooth jazz, mellow sax, polished"
+  },
+  {
+   "name": "Vocal jazz",
+   "group": "Jazz",
+   "subgroup": "Vocal and lounge",
+   "bpm": "",
+   "what": "Jazz standards sung with swing and phrasing freedom.",
+   "instruments": "voice, piano, bass, drums",
+   "suno": "vocal jazz, smoky voice, piano trio"
+  },
+  {
+   "name": "Baile funk",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "130-150",
+   "what": "Raw, booming Rio club beat with chanted Portuguese vocals.",
+   "instruments": "drum machine, vocal samples, bass",
+   "suno": "brazilian funk, booming tamborzao beat, chants"
+  },
+  {
+   "name": "Forro",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "",
+   "what": "Northeastern Brazilian couple dance with accordion and triangle.",
+   "instruments": "accordion, zabumba, triangle",
+   "suno": "forro, accordion, triangle, lively"
+  },
+  {
+   "name": "MPB",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "",
+   "what": "Sophisticated Brazilian popular song.",
+   "instruments": "nylon guitar, percussion, strings",
+   "suno": "mpb, brazilian songwriter, warm guitar"
+  },
+  {
+   "name": "Pagode",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "",
+   "what": "Relaxed, singalong backyard samba.",
+   "instruments": "cavaquinho, pandeiro, tantan",
+   "suno": "pagode, relaxed samba, singalong"
+  },
+  {
+   "name": "Samba",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "",
+   "what": "Driving Brazilian carnival rhythm with layered percussion.",
+   "instruments": "surdo, tamborim, cavaquinho, voices",
+   "suno": "samba, carnival percussion, cavaquinho"
+  },
+  {
+   "name": "Sertanejo",
+   "group": "Latin",
+   "subgroup": "Brazil",
+   "bpm": "",
+   "what": "Brazilian country music, often sung as a duo.",
+   "instruments": "acoustic guitar, accordion, two voices",
+   "suno": "sertanejo, male duet, romantic country"
+  },
+  {
+   "name": "Bachata",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "120-140",
+   "what": "Romantic guitar-led dance with bongo and a lilting fourth beat.",
+   "instruments": "requinto guitar, bongos, guira, bass",
+   "suno": "bachata, romantic arpeggio guitar, bongos"
+  },
+  {
+   "name": "Bolero",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "120",
+   "what": "Slow, romantic Latin ballad.",
+   "instruments": "nylon guitar, bongos, voice",
+   "suno": "bolero, romantic, nylon guitar, slow"
+  },
+  {
+   "name": "Cha-cha-cha",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "",
+   "what": "Medium Cuban dance with a clear cha-cha-cha step pattern.",
+   "instruments": "flute, violins, cowbell, guiro",
+   "suno": "cha-cha-cha, cowbell, flute, elegant"
+  },
+  {
+   "name": "Mambo",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "150-220",
+   "what": "Big-band Cuban dance with punchy brass.",
+   "instruments": "brass, saxophones, timbales",
+   "suno": "mambo, big band brass, timbales"
+  },
+  {
+   "name": "Merengue",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "120-160",
+   "what": "Fast, marching two-step from the Dominican Republic.",
+   "instruments": "accordion, tambora, guira, horns",
+   "suno": "merengue, fast tambora, accordion"
+  },
+  {
+   "name": "Rumba",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "",
+   "what": "Percussion-and-voice Afro-Cuban music.",
+   "instruments": "congas, claves, voices",
+   "suno": "cuban rumba, congas, call and response"
+  },
+  {
+   "name": "Salsa",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "160-220",
+   "what": "Hot, syncopated dance music locked to the clave with blazing horns.",
+   "instruments": "congas, timbales, piano montuno, horns",
+   "suno": "salsa, piano montuno, brass, clave"
+  },
+  {
+   "name": "Son cubano",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "",
+   "what": "Cuban roots song with tres guitar and clave.",
+   "instruments": "tres, bongos, claves, double bass",
+   "suno": "son cubano, tres guitar, bongos"
+  },
+  {
+   "name": "Timba",
+   "group": "Latin",
+   "subgroup": "Caribbean",
+   "bpm": "",
+   "what": "Aggressive, funk-influenced modern Cuban salsa.",
+   "instruments": "drum kit, congas, synths, horns",
+   "suno": "timba, explosive horns, funky cuban groove"
+  },
+  {
+   "name": "Banda",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "100-130",
+   "what": "Loud brass band music from Sinaloa.",
+   "instruments": "tuba, clarinets, trumpets, tambora",
+   "suno": "mexican banda, tuba bassline, brass"
+  },
+  {
+   "name": "Corrido",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "",
+   "what": "Narrative ballad telling a story or legend.",
+   "instruments": "guitar, accordion, voice",
+   "suno": "corrido, storytelling, acoustic guitar"
+  },
+  {
+   "name": "Corridos tumbados",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "",
+   "what": "Modern corridos with trap attitude and requinto guitar.",
+   "instruments": "requinto, 12-string guitar, tuba or bass",
+   "suno": "corridos tumbados, requinto, trap attitude"
+  },
+  {
+   "name": "Mariachi",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "70-120",
+   "what": "Festive Mexican ensemble with trumpets and strings.",
+   "instruments": "trumpets, violins, vihuela, guitarron",
+   "suno": "mariachi, trumpets, guitarron, passionate"
+  },
+  {
+   "name": "Norteno",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "90-120",
+   "what": "Northern Mexican polka-style songs with accordion.",
+   "instruments": "accordion, bajo sexto, bass, drums",
+   "suno": "norteño, accordion, bajo sexto, polka beat"
+  },
+  {
+   "name": "Ranchera",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "80-120",
+   "what": "Proud, emotional Mexican song.",
+   "instruments": "mariachi ensemble, voice",
+   "suno": "ranchera, powerful vocal, mariachi"
+  },
+  {
+   "name": "Tejano",
+   "group": "Latin",
+   "subgroup": "Mexican",
+   "bpm": "100-130",
+   "what": "Texas-Mexican music mixing polka, cumbia and pop.",
+   "instruments": "accordion, synths, guitar",
+   "suno": "tejano, accordion, cumbia beat"
+  },
+  {
+   "name": "Latin pop",
+   "group": "Latin",
+   "subgroup": "Pop and rock",
+   "bpm": "",
+   "what": "Radio pop with Latin rhythm and often Spanish lyrics.",
+   "instruments": "guitar, percussion, synths",
+   "suno": "latin pop, spanish vocal, warm percussion"
+  },
+  {
+   "name": "Rock en espanol",
+   "group": "Latin",
+   "subgroup": "Pop and rock",
+   "bpm": "",
+   "what": "Spanish-language rock.",
+   "instruments": "guitars, bass, drums",
+   "suno": "rock en español, spanish vocal, anthemic"
+  },
+  {
+   "name": "Andean",
+   "group": "Latin",
+   "subgroup": "South American",
+   "bpm": "",
+   "what": "Highland music with breathy panpipes.",
+   "instruments": "panpipes, quena, charango, bombo",
+   "suno": "andean folk, pan flute, charango"
+  },
+  {
+   "name": "Chicha",
+   "group": "Latin",
+   "subgroup": "South American",
+   "bpm": "",
+   "what": "Peruvian cumbia with surf-like psychedelic guitar.",
+   "instruments": "electric guitar, organ, percussion",
+   "suno": "chicha, psychedelic cumbia guitar"
+  },
+  {
+   "name": "Cumbia",
+   "group": "Latin",
+   "subgroup": "South American",
+   "bpm": "90-110",
+   "what": "Loping offbeat dance with a scraping rhythm.",
+   "instruments": "accordion, guacharaca, drums, bass",
+   "suno": "cumbia, accordion, shuffling groove"
+  },
+  {
+   "name": "Tango",
+   "group": "Latin",
+   "subgroup": "South American",
+   "bpm": "120",
+   "what": "Dramatic, sharp-accented dance from Argentina and Uruguay.",
+   "instruments": "bandoneon, violin, piano, double bass",
+   "suno": "tango, bandoneon, dramatic staccato"
+  },
+  {
+   "name": "Vallenato",
+   "group": "Latin",
+   "subgroup": "South American",
+   "bpm": "",
+   "what": "Colombian accordion storytelling songs.",
+   "instruments": "accordion, caja drum, guacharaca",
+   "suno": "vallenato, accordion, storytelling"
+  },
+  {
+   "name": "Dembow",
+   "group": "Latin",
+   "subgroup": "Urban",
+   "bpm": "",
+   "what": "Faster, raw Dominican club take on the dembow rhythm.",
+   "instruments": "drum machine, vocal loops",
+   "suno": "dominican dembow, fast repetitive chant"
+  },
+  {
+   "name": "Latin trap",
+   "group": "Latin",
+   "subgroup": "Urban",
+   "bpm": "",
+   "what": "Trap beats with Spanish vocals.",
+   "instruments": "808, hi-hats, synths",
+   "suno": "latin trap, spanish rap, 808"
+  },
+  {
+   "name": "Reggaeton",
+   "group": "Latin",
+   "subgroup": "Urban",
+   "bpm": "90-100",
+   "what": "The dembow boom-ch-boom-chick beat with Spanish rapping and singing.",
+   "instruments": "drum machine, synths, 808",
+   "suno": "reggaeton, dembow beat, spanish vocals"
+  },
+  {
+   "name": "Black metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "",
+   "what": "Shrieked vocals, fast tremolo guitar and a cold, raw sound.",
+   "instruments": "tremolo guitar, blast beats",
+   "suno": "black metal, tremolo picking, shrieks, cold atmosphere"
+  },
+  {
+   "name": "Death metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "",
+   "what": "Growled vocals, low heavy riffs and blast beats.",
+   "instruments": "down-tuned guitars, blast beat drums",
+   "suno": "death metal, guttural growls, blast beats"
+  },
+  {
+   "name": "Doom metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "60-80",
+   "what": "Very slow, crushing and mournful.",
+   "instruments": "down-tuned guitars, slow drums",
+   "suno": "doom metal, slow crushing riffs, mournful"
+  },
+  {
+   "name": "Grindcore",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "",
+   "what": "Seconds-long bursts of extreme speed and noise.",
+   "instruments": "distorted bass and guitar, blast beats, screams",
+   "suno": "grindcore, blast beats, chaotic short bursts"
+  },
+  {
+   "name": "Melodic death metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "",
+   "what": "Death metal growls with catchy harmonised guitar lines.",
+   "instruments": "twin lead guitars, double kick, growls",
+   "suno": "melodic death metal, harmonised leads, harsh vocal"
+  },
+  {
+   "name": "Sludge metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "",
+   "what": "Slow, filthy, abrasive heaviness with harsh yelling.",
+   "instruments": "distorted guitars, thick bass, drums",
+   "suno": "sludge metal, filthy slow riffs, harsh yell"
+  },
+  {
+   "name": "Thrash metal",
+   "group": "Metal",
+   "subgroup": "Extreme",
+   "bpm": "160-220",
+   "what": "Fast palm-muted riffs and aggressive shouting.",
+   "instruments": "down-tuned guitars, bass, double kick",
+   "suno": "thrash metal, fast palm-muted riffs, shouted vocal"
+  },
+  {
+   "name": "Deathcore",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Death metal mixed with hardcore breakdowns.",
+   "instruments": "down-tuned guitars, blast beats, growls",
+   "suno": "deathcore, guttural, slam breakdown"
+  },
+  {
+   "name": "Djent",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Tight, percussive low-string chugs in syncopated patterns.",
+   "instruments": "seven or eight string guitar, drums",
+   "suno": "djent, syncopated palm-muted chugs, ambient layers"
+  },
+  {
+   "name": "Folk metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Metal with folk melodies and traditional instruments.",
+   "instruments": "fiddle, flute, bagpipes, guitars, drums",
+   "suno": "folk metal, fiddle and flute, stomping"
+  },
+  {
+   "name": "Gothic metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Heavy but melancholic, contrasting growls and ethereal singing.",
+   "instruments": "guitars, keyboards, drums",
+   "suno": "gothic metal, melancholic, ethereal female vocal"
+  },
+  {
+   "name": "Industrial metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Mechanical beats and samples fused with heavy riffs.",
+   "instruments": "guitars, drum machine, synths, samples",
+   "suno": "industrial metal, machine rhythm, chugging guitar"
+  },
+  {
+   "name": "Kawaii metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Cute idol-pop vocals over heavy metal backing.",
+   "instruments": "heavy guitars, double kick, idol vocals",
+   "suno": "kawaii metal, cute vocals, heavy riffs"
+  },
+  {
+   "name": "Metalcore",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Screamed verses, sung choruses and slow heavy breakdowns.",
+   "instruments": "drop-tuned guitars, drums, two vocalists",
+   "suno": "metalcore, screamed verse, clean chorus, breakdown"
+  },
+  {
+   "name": "Nu metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Down-tuned bouncy riffs with rap or angsty singing.",
+   "instruments": "seven string guitar, bass, drums, turntables",
+   "suno": "nu metal, bouncy drop-tuned riff, rap-sung vocal"
+  },
+  {
+   "name": "Post-metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Long, atmospheric swells of heavy sound.",
+   "instruments": "layered guitars, drums, effects",
+   "suno": "post-metal, atmospheric crescendo, heavy swells"
+  },
+  {
+   "name": "Progressive metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Metal with complex structures and technical playing.",
+   "instruments": "extended-range guitars, keyboards, drums",
+   "suno": "progressive metal, odd time, technical, epic"
+  },
+  {
+   "name": "Symphonic metal",
+   "group": "Metal",
+   "subgroup": "Modern and fusion",
+   "bpm": "",
+   "what": "Metal with orchestra, choir and often operatic vocals.",
+   "instruments": "orchestra, choir, guitars, drums",
+   "suno": "symphonic metal, operatic vocal, choir, orchestra"
+  },
+  {
+   "name": "Glam metal",
+   "group": "Metal",
+   "subgroup": "Traditional",
+   "bpm": "",
+   "what": "Catchy, flashy 80s metal with big choruses.",
+   "instruments": "guitars, big drums, group vocals",
+   "suno": "80s glam metal, shredding solo, gang chorus"
+  },
+  {
+   "name": "Heavy metal",
+   "group": "Metal",
+   "subgroup": "Traditional",
+   "bpm": "100-160",
+   "what": "Loud distorted riffs, powerful vocals and guitar solos.",
+   "instruments": "distorted guitars, bass, drums",
+   "suno": "classic heavy metal, galloping riffs, soaring vocal"
+  },
+  {
+   "name": "Power metal",
+   "group": "Metal",
+   "subgroup": "Traditional",
+   "bpm": "",
+   "what": "Fast, triumphant metal with high vocals and fantasy themes.",
+   "instruments": "twin guitars, double kick, keyboards",
+   "suno": "power metal, triumphant, high soaring vocal, double kick"
+  },
+  {
+   "name": "Speed metal",
+   "group": "Metal",
+   "subgroup": "Traditional",
+   "bpm": "",
+   "what": "Very fast, melodic early metal.",
+   "instruments": "fast guitars, double kick",
+   "suno": "speed metal, rapid riffs, high-energy"
+  },
+  {
+   "name": "Alternative pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "Pop that borrows darker or stranger sounds than the charts.",
+   "instruments": "synths, guitar, programmed drums",
+   "suno": "alt-pop, moody, minimal beat, distinctive vocal"
+  },
+  {
+   "name": "Art pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "Experimental, concept-minded pop.",
+   "instruments": "varied synths, strings, unusual percussion",
+   "suno": "art pop, adventurous arrangement, theatrical vocal"
+  },
+  {
+   "name": "Baroque pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "1960s-style pop with harpsichord and classical touches.",
+   "instruments": "harpsichord, strings, horns",
+   "suno": "baroque pop, harpsichord, 60s strings"
+  },
+  {
+   "name": "Bedroom pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "Soft, intimate lo-fi songs that sound home-recorded.",
+   "instruments": "guitar, cheap keys, drum machine, close vocals",
+   "suno": "bedroom pop, lo-fi, intimate soft vocal"
+  },
+  {
+   "name": "Chamber pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "Pop dressed in strings and woodwinds.",
+   "instruments": "strings, woodwinds, piano, guitar",
+   "suno": "chamber pop, lush strings, baroque arrangement"
+  },
+  {
+   "name": "Dream pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "60-120",
+   "what": "Hazy, shimmering pop with breathy vocals.",
+   "instruments": "reverb guitar, pads, soft drums",
+   "suno": "dream pop, shimmering reverb, breathy vocal"
+  },
+  {
+   "name": "Sophisti-pop",
+   "group": "Pop",
+   "subgroup": "Alternative pop",
+   "bpm": "",
+   "what": "Elegant, jazzy 80s pop with smooth production.",
+   "instruments": "saxophone, fretless bass, synths",
+   "suno": "sophisti-pop, smooth sax, jazzy 80s"
+  },
+  {
+   "name": "Indie pop",
+   "group": "Pop",
+   "subgroup": "Guitar pop",
+   "bpm": "90-130",
+   "what": "Homespun, charming pop from outside the major labels.",
+   "instruments": "clean guitar, keys, light drums",
+   "suno": "indie pop, dreamy, charming, clean guitar"
+  },
+  {
+   "name": "Jangle pop",
+   "group": "Pop",
+   "subgroup": "Guitar pop",
+   "bpm": "",
+   "what": "Chiming clean guitars and wistful melodies.",
+   "instruments": "12-string guitar, bass, drums",
+   "suno": "jangle pop, chiming guitars, wistful"
+  },
+  {
+   "name": "Pop rock",
+   "group": "Pop",
+   "subgroup": "Guitar pop",
+   "bpm": "",
+   "what": "Radio pop with a rock band sound.",
+   "instruments": "electric guitar, bass, drums, piano",
+   "suno": "pop rock, upbeat, anthemic chorus"
+  },
+  {
+   "name": "Power pop",
+   "group": "Pop",
+   "subgroup": "Guitar pop",
+   "bpm": "",
+   "what": "Loud jangly guitars with big sweet melodies.",
+   "instruments": "guitars, bass, drums, harmonies",
+   "suno": "power pop, jangly crunch, soaring melody"
+  },
+  {
+   "name": "Bubblegum pop",
+   "group": "Pop",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Very sweet, simple, singalong 60s-style pop.",
+   "instruments": "handclaps, organ, guitar, drums",
+   "suno": "bubblegum pop, sweet singalong, handclaps"
+  },
+  {
+   "name": "Dance pop",
+   "group": "Pop",
+   "subgroup": "Mainstream",
+   "bpm": "115-135",
+   "what": "Pop with a club beat under the chorus.",
+   "instruments": "synths, drum machine, layered vocals",
+   "suno": "dance pop, four-on-the-floor, big chorus"
+  },
+  {
+   "name": "Pop",
+   "group": "Pop",
+   "subgroup": "Mainstream",
+   "bpm": "100-130",
+   "what": "Catchy verse-chorus songs made to be instantly memorable.",
+   "instruments": "vocals, synths, drums, bass",
+   "suno": "modern pop, catchy hook, polished production"
+  },
+  {
+   "name": "Teen pop",
+   "group": "Pop",
+   "subgroup": "Mainstream",
+   "bpm": "",
+   "what": "Bright, youthful, polished pop about crushes and fun.",
+   "instruments": "synths, drums, group vocals",
+   "suno": "teen pop, bubbly, youthful vocal, bright"
+  },
+  {
+   "name": "Electropop",
+   "group": "Pop",
+   "subgroup": "Synth pop",
+   "bpm": "110-130",
+   "what": "Pop built almost entirely from crisp electronic sounds.",
+   "instruments": "synths, drum machine, processed vocals",
+   "suno": "electropop, bright synths, punchy beat"
+  },
+  {
+   "name": "Indietronica",
+   "group": "Pop",
+   "subgroup": "Synth pop",
+   "bpm": "",
+   "what": "Indie songwriting mixed with electronic textures.",
+   "instruments": "synths, guitar, drum machine",
+   "suno": "indietronica, warm synths, airy vocal"
+  },
+  {
+   "name": "Synth-pop",
+   "group": "Pop",
+   "subgroup": "Synth pop",
+   "bpm": "100-130",
+   "what": "80s-style pop led by synthesizers and drum machines.",
+   "instruments": "analog synths, drum machine",
+   "suno": "80s synth-pop, analog synths, gated drums"
+  },
+  {
+   "name": "Adult contemporary",
+   "group": "Pop",
+   "subgroup": "Vocal and ballad",
+   "bpm": "",
+   "what": "Smooth, gentle radio pop for grown-ups.",
+   "instruments": "piano, acoustic guitar, soft drums",
+   "suno": "adult contemporary, gentle, warm vocal"
+  },
+  {
+   "name": "Piano ballad",
+   "group": "Pop",
+   "subgroup": "Vocal and ballad",
+   "bpm": "",
+   "what": "Slow, exposed song carried by piano and voice.",
+   "instruments": "piano, voice, strings",
+   "suno": "piano ballad, intimate, emotional vocal"
+  },
+  {
+   "name": "Power ballad",
+   "group": "Pop",
+   "subgroup": "Vocal and ballad",
+   "bpm": "",
+   "what": "Slow song that builds to a huge emotional chorus.",
+   "instruments": "piano, electric guitar, big drums, strings",
+   "suno": "power ballad, soaring vocal, big final chorus"
+  },
+  {
+   "name": "Singer-songwriter",
+   "group": "Pop",
+   "subgroup": "Vocal and ballad",
+   "bpm": "",
+   "what": "Personal songs performed with sparse backing.",
+   "instruments": "acoustic guitar, piano, voice",
+   "suno": "singer-songwriter, sparse acoustic, honest lyrics"
+  },
+  {
+   "name": "Traditional pop",
+   "group": "Pop",
+   "subgroup": "Vocal and ballad",
+   "bpm": "",
+   "what": "Pre-rock standards sung by crooners with orchestra.",
+   "instruments": "orchestra, big band, crooner vocal",
+   "suno": "1950s traditional pop, crooner, lush orchestra"
+  },
+  {
+   "name": "Anison",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Energetic theme songs in the style of anime openings.",
+   "instruments": "rock band, strings, synths",
+   "suno": "anime opening, energetic, soaring female vocal, strings"
+  },
+  {
+   "name": "C-pop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Chinese-language pop, often ballad-leaning.",
+   "instruments": "piano, strings, synths",
+   "suno": "c-pop, mandarin ballad, sweeping strings"
+  },
+  {
+   "name": "Cantopop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Cantonese-language pop from Hong Kong.",
+   "instruments": "piano, strings, soft rock band",
+   "suno": "cantopop, cantonese ballad, 90s polish"
+  },
+  {
+   "name": "City pop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Glossy late-70s and 80s Japanese pop with funk and jazz flavour.",
+   "instruments": "slap bass, electric piano, horns, clean guitar",
+   "suno": "80s city pop, funky bass, glossy electric piano"
+  },
+  {
+   "name": "Europop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Simple, bright, very catchy European pop.",
+   "instruments": "synths, drum machine, chanted hooks",
+   "suno": "europop, simple catchy chorus, bright synths"
+  },
+  {
+   "name": "French pop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "French-language pop with stylish, melodic arrangements.",
+   "instruments": "guitar, strings, keys",
+   "suno": "french pop, chic, airy french vocal"
+  },
+  {
+   "name": "J-pop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "120-150",
+   "what": "Bright Japanese pop with rich chord changes.",
+   "instruments": "synths, guitar, strings, drums",
+   "suno": "j-pop, bright, fast chord changes, clear vocal"
+  },
+  {
+   "name": "K-pop",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "100-135",
+   "what": "Highly produced Korean group pop that switches styles between sections.",
+   "instruments": "synths, 808, group vocals, rap",
+   "suno": "k-pop, group vocals, genre switches, dance break"
+  },
+  {
+   "name": "Schlager",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Cheerful German-style singalong pop.",
+   "instruments": "synths, accordion, claps",
+   "suno": "schlager, cheerful german singalong, clap beat"
+  },
+  {
+   "name": "Vocaloid style",
+   "group": "Pop",
+   "subgroup": "World pop",
+   "bpm": "",
+   "what": "Fast, dense songs sung by a synthetic-sounding voice.",
+   "instruments": "synth voice, rock band, synths",
+   "suno": "vocaloid style, synthetic vocal, fast dense j-rock"
+  },
+  {
+   "name": "Hardcore punk",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "",
+   "what": "Faster, angrier and shorter punk with screaming.",
+   "instruments": "distorted guitar, bass, fast drums",
+   "suno": "hardcore punk, frantic, shouted gang vocals"
+  },
+  {
+   "name": "Oi!",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "",
+   "what": "Chant-along working-class punk with terrace choruses.",
+   "instruments": "guitar, bass, drums, gang vocals",
+   "suno": "oi punk, chanted gang chorus, mid-tempo stomp"
+  },
+  {
+   "name": "Post-hardcore",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "",
+   "what": "Hardcore energy with more melody and structure.",
+   "instruments": "guitars, drums, sung and screamed vocals",
+   "suno": "post-hardcore, screamed and sung, angular riffs"
+  },
+  {
+   "name": "Punk rock",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "150-200",
+   "what": "Short, fast, simple songs with shouted vocals and attitude.",
+   "instruments": "distorted guitar, bass, drums",
+   "suno": "punk rock, fast power chords, snotty vocal"
+  },
+  {
+   "name": "Riot grrrl",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "",
+   "what": "Fierce feminist punk with raw female vocals.",
+   "instruments": "guitar, bass, drums",
+   "suno": "riot grrrl, raw female vocal, fierce punk"
+  },
+  {
+   "name": "Screamo",
+   "group": "Punk",
+   "subgroup": "Core punk",
+   "bpm": "",
+   "what": "Chaotic emotional hardcore with raw screaming.",
+   "instruments": "guitars, drums, screamed vocals",
+   "suno": "screamo, raw screams, quiet-loud chaos"
+  },
+  {
+   "name": "Celtic punk",
+   "group": "Punk",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Punk with Irish or Scottish folk instruments.",
+   "instruments": "accordion, tin whistle, banjo, guitar, drums",
+   "suno": "celtic punk, tin whistle, gang vocals, rowdy"
+  },
+  {
+   "name": "Folk punk",
+   "group": "Punk",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Ragged acoustic songs with punk urgency.",
+   "instruments": "acoustic guitar, banjo, fiddle",
+   "suno": "folk punk, frantic strumming, ragged vocal"
+  },
+  {
+   "name": "Psychobilly",
+   "group": "Punk",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Rockabilly and punk with horror themes.",
+   "instruments": "slap bass, twangy guitar, drums",
+   "suno": "psychobilly, slapping bass, horror theme"
+  },
+  {
+   "name": "Ska punk",
+   "group": "Punk",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Punk with offbeat guitar skanks and horns.",
+   "instruments": "horns, guitar, bass, drums",
+   "suno": "ska punk, horn section, offbeat guitar, bouncy"
+  },
+  {
+   "name": "Emo",
+   "group": "Punk",
+   "subgroup": "Melodic punk",
+   "bpm": "",
+   "what": "Emotional punk-based rock with confessional lyrics.",
+   "instruments": "guitars, bass, drums",
+   "suno": "emo, emotional vocal, dynamic guitars"
+  },
+  {
+   "name": "Pop punk",
+   "group": "Punk",
+   "subgroup": "Melodic punk",
+   "bpm": "",
+   "what": "Upbeat punk with catchy, sugary choruses.",
+   "instruments": "power chords, bass, drums, harmonies",
+   "suno": "pop punk, catchy chorus, energetic, youthful vocal"
+  },
+  {
+   "name": "Skate punk",
+   "group": "Punk",
+   "subgroup": "Melodic punk",
+   "bpm": "",
+   "what": "Very fast melodic punk with tight technical playing.",
+   "instruments": "guitars, fast bass, drums",
+   "suno": "skate punk, fast melodic, tight drumming"
+  },
+  {
+   "name": "Coldwave",
+   "group": "Punk",
+   "subgroup": "Post-punk and new wave",
+   "bpm": "",
+   "what": "Bleak, minimal synth-based post-punk.",
+   "instruments": "drum machine, synths, bass",
+   "suno": "coldwave, minimal drum machine, icy synth"
+  },
+  {
+   "name": "New wave",
+   "group": "Punk",
+   "subgroup": "Post-punk and new wave",
+   "bpm": "",
+   "what": "Quirky, bright late-70s and 80s pop-rock with synths.",
+   "instruments": "synths, clean guitar, bass, drums",
+   "suno": "80s new wave, quirky synths, jittery groove"
+  },
+  {
+   "name": "Post-punk",
+   "group": "Punk",
+   "subgroup": "Post-punk and new wave",
+   "bpm": "",
+   "what": "Angular, moody music with driving bass lines.",
+   "instruments": "chorus guitar, prominent bass, tight drums",
+   "suno": "post-punk, driving bass, angular guitar, detached vocal"
+  },
+  {
+   "name": "Rhythm and blues",
+   "group": "R&B and Soul",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Upbeat 40s and 50s band music with a driving shuffle and shouted vocals.",
+   "instruments": "piano, saxophone, upright bass, drums",
+   "suno": "1950s rhythm and blues, honking sax, shuffle"
+  },
+  {
+   "name": "Disco",
+   "group": "R&B and Soul",
+   "subgroup": "Disco",
+   "bpm": "110-130",
+   "what": "Four-on-the-floor dance music with strings and octave bass.",
+   "instruments": "strings, bass guitar, rhythm guitar, drums, horns",
+   "suno": "70s disco, octave bass, sweeping strings"
+  },
+  {
+   "name": "Boogie",
+   "group": "R&B and Soul",
+   "subgroup": "Funk",
+   "bpm": "",
+   "what": "Early-80s synth-tinged post-disco funk.",
+   "instruments": "synth bass, claps, electric piano",
+   "suno": "80s boogie, synth bass, handclaps, smooth"
+  },
+  {
+   "name": "Electro-funk",
+   "group": "R&B and Soul",
+   "subgroup": "Funk",
+   "bpm": "",
+   "what": "Funk played with drum machines and talk box.",
+   "instruments": "drum machine, talk box, synth bass",
+   "suno": "electro-funk, talk box, 808 groove"
+  },
+  {
+   "name": "Funk",
+   "group": "R&B and Soul",
+   "subgroup": "Funk",
+   "bpm": "90-115",
+   "what": "Syncopated bass and drums locked on the first beat.",
+   "instruments": "slap bass, rhythm guitar, horns, drums",
+   "suno": "funk, slap bass, tight horns, syncopated groove"
+  },
+  {
+   "name": "Go-go",
+   "group": "R&B and Soul",
+   "subgroup": "Funk",
+   "bpm": "",
+   "what": "Washington DC funk with rolling congas and nonstop crowd call-outs.",
+   "instruments": "congas, cowbell, horns, drums",
+   "suno": "go-go, rolling percussion, call and response"
+  },
+  {
+   "name": "P-funk",
+   "group": "R&B and Soul",
+   "subgroup": "Funk",
+   "bpm": "",
+   "what": "Spacey, party-minded funk with squelchy synth bass.",
+   "instruments": "synth bass, horns, group chants",
+   "suno": "p-funk, squelchy synth bass, party chants"
+  },
+  {
+   "name": "Gospel",
+   "group": "R&B and Soul",
+   "subgroup": "Gospel",
+   "bpm": "80-120",
+   "what": "Uplifting church music with big choirs and clapping.",
+   "instruments": "choir, organ, piano, handclaps",
+   "suno": "gospel, powerful choir, hammond organ, uplifting"
+  },
+  {
+   "name": "Alternative R&B",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Moody, spacious R&B with experimental production.",
+   "instruments": "hazy synths, sparse 808, falsetto",
+   "suno": "alternative r&b, atmospheric, falsetto, sparse"
+  },
+  {
+   "name": "Contemporary R&B",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "80-105",
+   "what": "Smooth sung pop over hip hop influenced beats.",
+   "instruments": "808, synth pads, layered vocals",
+   "suno": "contemporary r&b, silky runs, smooth beat"
+  },
+  {
+   "name": "Neo soul",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "70-95",
+   "what": "Laid-back, jazzy modern soul with a loose groove.",
+   "instruments": "electric piano, live bass, loose drums",
+   "suno": "neo soul, warm rhodes, laid-back swing"
+  },
+  {
+   "name": "New jack swing",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Late-80s R&B with swinging hip hop drum machines.",
+   "instruments": "drum machine, synth stabs, vocals",
+   "suno": "new jack swing, swung drum machine, 90s vocal"
+  },
+  {
+   "name": "Quiet storm",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "Slow, mellow late-night R&B.",
+   "instruments": "electric piano, saxophone, soft drums",
+   "suno": "quiet storm, late night, mellow sax, slow jam"
+  },
+  {
+   "name": "Trap soul",
+   "group": "R&B and Soul",
+   "subgroup": "Modern",
+   "bpm": "",
+   "what": "R&B singing over trap drums.",
+   "instruments": "808, hi-hats, pads",
+   "suno": "trapsoul, moody 808, melodic singing"
+  },
+  {
+   "name": "Motown",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "100-115",
+   "what": "Polished 60s soul-pop with tambourine and a melodic bass.",
+   "instruments": "tambourine, bass, strings, horns, harmonies",
+   "suno": "60s detroit soul pop, tambourine, melodic bass, harmonies"
+  },
+  {
+   "name": "Northern soul",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "100+",
+   "what": "Fast, stomping soul favoured by British dance clubs.",
+   "instruments": "horns, strings, stomping drums",
+   "suno": "northern soul, stomping beat, urgent vocal"
+  },
+  {
+   "name": "Philadelphia soul",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "",
+   "what": "Lush, string-laden soul that led into disco.",
+   "instruments": "strings, horns, vibraphone, rhythm section",
+   "suno": "philly soul, lush strings, smooth groove"
+  },
+  {
+   "name": "Psychedelic soul",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "",
+   "what": "Soul with fuzz guitars and trippy effects.",
+   "instruments": "wah guitar, organ, horns, drums",
+   "suno": "psychedelic soul, wah guitar, swirling effects"
+  },
+  {
+   "name": "Soul",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "80-120",
+   "what": "Gospel-powered singing about love and life over a tight band.",
+   "instruments": "horns, organ, bass, drums, backing vocals",
+   "suno": "60s soul, horn section, passionate vocal"
+  },
+  {
+   "name": "Southern soul",
+   "group": "R&B and Soul",
+   "subgroup": "Soul",
+   "bpm": "",
+   "what": "Gritty, horn-heavy soul with a slow-burning feel.",
+   "instruments": "horns, organ, guitar, drums",
+   "suno": "southern soul, gritty vocal, memphis horns"
+  },
+  {
+   "name": "Calypso",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "",
+   "what": "Witty Trinidadian songs with a lilting beat.",
+   "instruments": "steelpan, guitar, percussion",
+   "suno": "calypso, witty storytelling, lilting"
+  },
+  {
+   "name": "Kompa",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "",
+   "what": "Haitian dance music with a steady, swaying pulse.",
+   "instruments": "guitar, horns, cowbell, keys",
+   "suno": "kompa, haitian groove, smooth guitar"
+  },
+  {
+   "name": "Punta",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "",
+   "what": "Fast Garifuna drum dance from Central America.",
+   "instruments": "hand drums, turtle shells, voices",
+   "suno": "punta, fast garifuna drums"
+  },
+  {
+   "name": "Soca",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "110-135, 155-163",
+   "what": "High-energy carnival music descended from calypso.",
+   "instruments": "drum machine, horns, synths, steelpan",
+   "suno": "soca, carnival energy, call to jump"
+  },
+  {
+   "name": "Steelpan",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "",
+   "what": "Ringing tuned oil drum melodies.",
+   "instruments": "steelpans, percussion",
+   "suno": "steel drum band, island, bright"
+  },
+  {
+   "name": "Zouk",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Eastern Caribbean",
+   "bpm": "120-145",
+   "what": "Smooth, swaying French Antilles dance pop.",
+   "instruments": "synths, drums, creole vocals",
+   "suno": "zouk, silky groove, creole vocal"
+  },
+  {
+   "name": "Dancehall",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "90-115",
+   "what": "Digital Jamaican club rhythm with chatting vocals.",
+   "instruments": "drum machine, synth bass, deejay vocals",
+   "suno": "dancehall, patois toasting, bouncy riddim"
+  },
+  {
+   "name": "Dub",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "60-90",
+   "what": "Reggae stripped to bass and drums with huge echoes.",
+   "instruments": "bass, drums, echo, reverb",
+   "suno": "dub reggae, tape echo, heavy bass, sparse"
+  },
+  {
+   "name": "Lovers rock",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "",
+   "what": "Smooth romantic reggae.",
+   "instruments": "soft bass, keys, sweet vocals",
+   "suno": "lovers rock, romantic reggae, soft vocal"
+  },
+  {
+   "name": "Mento",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "",
+   "what": "Jamaican folk music that came before ska.",
+   "instruments": "banjo, rumba box, percussion",
+   "suno": "mento, acoustic, jamaican folk"
+  },
+  {
+   "name": "Ragga",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "",
+   "what": "Rougher fully digital dancehall.",
+   "instruments": "digital drums, synth bass",
+   "suno": "ragga, digital riddim, rapid toasting"
+  },
+  {
+   "name": "Reggae",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "60-90",
+   "what": "Relaxed offbeat chords, heavy bass and a drum accent on beat three.",
+   "instruments": "bass, offbeat guitar, organ, drums",
+   "suno": "roots reggae, offbeat skank, deep bass"
+  },
+  {
+   "name": "Reggae fusion",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "",
+   "what": "Reggae blended with pop, rock or hip hop.",
+   "instruments": "guitar, bass, drum machine",
+   "suno": "reggae fusion, pop hooks, offbeat groove"
+  },
+  {
+   "name": "Rocksteady",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "",
+   "what": "Slower, soulful step between ska and reggae.",
+   "instruments": "bass, offbeat guitar, vocal harmonies",
+   "suno": "rocksteady, sweet harmonies, mellow offbeat"
+  },
+  {
+   "name": "Ska",
+   "group": "Reggae and Caribbean",
+   "subgroup": "Jamaica",
+   "bpm": "140-180",
+   "what": "Bright upbeat guitar on the offbeat with walking bass and horns.",
+   "instruments": "horns, offbeat guitar, bass, drums",
+   "suno": "ska, offbeat guitar, horns, upbeat"
+  },
+  {
+   "name": "Afrobeat",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Long funk-jazz jams with interlocking percussion and horns.",
+   "instruments": "tenor guitar, horns, percussion, organ",
+   "suno": "afrobeat, interlocking guitars, horn section, long groove"
+  },
+  {
+   "name": "Afrobeats",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "100-115",
+   "what": "Modern West African pop with a bouncy, laid-back groove.",
+   "instruments": "drum machine, shakers, synths, guitar",
+   "suno": "afrobeats, bouncy groove, melodic vocal"
+  },
+  {
+   "name": "Desert blues",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Hypnotic Saharan electric guitar with droning grooves.",
+   "instruments": "electric guitars, calabash, handclaps",
+   "suno": "tuareg desert blues, hypnotic guitar, handclaps"
+  },
+  {
+   "name": "Gnawa",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Moroccan trance ritual with bass lute and metal castanets.",
+   "instruments": "guembri, qraqeb, chant",
+   "suno": "gnawa, guembri bass, metal castanets, chant"
+  },
+  {
+   "name": "Highlife",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Sunny Ghanaian dance music with chiming guitar.",
+   "instruments": "guitars, horns, percussion",
+   "suno": "highlife, chiming guitar, horns, sunny"
+  },
+  {
+   "name": "Juju",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Yoruba guitar music with talking drums.",
+   "instruments": "talking drum, guitars, voices",
+   "suno": "juju music, talking drum, layered guitars"
+  },
+  {
+   "name": "Kwaito",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Slowed-down South African house with chanted slang.",
+   "instruments": "drum machine, synth bass, chants",
+   "suno": "kwaito, slow house, chanted vocals"
+  },
+  {
+   "name": "Mbalax",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Senegalese pop driven by sabar drums.",
+   "instruments": "sabar drums, synths, voice",
+   "suno": "mbalax, sabar polyrhythm, soaring vocal"
+  },
+  {
+   "name": "Mbaqanga",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "South African township jive with prominent bass.",
+   "instruments": "bass, guitar, saxophone, voices",
+   "suno": "mbaqanga, township jive, bouncing bass"
+  },
+  {
+   "name": "Soukous",
+   "group": "Regional",
+   "subgroup": "Africa",
+   "bpm": "",
+   "what": "Fast, cascading Congolese guitar dance music.",
+   "instruments": "several electric guitars, bass, drums",
+   "suno": "soukous, rapid sparkling guitar lines"
+  },
+  {
+   "name": "Chinese traditional",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "Pentatonic melodies on silk and bamboo instruments.",
+   "instruments": "guzheng, erhu, pipa, dizi",
+   "suno": "chinese traditional, guzheng, erhu, pentatonic"
+  },
+  {
+   "name": "Enka",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "Sentimental Japanese ballads with a wavering voice.",
+   "instruments": "strings, shakuhachi, guitar",
+   "suno": "enka, sentimental, wide vibrato, japanese"
+  },
+  {
+   "name": "Gagaku",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "Ancient, very slow Japanese court music.",
+   "instruments": "sho, hichiriki, taiko",
+   "suno": "gagaku, japanese court, sho drone"
+  },
+  {
+   "name": "Mongolian throat singing",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "One singer producing a drone and a whistling overtone.",
+   "instruments": "throat voice, horsehead fiddle",
+   "suno": "mongolian throat singing, horsehead fiddle"
+  },
+  {
+   "name": "Taiko",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "Thunderous Japanese ensemble drumming.",
+   "instruments": "taiko drums, flute, shouts",
+   "suno": "taiko ensemble, thunderous drums"
+  },
+  {
+   "name": "Trot",
+   "group": "Regional",
+   "subgroup": "East Asia",
+   "bpm": "",
+   "what": "Bouncy Korean pop with a two-beat and heavy vocal ornaments.",
+   "instruments": "synths, accordion, brass",
+   "suno": "korean trot, two-beat bounce, ornamented vocal"
+  },
+  {
+   "name": "Anatolian rock",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Turkish folk melodies played as psychedelic rock.",
+   "instruments": "electric saz, fuzz guitar, drums",
+   "suno": "anatolian psych rock, electric saz, fuzz"
+  },
+  {
+   "name": "Arabic classical",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Ornamented melodies in maqam scales.",
+   "instruments": "oud, qanun, ney, riq",
+   "suno": "arabic classical, oud taqsim, qanun"
+  },
+  {
+   "name": "Arabic pop",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Modern pop with Arabic scales and percussion.",
+   "instruments": "oud, darbuka, strings, synths",
+   "suno": "arabic pop, darbuka groove, maqam strings"
+  },
+  {
+   "name": "Mizrahi",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Israeli pop blending Middle Eastern and Mediterranean sounds.",
+   "instruments": "oud, darbuka, synths",
+   "suno": "mizrahi pop, middle eastern ornaments"
+  },
+  {
+   "name": "Persian classical",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Meditative improvised Iranian art music.",
+   "instruments": "tar, santur, kamancheh, tombak",
+   "suno": "persian classical, santur, meditative"
+  },
+  {
+   "name": "Rai",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Algerian pop with ornamented vocals.",
+   "instruments": "synths, darbuka, accordion",
+   "suno": "rai, ornamented arabic vocal, darbuka"
+  },
+  {
+   "name": "Turkish folk",
+   "group": "Regional",
+   "subgroup": "Middle East and North Africa",
+   "bpm": "",
+   "what": "Anatolian songs with long-necked lute.",
+   "instruments": "saz, ney, davul",
+   "suno": "turkish folk, baglama saz, soulful"
+  },
+  {
+   "name": "Hawaiian",
+   "group": "Regional",
+   "subgroup": "Pacific",
+   "bpm": "",
+   "what": "Gentle island songs with steel guitar and ukulele.",
+   "instruments": "ukulele, steel guitar, voices",
+   "suno": "hawaiian, ukulele, slack key, gentle"
+  },
+  {
+   "name": "Bhangra",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "Punjabi dance music with a huge barrel drum.",
+   "instruments": "dhol, tumbi, voice",
+   "suno": "bhangra, pounding dhol, tumbi riff"
+  },
+  {
+   "name": "Carnatic",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "South Indian classical with intricate rhythm and ornamented melody.",
+   "instruments": "violin, mridangam, veena, voice",
+   "suno": "carnatic, mridangam, violin, ornamented vocal"
+  },
+  {
+   "name": "Filmi",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "Indian film songs mixing orchestra, folk and pop.",
+   "instruments": "strings, tabla, dholak, synths",
+   "suno": "bollywood, sweeping strings, dhol, soaring duet"
+  },
+  {
+   "name": "Ghazal",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "Slow poetic love songs.",
+   "instruments": "harmonium, tabla, voice",
+   "suno": "ghazal, tender poetry, harmonium"
+  },
+  {
+   "name": "Hindustani classical",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "North Indian improvised music built on ragas over a drone.",
+   "instruments": "sitar, tabla, tanpura, voice",
+   "suno": "hindustani raga, sitar, tabla, drone"
+  },
+  {
+   "name": "Qawwali",
+   "group": "Regional",
+   "subgroup": "South Asia",
+   "bpm": "",
+   "what": "Ecstatic Sufi devotional singing with clapping.",
+   "instruments": "harmonium, tabla, handclaps, chorus",
+   "suno": "qawwali, harmonium, handclaps, ecstatic vocal"
+  },
+  {
+   "name": "Dangdut",
+   "group": "Regional",
+   "subgroup": "Southeast Asia",
+   "bpm": "",
+   "what": "Indonesian dance pop with a swaying tabla-like drum.",
+   "instruments": "gendang drum, flute, guitar, synths",
+   "suno": "dangdut, gendang groove, flute hook"
+  },
+  {
+   "name": "Gamelan",
+   "group": "Regional",
+   "subgroup": "Southeast Asia",
+   "bpm": "",
+   "what": "Shimmering interlocking gongs and metallophones.",
+   "instruments": "gongs, metallophones, hand drums",
+   "suno": "gamelan, shimmering metallophones, gongs"
+  },
+  {
+   "name": "Luk thung",
+   "group": "Regional",
+   "subgroup": "Southeast Asia",
+   "bpm": "",
+   "what": "Thai country-pop with sliding ornamented vocals.",
+   "instruments": "khaen, brass, drums",
+   "suno": "luk thung, thai vocal slides, brass"
+  },
+  {
+   "name": "OPM ballad",
+   "group": "Regional",
+   "subgroup": "Southeast Asia",
+   "bpm": "",
+   "what": "Filipino sentimental pop.",
+   "instruments": "acoustic guitar, piano, strings",
+   "suno": "opm ballad, tagalog, heartfelt"
+  },
+  {
+   "name": "Alternative rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "110-140",
+   "what": "Guitar rock outside the mainstream mould, often loud-quiet-loud.",
+   "instruments": "guitars, bass, drums",
+   "suno": "alternative rock, 90s, loud-quiet dynamics"
+  },
+  {
+   "name": "Britpop",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Bright, catchy 90s British guitar pop-rock.",
+   "instruments": "guitars, bass, drums, strings",
+   "suno": "britpop, bright anthemic chorus, british accent"
+  },
+  {
+   "name": "Grunge",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "100-140",
+   "what": "Muddy distorted 90s rock with weary, then screaming vocals.",
+   "instruments": "sludgy guitars, bass, heavy drums",
+   "suno": "90s grunge, sludgy distortion, weary vocal"
+  },
+  {
+   "name": "Indie rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "90-130",
+   "what": "Independent-spirited guitar rock with a looser, personal sound.",
+   "instruments": "jangly guitars, bass, drums",
+   "suno": "indie rock, jangly guitars, heartfelt vocal"
+  },
+  {
+   "name": "Math rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Tricky interlocking guitar lines in unusual time signatures.",
+   "instruments": "clean tapped guitars, bass, drums",
+   "suno": "math rock, tapping guitar, odd time signatures"
+  },
+  {
+   "name": "Midwest emo",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Twinkly arpeggiated guitar with strained, confessional vocals.",
+   "instruments": "clean twinkly guitar, bass, drums",
+   "suno": "midwest emo, twinkly guitar, confessional vocal"
+  },
+  {
+   "name": "Noise rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Abrasive feedback and dissonance inside rock songs.",
+   "instruments": "feedback guitar, bass, drums",
+   "suno": "noise rock, abrasive feedback, dissonant"
+  },
+  {
+   "name": "Post-rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "70-110",
+   "what": "Mostly instrumental rock that builds slowly from quiet to huge.",
+   "instruments": "delay guitars, bass, drums, strings",
+   "suno": "post-rock, instrumental, slow crescendo, delay guitar"
+  },
+  {
+   "name": "Shoegaze",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "60-120",
+   "what": "A wall of dreamy distorted guitar with vocals buried inside.",
+   "instruments": "heavily effected guitars, bass, drums",
+   "suno": "shoegaze, wall of reverb guitar, breathy vocal"
+  },
+  {
+   "name": "Slacker rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Loose, casual, slightly out-of-tune indie rock.",
+   "instruments": "loose guitars, lazy drums",
+   "suno": "slacker rock, laid-back, lo-fi, loose jangle"
+  },
+  {
+   "name": "Stoner rock",
+   "group": "Rock",
+   "subgroup": "Alternative and indie",
+   "bpm": "",
+   "what": "Slow, fuzzy, heavy grooves with a desert haze.",
+   "instruments": "fuzz guitars, thick bass, drums",
+   "suno": "stoner rock, thick fuzz riffs, desert groove"
+  },
+  {
+   "name": "Arena rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Polished, huge-sounding rock built for stadiums.",
+   "instruments": "layered guitars, keyboards, big drums",
+   "suno": "arena rock, soaring chorus, huge drums"
+  },
+  {
+   "name": "Blues rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Rock built on blues chords with expressive, gritty solos.",
+   "instruments": "overdriven guitar, bass, drums, harmonica",
+   "suno": "blues rock, gritty guitar solo, shuffle groove"
+  },
+  {
+   "name": "Classic rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "80-120",
+   "what": "Big riffs, guitar solos and anthem choruses from the late 60s and 70s.",
+   "instruments": "electric guitars, bass, drum kit, organ",
+   "suno": "classic rock, crunchy riffs, guitar solo, anthemic"
+  },
+  {
+   "name": "Glam rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Theatrical, stomping rock with singalong choruses.",
+   "instruments": "guitar, handclaps, piano, drums",
+   "suno": "glam rock, stomping beat, theatrical singalong"
+  },
+  {
+   "name": "Hard rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "100-140",
+   "what": "Loud riff-driven rock with pounding drums and belted vocals.",
+   "instruments": "distorted guitars, bass, drums",
+   "suno": "hard rock, heavy riffs, pounding drums, belted vocal"
+  },
+  {
+   "name": "Heartland rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Earnest, driving rock about working-class life.",
+   "instruments": "guitars, piano, organ, saxophone, drums",
+   "suno": "heartland rock, driving anthem, earnest vocal"
+  },
+  {
+   "name": "Krautrock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "German experimental rock with a steady, hypnotic motor beat.",
+   "instruments": "motorik drums, synths, guitar, bass",
+   "suno": "krautrock, motorik beat, hypnotic repetition"
+  },
+  {
+   "name": "Progressive rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Long songs with changing sections, odd time signatures and virtuoso parts.",
+   "instruments": "synths, mellotron, guitar, bass, drums, flute",
+   "suno": "progressive rock, odd time, shifting sections, mellotron"
+  },
+  {
+   "name": "Psychedelic rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Swirling, trippy sounds with long jams and odd effects.",
+   "instruments": "fuzz and phaser guitar, organ, sitar, drums",
+   "suno": "psychedelic rock, swirling phaser, trippy organ"
+  },
+  {
+   "name": "Soft rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Gentle, melodic rock with smooth vocals.",
+   "instruments": "acoustic guitar, electric piano, light drums",
+   "suno": "soft rock, mellow 70s, smooth harmonies"
+  },
+  {
+   "name": "Southern rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Rock with country and blues flavour and twin lead guitars.",
+   "instruments": "twin guitars, slide guitar, organ, drums",
+   "suno": "southern rock, twin guitar harmony, slide"
+  },
+  {
+   "name": "Yacht rock",
+   "group": "Rock",
+   "subgroup": "Classic",
+   "bpm": "",
+   "what": "Ultra-smooth late-70s rock with jazzy chords and clean production.",
+   "instruments": "electric piano, clean guitar, saxophone",
+   "suno": "yacht rock, smooth electric piano, breezy harmonies"
+  },
+  {
+   "name": "British Invasion beat",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "1960s British guitar pop with jangly chords and harmonies.",
+   "instruments": "jangly guitars, bass, drums, harmonies",
+   "suno": "1960s british beat, jangly guitars, vocal harmony"
+  },
+  {
+   "name": "Doo-wop rock",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "Sweet vocal group harmonies with nonsense syllables.",
+   "instruments": "vocal harmonies, piano, bass, light drums",
+   "suno": "1950s doo-wop, close harmonies, sweet lead vocal"
+  },
+  {
+   "name": "Garage rock",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "Raw, simple, loud rock that sounds recorded in a garage.",
+   "instruments": "fuzz guitar, bass, drums, organ",
+   "suno": "garage rock, fuzzy riffs, raw shouted vocal"
+  },
+  {
+   "name": "Rock and roll",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "1950s upbeat dance music with a strong backbeat and twangy guitar.",
+   "instruments": "electric guitar, upright bass, piano, drums, saxophone",
+   "suno": "1950s rock and roll, twangy guitar, boogie piano"
+  },
+  {
+   "name": "Rockabilly",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "Rock and roll with country twang, slapped bass and echoed vocals.",
+   "instruments": "slap upright bass, hollow-body guitar, snare",
+   "suno": "rockabilly, slap bass, slapback echo vocal"
+  },
+  {
+   "name": "Surf rock",
+   "group": "Rock",
+   "subgroup": "Early rock",
+   "bpm": "",
+   "what": "Instrumental-leaning rock with drenched spring reverb and fast picking.",
+   "instruments": "reverb guitar, bass, drums",
+   "suno": "surf rock, spring reverb guitar, tremolo picking"
+  },
+  {
+   "name": "Folk rock",
+   "group": "Rock",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Folk songwriting backed by a rock band.",
+   "instruments": "acoustic and electric guitar, harmonies, drums",
+   "suno": "folk rock, strummed acoustic, warm harmonies"
+  },
+  {
+   "name": "Funk rock",
+   "group": "Rock",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Rock guitar over syncopated funk grooves.",
+   "instruments": "slap bass, choppy guitar, drums",
+   "suno": "funk rock, slap bass, syncopated riffs"
+  },
+  {
+   "name": "Gothic rock",
+   "group": "Rock",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Dark, atmospheric rock with deep vocals and chorus-soaked guitar.",
+   "instruments": "chorus guitar, prominent bass, drum machine",
+   "suno": "gothic rock, deep baritone, chorus guitar, gloomy"
+  },
+  {
+   "name": "Jazz rock",
+   "group": "Rock",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Rock energy with jazz harmony and horn lines.",
+   "instruments": "horns, electric piano, guitar, drums",
+   "suno": "jazz rock, horn section, complex groove"
+  },
+  {
+   "name": "Symphonic rock",
+   "group": "Rock",
+   "subgroup": "Fusions",
+   "bpm": "",
+   "what": "Rock band combined with orchestral arrangement.",
+   "instruments": "orchestra, guitars, drums, keyboards",
+   "suno": "symphonic rock, orchestral swells, grand"
+  },
+  {
+   "name": "Children's music",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Simple, cheerful singalongs.",
+   "instruments": "ukulele, claps, glockenspiel, voices",
+   "suno": "children's song, cheerful, simple singalong"
+  },
+  {
+   "name": "Christmas",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Holiday songs with sleigh bells and warm nostalgia.",
+   "instruments": "sleigh bells, piano, choir, brass",
+   "suno": "christmas, sleigh bells, warm crooner"
+  },
+  {
+   "name": "Comedy song",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Songs written to be funny.",
+   "instruments": "any band, voice",
+   "suno": "comedy song, playful, punchline lyrics"
+  },
+  {
+   "name": "Elevator music",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Bland, smooth background instrumentals.",
+   "instruments": "soft strings, vibraphone, light drums",
+   "suno": "muzak, gentle background instrumental"
+  },
+  {
+   "name": "Exotica",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "1950s imagined tropical lounge with bird calls.",
+   "instruments": "vibraphone, bongos, bird calls",
+   "suno": "exotica, vibraphone, jungle bird calls"
+  },
+  {
+   "name": "Lullaby",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Soft, simple song to calm a child.",
+   "instruments": "voice, music box, soft guitar",
+   "suno": "lullaby, music box, hushed vocal"
+  },
+  {
+   "name": "New age",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Calm, flowing music for relaxation.",
+   "instruments": "piano, harp, pads, nature sounds",
+   "suno": "new age, flowing piano, nature, serene"
+  },
+  {
+   "name": "Spoken word",
+   "group": "Screen and mood",
+   "subgroup": "Functional",
+   "bpm": "",
+   "what": "Poetry or speech over music.",
+   "instruments": "voice, sparse backing",
+   "suno": "spoken word, sparse backing, poetic"
+  },
+  {
+   "name": "Epic orchestral",
+   "group": "Screen and mood",
+   "subgroup": "Screen",
+   "bpm": "",
+   "what": "Trailer-sized drums, brass and choir.",
+   "instruments": "taiko, brass, strings, choir",
+   "suno": "epic trailer, pounding drums, brass, choir"
+  },
+  {
+   "name": "Film score",
+   "group": "Screen and mood",
+   "subgroup": "Screen",
+   "bpm": "",
+   "what": "Orchestral music written to follow a story's emotions.",
+   "instruments": "orchestra, choir, piano",
+   "suno": "cinematic score, strings, emotional build"
+  },
+  {
+   "name": "Video game music",
+   "group": "Screen and mood",
+   "subgroup": "Screen",
+   "bpm": "",
+   "what": "Loopable themes that set a level's mood.",
+   "instruments": "synths, orchestra, chip sounds",
+   "suno": "video game soundtrack, adventurous loop"
+  },
+  {
+   "name": "Cabaret",
+   "group": "Screen and mood",
+   "subgroup": "Stage",
+   "bpm": "",
+   "what": "Intimate, wry theatrical song.",
+   "instruments": "piano, accordion, voice",
+   "suno": "dark cabaret, theatrical, piano and accordion"
+  },
+  {
+   "name": "Musical theatre",
+   "group": "Screen and mood",
+   "subgroup": "Stage",
+   "bpm": "",
+   "what": "Story songs sung clearly to an audience.",
+   "instruments": "pit orchestra, piano, voices",
+   "suno": "broadway show tune, theatrical, big finish"
+  }
+ ]
+}

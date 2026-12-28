@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studies</title>
+<link rel="stylesheet" href="../guide/app.css">
+<style>
+article{max-width:980px}li{max-width:80ch}
+.open{border-left:4px solid var(--pre);padding-left:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Studies</h1>
+  <nav class="pages"><a href="../dashboard.html">Make a song</a><a href="../guide/index.html">Song anatomy</a><a href="../analysis/index.html">Analysis</a><a href="../topics/index.html">Chat topics</a><a href="../training/index.html">Training</a><a href="index.html" aria-current="page">Studies</a><a href="../catalog/index.html">Catalogs</a></nav>
+</header>
+<nav id="tabs" role="tablist"></nav>
+<main id="panel"></main>
+<script src="data.js"></script>
+<script>
+"use strict";
+const esc = v => String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const list = (items, cls = "") => items?.length ? `<ul class="${cls}">${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+const table = t => !t ? "" : `<div class="scroll"><table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+const tabs = document.querySelector("#tabs");
+function open(i) {
+  const s = window.STUDIES[i];
+  [...tabs.children].forEach((b, n) => b.setAttribute("aria-selected", n === i));
+  history.replaceState(null, "", `#${s.id}`);
+  document.querySelector("#panel").innerHTML = `<article><h2>${esc(s.title)}</h2><p>${esc(s.summary)}</p>${s.sections.map(x =>
+    `<h3>${esc(x.heading)}</h3>${(x.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join("")}${list(x.bullets)}${table(x.table)}`).join("")}
+    ${s.open_questions?.length ? `<h3>Not yet known</h3>${list(s.open_questions, "open")}` : ""}
+    <h3>Sources and listening</h3><ul>${s.links.map(l => `<li><a href="${esc(/^https?:/.test(l.url) ? l.url : "#")}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join("")}</ul></article>`;
+}
+tabs.innerHTML = window.STUDIES.map((s, i) => `<button type="button" role="tab" data-i="${i}">${esc(s.title)}</button>`).join("");
+tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) open(Number(b.dataset.i)); });
+if (window.STUDIES.length) open(Math.max(0, window.STUDIES.findIndex(s => `#${s.id}` === location.hash)));
+</script>
+</body>
+</html>

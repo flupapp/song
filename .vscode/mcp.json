@@ -2,6 +2,10 @@
 	"servers": {
 		"svelte": {
 			"url": "https://mcp.svelte.dev/mcp"
+		},
+		"suno": {
+			"type": "http",
+			"url": "https://api.suno.com/mcp"
 		}
 	}
 }

@@ -1,0 +1,34 @@
+{
+  "words": [
+    "neon", "echo", "echoes", "shadow", "shadows", "whisper", "whispers", "digital", "pixel", "pixels",
+    "cyber", "virtual", "electric", "pulse", "tapestry", "symphony", "realm", "ignite", "embrace",
+    "labyrinth", "canvas", "ethereal", "phoenix", "ashes", "hollow", "veins", "throne", "kingdom",
+    "destiny", "eternal", "forevermore", "unbreakable", "unstoppable", "relentless", "crimson",
+    "serenade", "horizon", "abyss", "void", "flicker", "shimmer", "glimmer", "ignites", "soul",
+    "journey", "chasing", "ascend", "illuminate", "resonate"
+  ],
+  "phrases": [
+    "through the night", "into the night", "burning bright", "burn so bright", "heart of gold",
+    "break free", "breaking free", "rise again", "we rise", "rise up", "stand tall", "no turning back",
+    "lost in the noise", "in this crazy world", "writing on the wall", "caught in the", "ghosts of",
+    "chaos unfolds", "dance in the rain", "fire in my", "another lonely", "take me higher",
+    "never gonna stop", "living the dream", "endless game", "frozen in time", "fade away",
+    "beat of my heart", "weight of the world", "story to tell", "here we stand", "light up the sky",
+    "against all odds", "sea of", "dreams collide", "legends never die"
+  ],
+  "structures": {
+    "it's-not-X-it's-Y": "\\b(it'?s|i'?m|this is|that'?s) not (just )?[^,.\\n]{1,30}[,.;\\u2014-]+\\s*(it'?s|i'?m|but)\\b",
+    "not-just-but": "\\bnot just \\w+[^.\\n]{0,30}\\bbut\\b",
+    "abstract-of": "\\b(\\w+s?) of (my|the|our) (soul|heart|mind|night|dreams?|storm|fire|past)\\b",
+    "like-a-X-in-the-Y": "\\blike a \\w+ in the \\w+",
+    "X-in-my-veins": "\\b\\w+ in my (veins|soul|bones)\\b",
+    "we-are-the": "^we(?:'re| are) the \\w+",
+    "where-X-meets-Y": "\\bwhere \\w+ meets? \\w+"
+  },
+  "rhyme_pairs": [
+    ["night", "light"], ["fire", "desire"], ["fire", "higher"], ["heart", "apart"], ["heart", "start"],
+    ["eyes", "skies"], ["eyes", "lies"], ["pain", "rain"], ["pain", "again"], ["soul", "whole"],
+    ["soul", "control"], ["dream", "seem"], ["time", "mind"], ["free", "me"], ["love", "above"],
+    ["day", "way"], ["tears", "fears"], ["glow", "know"]
+  ]
+}

@@ -1,0 +1,3787 @@
+{
+ "title": "Instruments",
+ "sites": [
+  {
+   "name": "Philharmonia Orchestra - Instruments",
+   "url": "https://philharmonia.co.uk/resources/instruments/",
+   "why": "Professional players introduce each orchestra instrument, so what you hear and learn is trustworthy."
+  },
+  {
+   "name": "Ableton Learning Synths",
+   "url": "https://learningsynths.ableton.com/",
+   "why": "The easiest start on synths: you drag, listen and learn envelopes, filters and LFOs in the browser."
+  },
+  {
+   "name": "Instrument Sounds",
+   "url": "https://instrumentsounds.org/instruments/",
+   "why": "Press play to compare a hundred instruments, with plain notes and a pitch range chart."
+  },
+  {
+   "name": "Lumbeat Drum Machine Reference",
+   "url": "https://lumbeat.com/drum-machine/",
+   "why": "Explains the 808, 909 and other drum machines by genre, with patterns you can play and cited sources."
+  },
+  {
+   "name": "Synth Basics",
+   "url": "https://synthbasics.com/",
+   "why": "Free interactive lessons that go from a single wave to FM, wavetable, basses, pads and drum sounds."
+  },
+  {
+   "name": "The Orchestra: A User's Manual",
+   "url": "https://andrewhugill.com/OrchestraManual/",
+   "why": "Videos, audio and ranges show what each orchestral instrument does well in an arrangement."
+  },
+  {
+   "name": "Sound On Sound - Synth Secrets",
+   "url": "https://www.soundonsound.com/series/synth-secrets-sound-sound",
+   "why": "A long, respected article series on why synth sounds behave the way they do, for when you want depth."
+  },
+  {
+   "name": "Vintage Synth Explorer",
+   "url": "https://www.vintagesynth.com/",
+   "why": "A large database of real synths and drum machines, handy for looking up a name heard in a song."
+  },
+  {
+   "name": "120 Years of Electronic Music",
+   "url": "https://120years.net/",
+   "why": "A free history of electronic instruments, from the theremin to early computers."
+  },
+  {
+   "name": "Tunable Instrument Guide",
+   "url": "https://tunableapp.com/instruments/",
+   "why": "A quick lookup for tunings and playing ranges of strings, winds, brass, percussion and voices."
+  }
+ ],
+ "columns": [
+  "name",
+  "group",
+  "subgroup",
+  "role",
+  "range",
+  "sound",
+  "genres",
+  "suno"
+ ],
+ "items": [
+  {
+   "name": "Alphorn",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Long Swiss wooden horn with echoing calls.",
+   "genres": "Alpine folk",
+   "suno": "alphorn"
+  },
+  {
+   "name": "Bugle",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Plain military signal calls.",
+   "genres": "military, ceremonial",
+   "suno": "bugle call"
+  },
+  {
+   "name": "Conch shell",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "effect",
+   "range": "",
+   "sound": "Ceremonial foghorn-like blast.",
+   "genres": "ritual, Polynesian, film",
+   "suno": "conch horn"
+  },
+  {
+   "name": "Cornett",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "lead",
+   "range": "",
+   "sound": "Fingered wooden horn with a voice-like tone.",
+   "genres": "Renaissance, baroque",
+   "suno": "cornett, early brass"
+  },
+  {
+   "name": "Didgeridoo",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "bass, pad",
+   "range": "",
+   "sound": "Continuous rumbling drone with vocal growls.",
+   "genres": "Aboriginal Australian, ambient, tribal",
+   "suno": "didgeridoo drone"
+  },
+  {
+   "name": "Natural horn",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Old hunting-style horn with an earthy tone.",
+   "genres": "classical, hunting calls",
+   "suno": "hunting horn"
+  },
+  {
+   "name": "Shofar",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "effect",
+   "range": "",
+   "sound": "Raw, ancient ram's horn call.",
+   "genres": "Jewish ritual, epic film",
+   "suno": "shofar"
+  },
+  {
+   "name": "Vuvuzela",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, no valves",
+   "role": "effect",
+   "range": "",
+   "sound": "One loud, flat buzzing blare.",
+   "genres": "sports crowd",
+   "suno": "vuvuzela"
+  },
+  {
+   "name": "Bass trombone",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with a slide",
+   "role": "bass, harmony",
+   "range": "C2-F5",
+   "sound": "Heavier, darker trombone.",
+   "genres": "big band, film, orchestra",
+   "suno": "bass trombone, low brass"
+  },
+  {
+   "name": "Trombone",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with a slide",
+   "role": "harmony, lead",
+   "range": "E2-F5",
+   "sound": "Broad, brassy and able to glide.",
+   "genres": "jazz, ska, classical",
+   "suno": "trombone"
+  },
+  {
+   "name": "Alto horn (tenor horn)",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "harmony",
+   "range": "",
+   "sound": "Gentle middle voice of a brass band.",
+   "genres": "brass band",
+   "suno": "tenor horn, brass band"
+  },
+  {
+   "name": "Baritone horn",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "harmony",
+   "range": "",
+   "sound": "Smooth, light low brass.",
+   "genres": "brass band",
+   "suno": "baritone horn"
+  },
+  {
+   "name": "Cornet",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead",
+   "range": "E3-C6",
+   "sound": "Rounder, mellower cousin of the trumpet.",
+   "genres": "brass band, early jazz",
+   "suno": "cornet"
+  },
+  {
+   "name": "Euphonium",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead, bass",
+   "range": "Bb1-Bb4",
+   "sound": "Big, warm, singing low brass.",
+   "genres": "brass band, concert band",
+   "suno": "euphonium"
+  },
+  {
+   "name": "Flugelhorn",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead",
+   "range": "E3-Bb5",
+   "sound": "Velvety, soft trumpet-like tone.",
+   "genres": "jazz, soft pop",
+   "suno": "flugelhorn"
+  },
+  {
+   "name": "French horn",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "harmony, pad",
+   "range": "F2-F5",
+   "sound": "Noble, round and distant.",
+   "genres": "film, classical",
+   "suno": "French horn, heroic horns"
+  },
+  {
+   "name": "Horn section",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Trumpets, saxes and trombones hitting punchy stabs.",
+   "genres": "funk, soul, ska, big band",
+   "suno": "horn section, brass stabs"
+  },
+  {
+   "name": "Mellophone",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Marching stand-in for the French horn, direct and loud.",
+   "genres": "marching band",
+   "suno": "mellophone, marching brass"
+  },
+  {
+   "name": "Muted trumpet",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead",
+   "range": "",
+   "sound": "Thin, smoky, close-up trumpet.",
+   "genres": "cool jazz, noir, lo-fi",
+   "suno": "muted trumpet"
+  },
+  {
+   "name": "Piccolo trumpet",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead",
+   "range": "",
+   "sound": "Tiny, brilliant high trumpet.",
+   "genres": "baroque, pop flourishes",
+   "suno": "piccolo trumpet"
+  },
+  {
+   "name": "Sousaphone",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "bass, rhythm",
+   "range": "",
+   "sound": "Wrap-around marching tuba with a bouncing bass.",
+   "genres": "New Orleans brass, hip hop brass band",
+   "suno": "sousaphone"
+  },
+  {
+   "name": "Trumpet",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "lead",
+   "range": "E3-C6",
+   "sound": "Bright, bold and cutting.",
+   "genres": "jazz, pop, classical, mariachi",
+   "suno": "trumpet, blazing trumpet"
+  },
+  {
+   "name": "Tuba",
+   "group": "Brass",
+   "subgroup": "Buzzing lips, with valves",
+   "role": "bass",
+   "range": "D1-F4",
+   "sound": "Deep, fat oom-pah foundation.",
+   "genres": "orchestra, polka, New Orleans",
+   "suno": "tuba bass"
+  },
+  {
+   "name": "EBow guitar",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "pad, lead",
+   "range": "",
+   "sound": "Magnet keeps a string singing endlessly.",
+   "genres": "ambient, post-rock",
+   "suno": "EBow guitar, sustained guitar"
+  },
+  {
+   "name": "Electric sitar",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead",
+   "range": "",
+   "sound": "Guitar that imitates sitar buzz.",
+   "genres": "soul, psychedelic pop",
+   "suno": "electric sitar"
+  },
+  {
+   "name": "Electric violin",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead",
+   "range": "",
+   "sound": "Solid-body violin, smooth or distorted.",
+   "genres": "fusion, rock, electronic",
+   "suno": "electric violin"
+  },
+  {
+   "name": "Guitar synthesizer",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Guitar playing drives synth sounds.",
+   "genres": "fusion, eighties rock",
+   "suno": "guitar synth"
+  },
+  {
+   "name": "Talk box",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Instrument tone shaped by the player's mouth.",
+   "genres": "funk, G-funk, rock",
+   "suno": "talk box"
+  },
+  {
+   "name": "Vocoder",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead, harmony, effect",
+   "range": "",
+   "sound": "Voice shapes a synth into a robot choir.",
+   "genres": "electro, disco, funk",
+   "suno": "vocoder, robot vocals"
+  },
+  {
+   "name": "Wind controller (EWI)",
+   "group": "Electronic",
+   "subgroup": "Amplified or processed sound",
+   "role": "lead",
+   "range": "",
+   "sound": "Breath-played electronic sax-like voice.",
+   "genres": "fusion, anime, city pop",
+   "suno": "EWI, wind synth"
+  },
+  {
+   "name": "Access Virus",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "lead, bass",
+   "range": "",
+   "sound": "Hard, polished virtual analog.",
+   "genres": "trance, industrial",
+   "suno": "trance synth lead"
+  },
+  {
+   "name": "ARP 2600",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "effect, lead",
+   "range": "",
+   "sound": "Semi-modular bleeps and droid-like noises.",
+   "genres": "sci-fi, electronic",
+   "suno": "ARP 2600, sci-fi bleeps"
+  },
+  {
+   "name": "ARP Odyssey",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "lead, bass",
+   "range": "",
+   "sound": "Sharp, biting two-voice analog.",
+   "genres": "funk, post-punk",
+   "suno": "ARP Odyssey lead"
+  },
+  {
+   "name": "Fairlight CMI",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "effect, harmony",
+   "range": "",
+   "sound": "Grainy early sampler with breathy voices.",
+   "genres": "art pop, eighties",
+   "suno": "Fairlight samples"
+  },
+  {
+   "name": "Korg M1",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "harmony, bass",
+   "range": "",
+   "sound": "Famous digital piano and organ presets of house.",
+   "genres": "house, nineties pop",
+   "suno": "M1 house piano, M1 organ"
+  },
+  {
+   "name": "Korg MS-20",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "bass, effect",
+   "range": "",
+   "sound": "Aggressive, screaming filter.",
+   "genres": "electro, industrial",
+   "suno": "MS-20, gritty analog"
+  },
+  {
+   "name": "microKorg",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "lead, bass, effect",
+   "range": "",
+   "sound": "Small synth with a built-in vocoder.",
+   "genres": "indie, electro",
+   "suno": "microKorg synth"
+  },
+  {
+   "name": "Minimoog",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "bass, lead",
+   "range": "",
+   "sound": "Fat single-note analog with a famous filter.",
+   "genres": "funk, progressive rock, electro",
+   "suno": "Minimoog, fat Moog lead"
+  },
+  {
+   "name": "Nord Lead",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "lead",
+   "range": "",
+   "sound": "Bright, punchy red virtual analog.",
+   "genres": "dance pop, electro",
+   "suno": "electro synth lead"
+  },
+  {
+   "name": "Oberheim OB-X",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Wide, brassy, bold analog chords.",
+   "genres": "arena rock, synth funk",
+   "suno": "Oberheim brass"
+  },
+  {
+   "name": "Roland D-50",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, lead",
+   "range": "",
+   "sound": "Breathy digital pads with sampled attacks.",
+   "genres": "late eighties pop, new age",
+   "suno": "D-50 pads"
+  },
+  {
+   "name": "Roland Juno-106",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, bass",
+   "range": "",
+   "sound": "Smooth chorused analog with solid bass.",
+   "genres": "house, synth-pop",
+   "suno": "Juno 106 chords"
+  },
+  {
+   "name": "Roland Juno-60",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Lush, chorused, friendly analog chords.",
+   "genres": "synth-pop, indie, synthwave",
+   "suno": "Juno pads, dreamy synth"
+  },
+  {
+   "name": "Roland Jupiter-8",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, lead, harmony",
+   "range": "",
+   "sound": "Big, expensive-sounding analog polysynth.",
+   "genres": "eighties pop",
+   "suno": "Jupiter-8 synths"
+  },
+  {
+   "name": "Roland TB-303",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "bass",
+   "range": "",
+   "sound": "Little silver box behind the squelching acid line.",
+   "genres": "acid house, techno",
+   "suno": "TB-303, acid"
+  },
+  {
+   "name": "Sequential Prophet-5",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Rich polyphonic analog brass and pads.",
+   "genres": "new wave, film scores",
+   "suno": "Prophet-5 pads"
+  },
+  {
+   "name": "Synclavier",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "effect, pad",
+   "range": "",
+   "sound": "Glossy early digital workstation.",
+   "genres": "eighties pop, film",
+   "suno": "Synclavier"
+  },
+  {
+   "name": "Yamaha CS-80",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "pad, lead",
+   "range": "",
+   "sound": "Expressive cinematic swells.",
+   "genres": "film scores, ambient",
+   "suno": "CS-80 brass, Vangelis-style synths"
+  },
+  {
+   "name": "Yamaha DX7",
+   "group": "Electronic",
+   "subgroup": "Classic synth hardware",
+   "role": "harmony, bass",
+   "range": "",
+   "sound": "Glassy digital electric pianos and bells.",
+   "genres": "eighties ballads, city pop",
+   "suno": "DX7 electric piano"
+  },
+  {
+   "name": "Roland CR-78",
+   "group": "Electronic",
+   "subgroup": "Drum machine (analog circuits)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Soft, quaint preset rhythms.",
+   "genres": "new wave, synth-pop",
+   "suno": "CR-78 drum machine"
+  },
+  {
+   "name": "Roland TR-606",
+   "group": "Electronic",
+   "subgroup": "Drum machine (analog circuits)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Thin, ticky pocket-size analog kit.",
+   "genres": "acid, electro",
+   "suno": "TR-606 drum machine"
+  },
+  {
+   "name": "Roland TR-808",
+   "group": "Electronic",
+   "subgroup": "Drum machine (analog circuits)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Booming kick, snappy claps and ticking cowbell.",
+   "genres": "hip hop, trap, electro, Miami bass",
+   "suno": "808 drums, TR-808"
+  },
+  {
+   "name": "Roland TR-909",
+   "group": "Electronic",
+   "subgroup": "Drum machine (analog circuits)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Hard punchy kick with bright sampled hats.",
+   "genres": "house, techno, trance",
+   "suno": "909 drums, four-on-the-floor"
+  },
+  {
+   "name": "Akai MPC",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Pad sampler with a swinging, chopped feel.",
+   "genres": "hip hop, lo-fi, R&B",
+   "suno": "MPC beat, chopped samples, swung drums"
+  },
+  {
+   "name": "E-mu SP-1200",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Gritty, crunchy short samples.",
+   "genres": "golden age hip hop, boom bap",
+   "suno": "SP-1200, boom bap drums"
+  },
+  {
+   "name": "Linn LM-1",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "First famous sampled drum computer, tight and punchy.",
+   "genres": "synth funk, synth-pop",
+   "suno": "LM-1 drums"
+  },
+  {
+   "name": "LinnDrum",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Crisp sampled drums that define eighties pop.",
+   "genres": "eighties pop, synth funk",
+   "suno": "LinnDrum, gated eighties drums"
+  },
+  {
+   "name": "Oberheim DMX",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Hard, compressed early sampled hits.",
+   "genres": "old school hip hop, electro",
+   "suno": "DMX drum machine, old school hip hop beat"
+  },
+  {
+   "name": "Roland TR-707",
+   "group": "Electronic",
+   "subgroup": "Drum machine (digital samples)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Clean digital kit with a flat punch.",
+   "genres": "early house, pop",
+   "suno": "TR-707 drums"
+  },
+  {
+   "name": "808 clap",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion",
+   "range": "",
+   "sound": "Wide, papery group clap.",
+   "genres": "hip hop, electro",
+   "suno": "808 claps"
+  },
+  {
+   "name": "808 cowbell",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, lead",
+   "range": "",
+   "sound": "Hollow tuned clank, often played as a melody.",
+   "genres": "phonk, electro, Miami bass",
+   "suno": "cowbell melody, phonk cowbell"
+  },
+  {
+   "name": "808 hi-hats",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Sizzling ticks, often in fast rolls.",
+   "genres": "trap, drill",
+   "suno": "rapid hi-hat rolls, trap hats"
+  },
+  {
+   "name": "808 kick",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, bass",
+   "range": "",
+   "sound": "Deep round boom with a long tail.",
+   "genres": "trap, hip hop, electro",
+   "suno": "booming 808 kick"
+  },
+  {
+   "name": "909 kick",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Tight thud that drives dance floors.",
+   "genres": "house, techno",
+   "suno": "pounding 909 kick"
+  },
+  {
+   "name": "909 open hat",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Bright splash on the offbeat.",
+   "genres": "house, techno",
+   "suno": "offbeat open hats"
+  },
+  {
+   "name": "Electronic toms",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Pew-like descending synth toms.",
+   "genres": "disco, eighties",
+   "suno": "Simmons electronic toms"
+  },
+  {
+   "name": "Gated snare",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion",
+   "range": "",
+   "sound": "Huge reverb snare cut off sharply.",
+   "genres": "eighties pop, synthwave",
+   "suno": "gated reverb snare"
+  },
+  {
+   "name": "Rimshot click",
+   "group": "Electronic",
+   "subgroup": "Drum machine sounds",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Short dry tick.",
+   "genres": "reggaeton, R&B, lo-fi",
+   "suno": "rim clicks"
+  },
+  {
+   "name": "Ondes Martenot",
+   "group": "Electronic",
+   "subgroup": "Played by hand movement or ribbon",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Ghostly gliding electronic voice.",
+   "genres": "classical, film",
+   "suno": "ondes Martenot"
+  },
+  {
+   "name": "Ribbon synth",
+   "group": "Electronic",
+   "subgroup": "Played by hand movement or ribbon",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Smooth slides from a finger on a strip.",
+   "genres": "electronic, experimental",
+   "suno": "ribbon synth glides"
+  },
+  {
+   "name": "Stylophone",
+   "group": "Electronic",
+   "subgroup": "Played by hand movement or ribbon",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Buzzy pocket synth played with a stylus.",
+   "genres": "novelty, glam, lo-fi",
+   "suno": "Stylophone"
+  },
+  {
+   "name": "Theremin",
+   "group": "Electronic",
+   "subgroup": "Played by hand movement or ribbon",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Eerie gliding wail played without touching.",
+   "genres": "sci-fi, horror, exotica",
+   "suno": "theremin"
+  },
+  {
+   "name": "Chopped breakbeat",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Old drum break cut up and rearranged.",
+   "genres": "jungle, drum and bass, big beat",
+   "suno": "breakbeats, Amen break"
+  },
+  {
+   "name": "Chopped vocal sample",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "effect, lead",
+   "range": "",
+   "sound": "Tiny voice slices played like an instrument.",
+   "genres": "future bass, garage, house",
+   "suno": "vocal chops"
+  },
+  {
+   "name": "Electronic drum kit",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Pads hit with sticks that trigger samples.",
+   "genres": "pop, practice, live shows",
+   "suno": "electronic drums"
+  },
+  {
+   "name": "Groovebox",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "rhythm, bass",
+   "range": "",
+   "sound": "All-in-one box for looping drums and synths.",
+   "genres": "techno, live electronica",
+   "suno": "groovebox loops"
+  },
+  {
+   "name": "Sampler",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "effect, harmony, rhythm",
+   "range": "",
+   "sound": "Plays back any recording at any pitch.",
+   "genres": "hip hop, electronic, pop",
+   "suno": "sampled loops"
+  },
+  {
+   "name": "Turntable scratching",
+   "group": "Electronic",
+   "subgroup": "Sampling and playback",
+   "role": "effect, rhythm",
+   "range": "",
+   "sound": "Record pushed back and forth into chirps.",
+   "genres": "hip hop, turntablism",
+   "suno": "turntable scratches"
+  },
+  {
+   "name": "808 sub bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass",
+   "range": "",
+   "sound": "Long booming kick tail tuned to play notes.",
+   "genres": "trap, drill, hip hop",
+   "suno": "808 bass, heavy 808s, sliding 808"
+  },
+  {
+   "name": "Acid bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass, lead",
+   "range": "",
+   "sound": "Squelchy, resonant sliding line.",
+   "genres": "acid house, acid techno",
+   "suno": "acid bassline, 303 squelch"
+  },
+  {
+   "name": "Donk bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass, rhythm",
+   "range": "",
+   "sound": "Bouncy, hollow metallic bonk.",
+   "genres": "UK bounce, hard dance",
+   "suno": "donk bass"
+  },
+  {
+   "name": "FM slap bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass",
+   "range": "",
+   "sound": "Snappy digital bass with a metallic click.",
+   "genres": "city pop, eighties pop",
+   "suno": "FM bass"
+  },
+  {
+   "name": "Growl bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass, effect",
+   "range": "",
+   "sound": "Snarling, talking distorted bass.",
+   "genres": "riddim, brostep",
+   "suno": "growl bass"
+  },
+  {
+   "name": "Log drum bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass, rhythm",
+   "range": "",
+   "sound": "Pitched, knocking synth drum used as bass.",
+   "genres": "amapiano",
+   "suno": "log drum, amapiano log drum"
+  },
+  {
+   "name": "Moog bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass",
+   "range": "",
+   "sound": "Fat, round analog punch.",
+   "genres": "funk, disco, synth-pop",
+   "suno": "Moog bass"
+  },
+  {
+   "name": "Reese bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass",
+   "range": "",
+   "sound": "Detuned, growling, moving low end.",
+   "genres": "drum and bass, jungle",
+   "suno": "Reese bass"
+  },
+  {
+   "name": "Sub bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass",
+   "range": "",
+   "sound": "Pure low tone felt more than heard.",
+   "genres": "dubstep, garage, hip hop",
+   "suno": "deep sub bass"
+  },
+  {
+   "name": "Wobble bass",
+   "group": "Electronic",
+   "subgroup": "Synth bass sounds",
+   "role": "bass, effect",
+   "range": "",
+   "sound": "Filter pulsing in rhythm so the bass says wub.",
+   "genres": "dubstep",
+   "suno": "wobble bass"
+  },
+  {
+   "name": "Arpeggiator",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Chords rippled one note at a time automatically.",
+   "genres": "synthwave, trance, ambient",
+   "suno": "arpeggiated synth"
+  },
+  {
+   "name": "Chord stab (house organ)",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Percussive organ-like house chords.",
+   "genres": "house, garage",
+   "suno": "organ house stabs"
+  },
+  {
+   "name": "Hoover",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Nasty swooping rave roar.",
+   "genres": "hardcore rave, hardstyle",
+   "suno": "hoover synth"
+  },
+  {
+   "name": "Orchestra hit",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "effect, rhythm",
+   "range": "",
+   "sound": "Sampled orchestra crash used as one note.",
+   "genres": "eighties pop, new jack swing",
+   "suno": "orchestra hit"
+  },
+  {
+   "name": "Rave stab",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "rhythm, effect",
+   "range": "",
+   "sound": "Short, hard chord hit.",
+   "genres": "rave, house, jungle",
+   "suno": "rave stabs"
+  },
+  {
+   "name": "Saw lead",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead",
+   "range": "",
+   "sound": "Bright, buzzy, cutting melody voice.",
+   "genres": "synthwave, EDM",
+   "suno": "sawtooth lead"
+  },
+  {
+   "name": "Square lead",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead",
+   "range": "",
+   "sound": "Hollow, retro, game-like melody voice.",
+   "genres": "synth-pop, chiptune",
+   "suno": "square wave lead"
+  },
+  {
+   "name": "Supersaw",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Huge stack of detuned saw waves.",
+   "genres": "trance, big room, future bass",
+   "suno": "supersaw, euphoric synth"
+  },
+  {
+   "name": "Synth bell",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead",
+   "range": "",
+   "sound": "Cold, chiming electronic bell.",
+   "genres": "trap, cloud rap, pop",
+   "suno": "synth bells"
+  },
+  {
+   "name": "Synth brass",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Big brassy swells and stabs.",
+   "genres": "eighties pop, funk",
+   "suno": "synth brass"
+  },
+  {
+   "name": "Synth pluck",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Short, bouncy, quickly fading notes.",
+   "genres": "house, tropical, K-pop",
+   "suno": "plucky synth"
+  },
+  {
+   "name": "Whistle lead",
+   "group": "Electronic",
+   "subgroup": "Synth lead and chord sounds",
+   "role": "lead",
+   "range": "",
+   "sound": "Thin, sliding high whine.",
+   "genres": "West Coast hip hop, G-funk",
+   "suno": "whining synth lead, G-funk whistle"
+  },
+  {
+   "name": "Air horn",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Loud sampled party blast.",
+   "genres": "dancehall, DJ mixes",
+   "suno": "air horn, dancehall siren"
+  },
+  {
+   "name": "Choir pad",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "pad",
+   "range": "",
+   "sound": "Airy artificial voices.",
+   "genres": "trance, ambient, cinematic",
+   "suno": "choir pad"
+  },
+  {
+   "name": "Downlifter",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Falling sweep after a big hit.",
+   "genres": "EDM, pop",
+   "suno": "downlifter"
+  },
+  {
+   "name": "Drone",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "pad",
+   "range": "",
+   "sound": "One sustained tone that slowly shifts.",
+   "genres": "ambient, horror, meditation",
+   "suno": "drone, dark drone"
+  },
+  {
+   "name": "Dub siren",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Whooping echoing siren.",
+   "genres": "dub, reggae, jungle",
+   "suno": "dub siren"
+  },
+  {
+   "name": "Impact boom",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Cinematic slam for section changes.",
+   "genres": "trailer, EDM",
+   "suno": "cinematic impacts"
+  },
+  {
+   "name": "Laser zap",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Quick falling pew sound.",
+   "genres": "electro, disco, game",
+   "suno": "laser zaps"
+  },
+  {
+   "name": "Riser",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Rising sweep that builds tension.",
+   "genres": "EDM, pop, trailer",
+   "suno": "riser, build-up"
+  },
+  {
+   "name": "Sub drop",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect, bass",
+   "range": "",
+   "sound": "Deep pitch fall into silence or the drop.",
+   "genres": "EDM, trap",
+   "suno": "sub drop"
+  },
+  {
+   "name": "Synth strings",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Vintage electronic imitation of an orchestra.",
+   "genres": "disco, synth-pop, G-funk",
+   "suno": "synth strings, string machine"
+  },
+  {
+   "name": "Vinyl crackle",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Dusty record noise.",
+   "genres": "lo-fi, boom bap",
+   "suno": "vinyl crackle, lo-fi"
+  },
+  {
+   "name": "Warm synth pad",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "pad",
+   "range": "",
+   "sound": "Soft, slow chords filling the background.",
+   "genres": "ambient, pop, synthwave",
+   "suno": "warm pad, lush pads"
+  },
+  {
+   "name": "White noise sweep",
+   "group": "Electronic",
+   "subgroup": "Synth pad and effect sounds",
+   "role": "effect",
+   "range": "",
+   "sound": "Whooshing wind of filtered hiss.",
+   "genres": "house, trance",
+   "suno": "noise sweeps"
+  },
+  {
+   "name": "Additive synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "pad, effect",
+   "range": "",
+   "sound": "Built from many pure tones, organ-like and crystalline.",
+   "genres": "experimental, ambient",
+   "suno": "additive synth, harmonic textures"
+  },
+  {
+   "name": "Analog synthesizer",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "bass, lead, pad",
+   "range": "",
+   "sound": "Electric circuits give warm, fat, slightly drifting tones.",
+   "genres": "synth-pop, synthwave, funk",
+   "suno": "analog synth, warm analog"
+  },
+  {
+   "name": "Chiptune sound chip",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "lead, bass, effect",
+   "range": "",
+   "sound": "Square-wave bleeps of old game consoles.",
+   "genres": "chiptune, video game, bitpop",
+   "suno": "chiptune, 8-bit"
+  },
+  {
+   "name": "Digital synthesizer",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "lead, pad, harmony",
+   "range": "",
+   "sound": "Precise, clean computed tones.",
+   "genres": "pop, electronic, eighties",
+   "suno": "digital synth"
+  },
+  {
+   "name": "FM synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "harmony, bass, lead",
+   "range": "",
+   "sound": "Glassy, metallic bells and punchy basses.",
+   "genres": "eighties pop, city pop, game music",
+   "suno": "FM synth, glassy FM bells"
+  },
+  {
+   "name": "Granular synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "pad, effect",
+   "range": "",
+   "sound": "Sound shattered into tiny grains that form clouds.",
+   "genres": "ambient, glitch, sound design",
+   "suno": "granular textures"
+  },
+  {
+   "name": "Modular synthesizer",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "effect, pad, lead",
+   "range": "",
+   "sound": "Patched modules make evolving bleeps and textures.",
+   "genres": "ambient, experimental, Berlin school",
+   "suno": "modular synth, evolving sequences"
+  },
+  {
+   "name": "Physical modeling synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Computed imitations of plucked, blown or struck objects.",
+   "genres": "experimental, electronic",
+   "suno": "physical modeling, synthetic pluck"
+  },
+  {
+   "name": "Vector synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "pad",
+   "range": "",
+   "sound": "Blends several waves into slowly shifting pads.",
+   "genres": "ambient, late eighties pop",
+   "suno": "vector synth pad"
+  },
+  {
+   "name": "Virtual analog synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "lead, pad, bass",
+   "range": "",
+   "sound": "Software-style copy of analog warmth with more voices.",
+   "genres": "trance, electroclash",
+   "suno": "virtual analog synth"
+  },
+  {
+   "name": "Wavetable synth",
+   "group": "Electronic",
+   "subgroup": "Synthesis method",
+   "role": "lead, bass, pad",
+   "range": "",
+   "sound": "Morphing, modern and sharp-edged.",
+   "genres": "EDM, dubstep, future bass",
+   "suno": "wavetable synth, morphing synth"
+  },
+  {
+   "name": "Clavinet",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "rhythm",
+   "range": "",
+   "sound": "Choppy, biting funk keys.",
+   "genres": "funk, soul, rock",
+   "suno": "clavinet, funky clav"
+  },
+  {
+   "name": "Combo organ",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Thin, cheesy transistor organ.",
+   "genres": "sixties garage, psychedelic, ska",
+   "suno": "Farfisa organ, combo organ"
+  },
+  {
+   "name": "Electric grand piano",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "harmony",
+   "range": "",
+   "sound": "Hard, bright stage piano with pickups.",
+   "genres": "arena pop, soft rock",
+   "suno": "electric grand piano"
+  },
+  {
+   "name": "Hammond organ",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "harmony, pad, bass",
+   "range": "",
+   "sound": "Gritty swirling electric organ.",
+   "genres": "gospel, blues rock, jazz, reggae",
+   "suno": "Hammond organ, B3 organ"
+  },
+  {
+   "name": "Mellotron",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "pad, lead",
+   "range": "",
+   "sound": "Wobbly tape recordings of strings, flutes and choirs.",
+   "genres": "progressive rock, psychedelic, dream pop",
+   "suno": "Mellotron, tape strings"
+  },
+  {
+   "name": "Rhodes electric piano",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "harmony, pad",
+   "range": "",
+   "sound": "Warm, bell-like and mellow.",
+   "genres": "neo soul, jazz fusion, lo-fi",
+   "suno": "Rhodes, warm electric piano"
+  },
+  {
+   "name": "Wurlitzer electric piano",
+   "group": "Keyboards",
+   "subgroup": "Electric (pickups and tonewheels)",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Reedier electric piano with a bark.",
+   "genres": "soul, classic pop, indie",
+   "suno": "Wurlitzer electric piano"
+  },
+  {
+   "name": "Accordion",
+   "group": "Keyboards",
+   "subgroup": "Free reeds pushed by bellows",
+   "role": "harmony, lead, rhythm",
+   "range": "",
+   "sound": "Breathing reedy chords.",
+   "genres": "polka, tango, French, folk",
+   "suno": "accordion, French accordion"
+  },
+  {
+   "name": "Bandoneon",
+   "group": "Keyboards",
+   "subgroup": "Free reeds pushed by bellows",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Dark, dramatic tango squeezebox.",
+   "genres": "tango",
+   "suno": "bandoneon, Argentine tango"
+  },
+  {
+   "name": "Button accordion",
+   "group": "Keyboards",
+   "subgroup": "Free reeds pushed by bellows",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Punchy diatonic squeezebox.",
+   "genres": "Irish, cajun, vallenato, norteno",
+   "suno": "button accordion, norteno accordion"
+  },
+  {
+   "name": "Concertina",
+   "group": "Keyboards",
+   "subgroup": "Free reeds pushed by bellows",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Small hexagonal squeezebox, bright and nimble.",
+   "genres": "sea shanty, Irish",
+   "suno": "concertina, sea shanty"
+  },
+  {
+   "name": "Harmonium",
+   "group": "Keyboards",
+   "subgroup": "Free reeds pushed by bellows",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Warm pumped reed drone.",
+   "genres": "Indian devotional, qawwali, indie",
+   "suno": "harmonium"
+  },
+  {
+   "name": "Barrel organ",
+   "group": "Keyboards",
+   "subgroup": "Pipes blown by wind",
+   "role": "harmony, effect",
+   "range": "",
+   "sound": "Cranked street organ with a mechanical lilt.",
+   "genres": "street music, waltz",
+   "suno": "barrel organ"
+  },
+  {
+   "name": "Calliope",
+   "group": "Keyboards",
+   "subgroup": "Pipes blown by wind",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Shrill steam-whistle fairground organ.",
+   "genres": "circus, carnival",
+   "suno": "calliope, carnival organ"
+  },
+  {
+   "name": "Pipe organ",
+   "group": "Keyboards",
+   "subgroup": "Pipes blown by wind",
+   "role": "pad, harmony, bass",
+   "range": "",
+   "sound": "Vast, majestic sustained air.",
+   "genres": "sacred, gothic, cinematic",
+   "suno": "church organ, pipe organ"
+  },
+  {
+   "name": "Harpsichord",
+   "group": "Keyboards",
+   "subgroup": "Plucked strings",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Sharp, glittering plucks with no loud or soft.",
+   "genres": "baroque, chamber pop",
+   "suno": "harpsichord"
+  },
+  {
+   "name": "Virginal",
+   "group": "Keyboards",
+   "subgroup": "Plucked strings",
+   "role": "harmony",
+   "range": "",
+   "sound": "Small, bright early harpsichord.",
+   "genres": "Renaissance",
+   "suno": "virginal, early keyboard"
+  },
+  {
+   "name": "Celesta",
+   "group": "Keyboards",
+   "subgroup": "Struck metal",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Soft, magical bell tones.",
+   "genres": "film, holiday, fantasy",
+   "suno": "celesta, magical bells"
+  },
+  {
+   "name": "Clavichord",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "harmony",
+   "range": "",
+   "sound": "Very quiet, intimate touch-sensitive keyboard.",
+   "genres": "baroque",
+   "suno": "clavichord"
+  },
+  {
+   "name": "Felt piano",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "harmony, pad",
+   "range": "",
+   "sound": "Muffled, soft piano with audible mechanics.",
+   "genres": "neoclassical, ambient",
+   "suno": "felt piano"
+  },
+  {
+   "name": "Grand piano",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "harmony, lead, rhythm",
+   "range": "A0-C8",
+   "sound": "Full, resonant hammered strings.",
+   "genres": "classical, jazz, pop, ballads",
+   "suno": "grand piano, emotive piano"
+  },
+  {
+   "name": "Honky-tonk piano",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Slightly out-of-tune saloon jangle.",
+   "genres": "ragtime, country, saloon",
+   "suno": "honky-tonk piano"
+  },
+  {
+   "name": "Toy piano",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Tinny, childlike plinks.",
+   "genres": "indie, horror, children's",
+   "suno": "toy piano"
+  },
+  {
+   "name": "Upright piano",
+   "group": "Keyboards",
+   "subgroup": "Struck strings",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Smaller, homely, slightly boxy piano.",
+   "genres": "indie, lo-fi, singer-songwriter",
+   "suno": "upright piano, intimate piano"
+  },
+  {
+   "name": "Jaw harp",
+   "group": "Percussion",
+   "subgroup": "Plucked tongues (lamellas)",
+   "role": "effect, rhythm",
+   "range": "",
+   "sound": "Twanging boing shaped by the mouth.",
+   "genres": "folk, comedy, Tuvan",
+   "suno": "jaw harp"
+  },
+  {
+   "name": "Kalimba",
+   "group": "Percussion",
+   "subgroup": "Plucked tongues (lamellas)",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Sweet, plinking thumb piano.",
+   "genres": "lo-fi, African, lullaby",
+   "suno": "kalimba, thumb piano"
+  },
+  {
+   "name": "Mbira",
+   "group": "Percussion",
+   "subgroup": "Plucked tongues (lamellas)",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Buzzing Shona thumb piano with cycling patterns.",
+   "genres": "Zimbabwean",
+   "suno": "mbira"
+  },
+  {
+   "name": "Music box",
+   "group": "Percussion",
+   "subgroup": "Plucked tongues (lamellas)",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Delicate mechanical plinks.",
+   "genres": "lullaby, horror, nostalgia",
+   "suno": "music box"
+  },
+  {
+   "name": "Cuica",
+   "group": "Percussion",
+   "subgroup": "Rubbed skin",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Friction drum that squeaks and whoops.",
+   "genres": "samba, funk",
+   "suno": "cuica"
+  },
+  {
+   "name": "Guiro",
+   "group": "Percussion",
+   "subgroup": "Scraped",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Ratchety scrape.",
+   "genres": "latin, cumbia",
+   "suno": "guiro"
+  },
+  {
+   "name": "Ratchet",
+   "group": "Percussion",
+   "subgroup": "Scraped",
+   "role": "effect",
+   "range": "",
+   "sound": "Loud wooden cranking clatter.",
+   "genres": "orchestra, comedy",
+   "suno": "ratchet noise"
+  },
+  {
+   "name": "Washboard",
+   "group": "Percussion",
+   "subgroup": "Scraped",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Scratchy clatter played with thimbles.",
+   "genres": "zydeco, skiffle, jug band",
+   "suno": "washboard rhythm"
+  },
+  {
+   "name": "Cabasa",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Scratchy metal-bead swirl.",
+   "genres": "latin, lounge",
+   "suno": "cabasa"
+  },
+  {
+   "name": "Caxixi",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion",
+   "range": "",
+   "sound": "Small basket rattle.",
+   "genres": "Brazilian",
+   "suno": "caxixi"
+  },
+  {
+   "name": "Flexatone",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "effect",
+   "range": "",
+   "sound": "Wobbly ghostly ping.",
+   "genres": "cartoon, avant-garde",
+   "suno": "flexatone"
+  },
+  {
+   "name": "Maracas",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Crisp seed rattle.",
+   "genres": "latin, rock and roll",
+   "suno": "maracas"
+  },
+  {
+   "name": "Rainstick",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "effect",
+   "range": "",
+   "sound": "Falling-rain trickle.",
+   "genres": "ambient, nature",
+   "suno": "rainstick"
+  },
+  {
+   "name": "Shaker",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Soft, steady grainy swish.",
+   "genres": "pop, folk, latin",
+   "suno": "shaker"
+  },
+  {
+   "name": "Shekere",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Beaded gourd with a loose rattle.",
+   "genres": "West African, afrobeat",
+   "suno": "shekere"
+  },
+  {
+   "name": "Sleigh bells",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Jingling winter bells.",
+   "genres": "holiday",
+   "suno": "sleigh bells"
+  },
+  {
+   "name": "Tambourine",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Jingling brightness on the beat.",
+   "genres": "pop, gospel, rock",
+   "suno": "tambourine"
+  },
+  {
+   "name": "Thunder sheet",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "effect",
+   "range": "",
+   "sound": "Rolling metal thunder.",
+   "genres": "theatre, film",
+   "suno": "thunder sheet"
+  },
+  {
+   "name": "Vibraslap",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "effect",
+   "range": "",
+   "sound": "Rattling buzz like a cartoon sting.",
+   "genres": "latin, funk",
+   "suno": "vibraslap"
+  },
+  {
+   "name": "Wind chimes",
+   "group": "Percussion",
+   "subgroup": "Shaken",
+   "role": "effect",
+   "range": "",
+   "sound": "Random glittering tinkles.",
+   "genres": "ambient, ballads",
+   "suno": "wind chimes, mark tree"
+  },
+  {
+   "name": "Balafon",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "West African wooden bars with buzzing gourds.",
+   "genres": "West African",
+   "suno": "balafon"
+  },
+  {
+   "name": "Church bells",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "effect",
+   "range": "",
+   "sound": "Large ringing bells with long overtones.",
+   "genres": "gothic, holiday, cinematic",
+   "suno": "church bells"
+  },
+  {
+   "name": "Crotales",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "effect",
+   "range": "",
+   "sound": "Tiny tuned discs with a piercing ping.",
+   "genres": "orchestra, ambient",
+   "suno": "crotales"
+  },
+  {
+   "name": "Gamelan",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Interlocking bronze gongs and bars that shimmer.",
+   "genres": "Javanese, Balinese, ambient",
+   "suno": "gamelan"
+  },
+  {
+   "name": "Glass harmonica",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "pad, effect",
+   "range": "",
+   "sound": "Eerie wet-glass tones.",
+   "genres": "classical, fantasy, horror",
+   "suno": "glass harmonica"
+  },
+  {
+   "name": "Glockenspiel",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "lead, effect",
+   "range": "G5-C8",
+   "sound": "Bright, tinkling metal bars.",
+   "genres": "orchestra, indie pop, holiday",
+   "suno": "glockenspiel, sparkling bells"
+  },
+  {
+   "name": "Handbells",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, effect",
+   "range": "",
+   "sound": "Choir of small hand-rung bells.",
+   "genres": "holiday, sacred",
+   "suno": "handbells"
+  },
+  {
+   "name": "Handpan",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, pad",
+   "range": "",
+   "sound": "Soft, singing tones tapped by hand.",
+   "genres": "meditation, ambient, busking",
+   "suno": "handpan"
+  },
+  {
+   "name": "Marimba",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, lead",
+   "range": "C2-C7",
+   "sound": "Round, warm wooden tones.",
+   "genres": "percussion ensemble, tropical pop, minimalism",
+   "suno": "marimba"
+  },
+  {
+   "name": "Singing bowl",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "pad, effect",
+   "range": "",
+   "sound": "Long humming ring when struck or rubbed.",
+   "genres": "meditation, ambient",
+   "suno": "singing bowls"
+  },
+  {
+   "name": "Steel tongue drum",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Mellow, bell-like slits in a steel shell.",
+   "genres": "meditation, lo-fi",
+   "suno": "tongue drum"
+  },
+  {
+   "name": "Steelpan",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Sunny, ringing hammered steel drum.",
+   "genres": "calypso, soca, tropical",
+   "suno": "steel drums, steelpan"
+  },
+  {
+   "name": "Tubular bells",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "effect",
+   "range": "C4-F5",
+   "sound": "Church-bell style tolls.",
+   "genres": "orchestra, gothic, holiday",
+   "suno": "tubular bells, chimes"
+  },
+  {
+   "name": "Vibraphone",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "harmony, lead",
+   "range": "F3-F6",
+   "sound": "Cool, shimmering metal with wobble.",
+   "genres": "jazz, lounge, lo-fi",
+   "suno": "vibraphone, vibes"
+  },
+  {
+   "name": "Xylophone",
+   "group": "Percussion",
+   "subgroup": "Struck bars and bells (tuned)",
+   "role": "lead",
+   "range": "F4-C8",
+   "sound": "Dry, bright wooden clicks.",
+   "genres": "orchestra, cartoon, ragtime",
+   "suno": "xylophone"
+  },
+  {
+   "name": "Acoustic drum kit",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Kick, snare and cymbals played by one drummer.",
+   "genres": "rock, pop, jazz, funk",
+   "suno": "live drums, acoustic drum kit"
+  },
+  {
+   "name": "Bata drums",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Sacred hourglass drums in interlocking parts.",
+   "genres": "Afro-Cuban, Yoruba",
+   "suno": "bata drums"
+  },
+  {
+   "name": "Bodhran",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Irish frame drum with a rolling pulse.",
+   "genres": "Irish, Celtic",
+   "suno": "bodhran"
+  },
+  {
+   "name": "Bongos",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Small, high, chattering hand drums.",
+   "genres": "latin, lounge, funk",
+   "suno": "bongos"
+  },
+  {
+   "name": "Brushed snare",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Soft swishing sweeps on the drum head.",
+   "genres": "jazz, ballads",
+   "suno": "brushed drums"
+  },
+  {
+   "name": "Concert bass drum",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Huge, soft-edged boom.",
+   "genres": "orchestra, film, marching",
+   "suno": "orchestral bass drum"
+  },
+  {
+   "name": "Congas",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Warm open tones and slaps.",
+   "genres": "salsa, disco, funk, afrobeat",
+   "suno": "congas"
+  },
+  {
+   "name": "Daf",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Persian frame drum with jingling rings.",
+   "genres": "Persian, Sufi",
+   "suno": "daf"
+  },
+  {
+   "name": "Darbuka",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Crisp goblet drum with fast finger rolls.",
+   "genres": "Arabic, Turkish, belly dance",
+   "suno": "darbuka"
+  },
+  {
+   "name": "Dhol",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Loud barrel drum with a swinging stick beat.",
+   "genres": "bhangra, Punjabi",
+   "suno": "dhol, bhangra drums"
+  },
+  {
+   "name": "Dholak",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Bouncy two-headed hand drum.",
+   "genres": "Bollywood, folk",
+   "suno": "dholak"
+  },
+  {
+   "name": "Djembe",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Goblet drum with deep bass and sharp slaps.",
+   "genres": "West African, world",
+   "suno": "djembe"
+  },
+  {
+   "name": "Dunun",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, bass",
+   "range": "",
+   "sound": "Low stick drums carrying the groove under djembes.",
+   "genres": "West African",
+   "suno": "dunun drums"
+  },
+  {
+   "name": "Frame drum",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Wide, shallow drum with a soft boom.",
+   "genres": "folk, ritual, ambient",
+   "suno": "frame drum"
+  },
+  {
+   "name": "Kick drum",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Low thump that marks the pulse.",
+   "genres": "nearly all band music",
+   "suno": "punchy kick drum"
+  },
+  {
+   "name": "Mridangam",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Double-headed South Indian drum.",
+   "genres": "Carnatic",
+   "suno": "mridangam"
+  },
+  {
+   "name": "Octoban",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Tall, narrow tuned toms with a pointed tone.",
+   "genres": "progressive rock",
+   "suno": "octobans"
+  },
+  {
+   "name": "Pandeiro",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Brazilian tambourine that acts as a mini kit.",
+   "genres": "samba, choro, bossa",
+   "suno": "pandeiro"
+  },
+  {
+   "name": "Riq",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Arabic tambourine played with fine finger detail.",
+   "genres": "Arabic classical",
+   "suno": "riq"
+  },
+  {
+   "name": "Snare drum",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Sharp crack with a rattly buzz.",
+   "genres": "rock, pop, marching",
+   "suno": "snappy snare, snare rolls"
+  },
+  {
+   "name": "Surdo",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, bass",
+   "range": "",
+   "sound": "Deep samba bass drum.",
+   "genres": "samba, batucada",
+   "suno": "surdo, batucada"
+  },
+  {
+   "name": "Tabla",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Pair of Indian hand drums with pitched, bouncing bass.",
+   "genres": "Hindustani, fusion, lo-fi",
+   "suno": "tabla"
+  },
+  {
+   "name": "Taiko",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Massive Japanese drums with thunderous hits.",
+   "genres": "Japanese, epic trailer",
+   "suno": "taiko drums"
+  },
+  {
+   "name": "Talking drum",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, lead",
+   "range": "",
+   "sound": "Squeezed drum whose pitch bends like speech.",
+   "genres": "West African, juju, afrobeat",
+   "suno": "talking drum"
+  },
+  {
+   "name": "Tambora",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Driving two-headed drum of merengue.",
+   "genres": "merengue, banda",
+   "suno": "tambora"
+  },
+  {
+   "name": "Timbales",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Ringing metal-shelled drums with rim clicks.",
+   "genres": "salsa, mambo",
+   "suno": "timbales"
+  },
+  {
+   "name": "Timpani",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion, effect",
+   "range": "D2-C4",
+   "sound": "Tuned kettle drums that rumble and boom.",
+   "genres": "orchestra, epic film",
+   "suno": "timpani rolls"
+  },
+  {
+   "name": "Tom-toms",
+   "group": "Percussion",
+   "subgroup": "Struck skin (drums)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Round, booming drums used for fills.",
+   "genres": "rock, tribal",
+   "suno": "thundering toms"
+  },
+  {
+   "name": "Agogo bells",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Two-pitch metal bells.",
+   "genres": "samba, afrobeat",
+   "suno": "agogo bells"
+  },
+  {
+   "name": "Anvil",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "effect",
+   "range": "",
+   "sound": "Harsh metal clang.",
+   "genres": "industrial, film",
+   "suno": "anvil hits"
+  },
+  {
+   "name": "Cajon",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Box drum that sounds like a small kit.",
+   "genres": "flamenco, unplugged pop",
+   "suno": "cajon"
+  },
+  {
+   "name": "Castanets",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Rapid wooden clacks.",
+   "genres": "flamenco, Spanish",
+   "suno": "castanets"
+  },
+  {
+   "name": "China cymbal",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Trashy, harsh crash.",
+   "genres": "metal",
+   "suno": "china cymbal"
+  },
+  {
+   "name": "Claves",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Two sticks that click the latin pattern.",
+   "genres": "salsa, son, rumba",
+   "suno": "claves, clave rhythm"
+  },
+  {
+   "name": "Cowbell",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Clunky metal tick.",
+   "genres": "rock, latin, funk",
+   "suno": "cowbell"
+  },
+  {
+   "name": "Crash cymbal",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Splashy explosion for big moments.",
+   "genres": "rock, pop, orchestra",
+   "suno": "cymbal crashes"
+  },
+  {
+   "name": "Finger cymbals",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, effect",
+   "range": "",
+   "sound": "Tiny ringing zings.",
+   "genres": "belly dance, meditation",
+   "suno": "finger cymbals"
+  },
+  {
+   "name": "Finger snaps",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Dry, casual clicks.",
+   "genres": "doo-wop, jazz, pop",
+   "suno": "finger snaps"
+  },
+  {
+   "name": "Foot stomps",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Heavy wooden-floor thuds.",
+   "genres": "folk, stomp rock, gospel",
+   "suno": "stomps and claps"
+  },
+  {
+   "name": "Gong",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "effect",
+   "range": "",
+   "sound": "Deep, swelling metallic wash.",
+   "genres": "orchestra, Asian, cinematic",
+   "suno": "gong hit"
+  },
+  {
+   "name": "Handclaps",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Group claps on the backbeat.",
+   "genres": "pop, gospel, disco",
+   "suno": "handclaps"
+  },
+  {
+   "name": "Hi-hat",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Paired cymbals that tick or hiss.",
+   "genres": "pop, funk, jazz, trap",
+   "suno": "crisp hi-hats"
+  },
+  {
+   "name": "Ride cymbal",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Sustained ping that keeps time.",
+   "genres": "jazz, rock",
+   "suno": "ride cymbal swing"
+  },
+  {
+   "name": "Spoons",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Homemade clickety rhythm.",
+   "genres": "folk, old-time",
+   "suno": "playing spoons"
+  },
+  {
+   "name": "Temple blocks",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Rounded hollow clops.",
+   "genres": "jazz, cartoon",
+   "suno": "temple blocks"
+  },
+  {
+   "name": "Triangle",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Clean, high ting.",
+   "genres": "orchestra, forro, pop",
+   "suno": "triangle"
+  },
+  {
+   "name": "Woodblock",
+   "group": "Percussion",
+   "subgroup": "Struck solid (unpitched)",
+   "role": "percussion",
+   "range": "",
+   "sound": "Hollow dry knock.",
+   "genres": "orchestra, pop",
+   "suno": "woodblock"
+  },
+  {
+   "name": "Cello",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "bass, lead, harmony",
+   "range": "C2-A5",
+   "sound": "Rich and deep, close to a human voice.",
+   "genres": "classical, film, indie, neoclassical",
+   "suno": "cello, mournful cello"
+  },
+  {
+   "name": "Double bass",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "bass, rhythm",
+   "range": "E1-G4",
+   "sound": "Huge woody low end, bowed or plucked.",
+   "genres": "jazz, classical, rockabilly, bluegrass",
+   "suno": "upright bass, double bass"
+  },
+  {
+   "name": "Erhu",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Two-string Chinese fiddle with a crying, voice-like tone.",
+   "genres": "Chinese traditional, film, fusion",
+   "suno": "erhu, Chinese strings"
+  },
+  {
+   "name": "Fiddle",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, rhythm",
+   "range": "G3-A7",
+   "sound": "A violin played with rough, bouncy folk bowing.",
+   "genres": "country, bluegrass, Celtic, folk",
+   "suno": "fiddle, country fiddle, Irish fiddle"
+  },
+  {
+   "name": "Hardanger fiddle",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Norwegian fiddle whose extra strings shimmer on their own.",
+   "genres": "Nordic folk, film",
+   "suno": "hardanger fiddle"
+  },
+  {
+   "name": "Hurdy-gurdy",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Cranked wheel bows the strings, giving a buzzing drone.",
+   "genres": "medieval, folk metal, fantasy",
+   "suno": "hurdy-gurdy, medieval drone"
+  },
+  {
+   "name": "Igil",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Tuvan two-string fiddle, raw and hoarse.",
+   "genres": "Tuvan folk, world",
+   "suno": "igil, Tuvan fiddle"
+  },
+  {
+   "name": "Kamancheh",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Persian spike fiddle with a nasal, earthy tone.",
+   "genres": "Persian classical, Middle Eastern",
+   "suno": "kamancheh, Persian fiddle"
+  },
+  {
+   "name": "Morin khuur",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Mongolian horsehead fiddle with a breathy, galloping tone.",
+   "genres": "Mongolian folk, folk metal",
+   "suno": "morin khuur, horsehead fiddle"
+  },
+  {
+   "name": "Nyckelharpa",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Swedish keyed fiddle with a ringing, silvery echo.",
+   "genres": "Nordic folk, medieval, game soundtrack",
+   "suno": "nyckelharpa, Nordic folk strings"
+  },
+  {
+   "name": "Rebab",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Thin, reedy bowed lute heard from North Africa to Indonesia.",
+   "genres": "Middle Eastern, gamelan",
+   "suno": "rebab"
+  },
+  {
+   "name": "Sarangi",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Indian bowed instrument with ringing extra strings and a vocal cry.",
+   "genres": "Hindustani classical, Bollywood",
+   "suno": "sarangi, Indian bowed strings"
+  },
+  {
+   "name": "String section",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Many bowed players blending into a wide, lush sound.",
+   "genres": "film, pop, disco, soul",
+   "suno": "lush string section, sweeping strings"
+  },
+  {
+   "name": "Viola",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "harmony",
+   "range": "C3-E6",
+   "sound": "Darker and warmer than a violin.",
+   "genres": "classical, film, chamber pop",
+   "suno": "viola, warm inner strings"
+  },
+  {
+   "name": "Viola da gamba",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "harmony, bass",
+   "range": "",
+   "sound": "Soft, grainy old relative of the cello.",
+   "genres": "baroque, early music",
+   "suno": "viola da gamba, baroque consort"
+  },
+  {
+   "name": "Violin",
+   "group": "Strings",
+   "subgroup": "Bowed strings",
+   "role": "lead, harmony",
+   "range": "G3-A7",
+   "sound": "Bright, singing and able to slide between notes.",
+   "genres": "classical, folk, pop, film",
+   "suno": "violin, soaring violin melody"
+  },
+  {
+   "name": "Acoustic guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, harmony",
+   "range": "E2-E6",
+   "sound": "Woody, warm strumming or picking.",
+   "genres": "folk, pop, country, singer-songwriter",
+   "suno": "acoustic guitar, fingerpicked acoustic"
+  },
+  {
+   "name": "Appalachian dulcimer",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Gentle lap zither with a drone.",
+   "genres": "Appalachian folk, Americana",
+   "suno": "mountain dulcimer"
+  },
+  {
+   "name": "Autoharp",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Press a button and strum a full shimmering chord.",
+   "genres": "folk, country, indie",
+   "suno": "autoharp"
+  },
+  {
+   "name": "Baglama (saz)",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Long-necked Turkish lute, bright and ringing.",
+   "genres": "Turkish folk, Anatolian rock",
+   "suno": "saz, baglama"
+  },
+  {
+   "name": "Bajo sexto",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, bass",
+   "range": "",
+   "sound": "Twelve-string Mexican guitar with a thick strum.",
+   "genres": "norteno, tejano",
+   "suno": "bajo sexto"
+  },
+  {
+   "name": "Balalaika",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "",
+   "sound": "Triangular Russian lute with fast trembling strums.",
+   "genres": "Russian folk",
+   "suno": "balalaika"
+  },
+  {
+   "name": "Banjo",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "C3-C6",
+   "sound": "Bright, twangy and quick to die away.",
+   "genres": "bluegrass, country, folk",
+   "suno": "banjo, bluegrass banjo"
+  },
+  {
+   "name": "Baritone ukulele",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, harmony",
+   "range": "D3-A5",
+   "sound": "Deeper, mellower ukulele.",
+   "genres": "folk, indie",
+   "suno": "baritone ukulele"
+  },
+  {
+   "name": "Bass guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "bass",
+   "range": "E1-G4",
+   "sound": "Solid, punchy low notes that lock with the drums.",
+   "genres": "rock, pop, funk, most band music",
+   "suno": "electric bass, groovy bassline"
+  },
+  {
+   "name": "Bouzouki",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Greek lute with a crisp metallic sparkle.",
+   "genres": "Greek, Irish folk",
+   "suno": "bouzouki, Greek bouzouki"
+  },
+  {
+   "name": "Cavaquinho",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm",
+   "range": "",
+   "sound": "Small, sharp Brazilian strum.",
+   "genres": "samba, choro",
+   "suno": "cavaquinho, samba strings"
+  },
+  {
+   "name": "Celtic harp",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Smaller lever harp with a clear, folky ring.",
+   "genres": "Celtic, folk, fantasy",
+   "suno": "Celtic harp"
+  },
+  {
+   "name": "Charango",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm",
+   "range": "",
+   "sound": "Tiny Andean lute, bright and busy.",
+   "genres": "Andean folk",
+   "suno": "charango, Andean strings"
+  },
+  {
+   "name": "Classical guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "E2-B5",
+   "sound": "Soft, round nylon-string tone.",
+   "genres": "classical, bossa nova, latin",
+   "suno": "nylon-string guitar, classical guitar"
+  },
+  {
+   "name": "Cuatro",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm",
+   "range": "",
+   "sound": "Small four-string Latin guitar with snappy strumming.",
+   "genres": "Venezuelan folk, salsa",
+   "suno": "cuatro"
+  },
+  {
+   "name": "Dan bau",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Vietnamese one-string zither that bends like a voice.",
+   "genres": "Vietnamese traditional",
+   "suno": "dan bau, monochord"
+  },
+  {
+   "name": "Electric guitar (clean)",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, harmony",
+   "range": "E2-E5",
+   "sound": "Glassy, clear and bell-like.",
+   "genres": "pop, funk, indie, soul",
+   "suno": "clean electric guitar, chiming guitar"
+  },
+  {
+   "name": "Electric guitar (distorted)",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "E2-E5",
+   "sound": "Thick, aggressive and sustaining.",
+   "genres": "metal, punk, hard rock",
+   "suno": "distorted guitars, heavy riffs"
+  },
+  {
+   "name": "Electric guitar (overdriven)",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "E2-E5",
+   "sound": "Gritty and warm with natural breakup.",
+   "genres": "blues rock, classic rock, grunge",
+   "suno": "crunchy guitar, overdriven guitar"
+  },
+  {
+   "name": "Five-string bass",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "bass",
+   "range": "B0-G4",
+   "sound": "Electric bass with an extra very low string.",
+   "genres": "metal, gospel, modern R&B",
+   "suno": "deep five-string bass"
+  },
+  {
+   "name": "Flamenco guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "",
+   "sound": "Snappy, percussive nylon strings with fast rolls.",
+   "genres": "flamenco, latin, Spanish pop",
+   "suno": "flamenco guitar, Spanish guitar"
+  },
+  {
+   "name": "Fretless bass",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "bass, lead",
+   "range": "",
+   "sound": "Smooth, sliding, singing low tone.",
+   "genres": "jazz fusion, smooth jazz, ambient",
+   "suno": "fretless bass"
+  },
+  {
+   "name": "Fuzz guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Buzzy, broken and woolly.",
+   "genres": "psychedelic, stoner rock, garage",
+   "suno": "fuzz guitar, fuzzy riffs"
+  },
+  {
+   "name": "Gayageum",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Korean zither with soft, wavering notes.",
+   "genres": "Korean traditional, fusion",
+   "suno": "gayageum"
+  },
+  {
+   "name": "Guqin",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Very quiet Chinese zither with sliding, thoughtful notes.",
+   "genres": "Chinese classical, meditation",
+   "suno": "guqin"
+  },
+  {
+   "name": "Guzheng",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Chinese zither with cascading plucks and bends.",
+   "genres": "Chinese traditional, meditation",
+   "suno": "guzheng"
+  },
+  {
+   "name": "Harp",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, effect",
+   "range": "Cb1-G#7",
+   "sound": "Liquid plucks and sweeping glissandos.",
+   "genres": "classical, film, dreamy pop",
+   "suno": "harp, harp glissando"
+  },
+  {
+   "name": "Kanun",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Middle Eastern lap zither with glittering runs.",
+   "genres": "Arabic, Turkish",
+   "suno": "qanun, kanun"
+  },
+  {
+   "name": "Kora",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "West African harp-lute with flowing, interlocking patterns.",
+   "genres": "West African, world",
+   "suno": "kora"
+  },
+  {
+   "name": "Koto",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Crisp, elegant Japanese zither plucks.",
+   "genres": "Japanese traditional, lo-fi",
+   "suno": "koto, Japanese koto"
+  },
+  {
+   "name": "Lute",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Intimate, soft plucked tone from the Renaissance.",
+   "genres": "early music, medieval, fantasy",
+   "suno": "lute, renaissance lute"
+  },
+  {
+   "name": "Lyre",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "harmony",
+   "range": "",
+   "sound": "Small ancient hand harp, gentle and plain.",
+   "genres": "ancient, fantasy, game soundtrack",
+   "suno": "lyre, ancient lyre"
+  },
+  {
+   "name": "Mandolin",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "G3-E6",
+   "sound": "Small, sparkling, often rapidly trilled.",
+   "genres": "bluegrass, folk, Italian",
+   "suno": "mandolin, tremolo mandolin"
+  },
+  {
+   "name": "Ngoni",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "",
+   "sound": "Small, dry West African lute.",
+   "genres": "Mali blues, world",
+   "suno": "ngoni"
+  },
+  {
+   "name": "Oud",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Warm fretless Arabic lute with sliding ornaments.",
+   "genres": "Arabic, Turkish, desert themes",
+   "suno": "oud, Arabic oud"
+  },
+  {
+   "name": "Pipa",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Chinese lute with rapid rolls and sharp attacks.",
+   "genres": "Chinese traditional, film",
+   "suno": "pipa, Chinese lute"
+  },
+  {
+   "name": "Requinto",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Small high guitar for quick melodic fills.",
+   "genres": "bolero, regional Mexican",
+   "suno": "requinto guitar"
+  },
+  {
+   "name": "Resonator guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Metallic, honking tone from a metal cone, often slid.",
+   "genres": "delta blues, bluegrass, Americana",
+   "suno": "resonator guitar, dobro, slide guitar"
+  },
+  {
+   "name": "Sarod",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Fretless Indian lute, deeper and darker than sitar.",
+   "genres": "Hindustani classical",
+   "suno": "sarod"
+  },
+  {
+   "name": "Shamisen",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "",
+   "sound": "Sharp, slapping three-string Japanese lute.",
+   "genres": "Japanese folk, J-rock fusion",
+   "suno": "shamisen"
+  },
+  {
+   "name": "Sitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Buzzing, twanging Indian lute with a drone halo.",
+   "genres": "Indian classical, psychedelic rock",
+   "suno": "sitar, psychedelic sitar"
+  },
+  {
+   "name": "Slap bass",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "bass, rhythm",
+   "range": "",
+   "sound": "Thumb slaps and finger pops make a snapping funk bass.",
+   "genres": "funk, disco, city pop",
+   "suno": "slap bass, funky slap"
+  },
+  {
+   "name": "Steel guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Sliding, weeping sustained notes.",
+   "genres": "country, Hawaiian, ambient",
+   "suno": "pedal steel guitar, crying steel"
+  },
+  {
+   "name": "Surf guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "Wet spring reverb and rapid picking.",
+   "genres": "surf rock, spy themes",
+   "suno": "surf guitar, twangy reverb guitar"
+  },
+  {
+   "name": "Tanpura",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "pad",
+   "range": "",
+   "sound": "Endless shimmering drone under singers.",
+   "genres": "Indian classical, meditation",
+   "suno": "tanpura drone"
+  },
+  {
+   "name": "Tenor banjo",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm",
+   "range": "C3-C6",
+   "sound": "Short four-string banjo with a punchy strum.",
+   "genres": "Dixieland, Irish folk",
+   "suno": "tenor banjo, trad jazz banjo"
+  },
+  {
+   "name": "Tenor ukulele",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "G3-D6",
+   "sound": "Fuller ukulele with more sustain.",
+   "genres": "Hawaiian, indie",
+   "suno": "tenor ukulele"
+  },
+  {
+   "name": "Tres",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, lead",
+   "range": "",
+   "sound": "Cuban guitar with paired strings and a metallic bite.",
+   "genres": "son cubano, salsa",
+   "suno": "Cuban tres"
+  },
+  {
+   "name": "Twelve-string guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, harmony",
+   "range": "",
+   "sound": "Doubled strings give a jangly, chorus-like shimmer.",
+   "genres": "folk rock, classic rock, jangle pop",
+   "suno": "12-string guitar, jangly guitar"
+  },
+  {
+   "name": "Ukulele",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, harmony",
+   "range": "C4-A5",
+   "sound": "Light, cheerful little strum.",
+   "genres": "indie pop, Hawaiian, children's",
+   "suno": "ukulele, cheerful ukulele"
+  },
+  {
+   "name": "Veena",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "lead",
+   "range": "",
+   "sound": "South Indian lute with deep bends.",
+   "genres": "Carnatic",
+   "suno": "veena"
+  },
+  {
+   "name": "Wah guitar",
+   "group": "Strings",
+   "subgroup": "Plucked strings",
+   "role": "rhythm, effect",
+   "range": "",
+   "sound": "A pedal sweeps the tone so it says wah-wah.",
+   "genres": "funk, soul, psychedelic",
+   "suno": "wah-wah guitar, funk guitar"
+  },
+  {
+   "name": "Berimbau",
+   "group": "Strings",
+   "subgroup": "Struck strings",
+   "role": "rhythm",
+   "range": "",
+   "sound": "A struck single string on a bow that wobbles with a gourd.",
+   "genres": "capoeira, Brazilian",
+   "suno": "berimbau"
+  },
+  {
+   "name": "Cimbalom",
+   "group": "Strings",
+   "subgroup": "Struck strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Big concert dulcimer with a dramatic metallic clang.",
+   "genres": "Hungarian, gypsy, spy film",
+   "suno": "cimbalom"
+  },
+  {
+   "name": "Hammered dulcimer",
+   "group": "Strings",
+   "subgroup": "Struck strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Ringing, bell-like hits on many strings.",
+   "genres": "folk, Celtic, fantasy",
+   "suno": "hammered dulcimer"
+  },
+  {
+   "name": "Santur",
+   "group": "Strings",
+   "subgroup": "Struck strings",
+   "role": "harmony, lead",
+   "range": "",
+   "sound": "Persian hammered zither, shimmering and fast.",
+   "genres": "Persian classical",
+   "suno": "santur"
+  },
+  {
+   "name": "Autotuned vocals",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Pitch snapped hard into a glassy robot glide.",
+   "genres": "trap, pop, hyperpop",
+   "suno": "heavy autotune"
+  },
+  {
+   "name": "Backing vocals",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "harmony",
+   "range": "",
+   "sound": "Supporting oohs and aahs.",
+   "genres": "pop, soul, rock",
+   "suno": "layered harmonies, backing vocals"
+  },
+  {
+   "name": "Beatboxing",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "percussion, rhythm",
+   "range": "",
+   "sound": "Drum sounds made with the mouth.",
+   "genres": "hip hop, a cappella",
+   "suno": "beatbox"
+  },
+  {
+   "name": "Children's choir",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "harmony, effect",
+   "range": "",
+   "sound": "Pure, young unison voices.",
+   "genres": "holiday, film, pop",
+   "suno": "children's choir"
+  },
+  {
+   "name": "Choir",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "pad, harmony",
+   "range": "",
+   "sound": "Many voices in blended parts.",
+   "genres": "sacred, film, pop",
+   "suno": "choir, epic choir"
+  },
+  {
+   "name": "Gospel choir",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "harmony",
+   "range": "",
+   "sound": "Powerful, clapping call and response.",
+   "genres": "gospel, soul, pop",
+   "suno": "gospel choir"
+  },
+  {
+   "name": "Gregorian chant",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "pad",
+   "range": "",
+   "sound": "Plain unaccompanied sacred melody.",
+   "genres": "medieval, ambient",
+   "suno": "Gregorian chant"
+  },
+  {
+   "name": "Growled vocals",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Guttural low roar.",
+   "genres": "death metal",
+   "suno": "death growls"
+  },
+  {
+   "name": "Operatic singing",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead",
+   "range": "",
+   "sound": "Big trained voice with vibrato.",
+   "genres": "opera, symphonic metal",
+   "suno": "operatic vocals"
+  },
+  {
+   "name": "Rap",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Rhythmic spoken rhyme.",
+   "genres": "hip hop, trap, grime",
+   "suno": "rap vocals, rapping"
+  },
+  {
+   "name": "Scat singing",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead",
+   "range": "",
+   "sound": "Improvised nonsense syllables.",
+   "genres": "jazz, swing",
+   "suno": "scat singing"
+  },
+  {
+   "name": "Screaming vocals",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Harsh, shredded shouting.",
+   "genres": "metalcore, post-hardcore",
+   "suno": "screamed vocals"
+  },
+  {
+   "name": "Spoken word",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Talking over music.",
+   "genres": "poetry, ambient, post-rock",
+   "suno": "spoken word"
+  },
+  {
+   "name": "Throat singing",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "bass, effect",
+   "range": "",
+   "sound": "One singer produces a drone and a whistle tone.",
+   "genres": "Tuvan, Mongolian",
+   "suno": "throat singing"
+  },
+  {
+   "name": "Whisper vocals",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Close, breathy murmur.",
+   "genres": "bedroom pop, ASMR",
+   "suno": "whispered vocals"
+  },
+  {
+   "name": "Whistling",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead",
+   "range": "",
+   "sound": "A plain mouth whistle carrying the tune.",
+   "genres": "folk, western, indie pop",
+   "suno": "whistled melody"
+  },
+  {
+   "name": "Yodeling",
+   "group": "Voice",
+   "subgroup": "Singing and speaking styles",
+   "role": "lead",
+   "range": "",
+   "sound": "Fast flips between chest and head voice.",
+   "genres": "Alpine, country",
+   "suno": "yodel"
+  },
+  {
+   "name": "Alto",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "harmony, lead",
+   "range": "F3-F5",
+   "sound": "Low, rich female-range voice.",
+   "genres": "choral, soul, jazz",
+   "suno": "alto vocals, deep female vocals"
+  },
+  {
+   "name": "Baritone",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "lead",
+   "range": "A2-A4",
+   "sound": "Comfortable, warm middle male-range voice.",
+   "genres": "crooner, country, rock",
+   "suno": "baritone vocals, crooner"
+  },
+  {
+   "name": "Bass voice",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "bass, harmony",
+   "range": "E2-E4",
+   "sound": "Deepest singing voice.",
+   "genres": "choral, gospel, doo-wop",
+   "suno": "deep bass vocals"
+  },
+  {
+   "name": "Falsetto",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Light, high head-like voice.",
+   "genres": "disco, R&B, indie",
+   "suno": "falsetto vocals"
+  },
+  {
+   "name": "Mezzo-soprano",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "lead",
+   "range": "A3-A5",
+   "sound": "Warm middle-high voice.",
+   "genres": "opera, musical theatre, pop",
+   "suno": "mezzo-soprano vocals"
+  },
+  {
+   "name": "Soprano",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "lead",
+   "range": "C4-A5",
+   "sound": "Highest common singing voice, bright and soaring.",
+   "genres": "opera, choral, pop",
+   "suno": "soprano vocals"
+  },
+  {
+   "name": "Tenor",
+   "group": "Voice",
+   "subgroup": "Sung, by range",
+   "role": "lead",
+   "range": "C3-C5",
+   "sound": "High male-range voice.",
+   "genres": "opera, pop, gospel",
+   "suno": "tenor vocals"
+  },
+  {
+   "name": "Alto flute",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead, pad",
+   "range": "G3-G6",
+   "sound": "Lower, velvety flute.",
+   "genres": "film, jazz, ambient",
+   "suno": "alto flute"
+  },
+  {
+   "name": "Alto recorder",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "F4-G6",
+   "sound": "Rounder, sweet recorder.",
+   "genres": "baroque, medieval",
+   "suno": "alto recorder, baroque recorder"
+  },
+  {
+   "name": "Bansuri",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Warm Indian bamboo flute with smooth slides.",
+   "genres": "Indian classical, meditation",
+   "suno": "bansuri, Indian flute"
+  },
+  {
+   "name": "Bass flute",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "pad, effect",
+   "range": "C3-C6",
+   "sound": "Breathy, hushed low flute.",
+   "genres": "film, ambient",
+   "suno": "bass flute, breathy flute"
+  },
+  {
+   "name": "Bass recorder",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "bass, harmony",
+   "range": "F3-G5",
+   "sound": "Low, hooty recorder.",
+   "genres": "early music",
+   "suno": "bass recorder"
+  },
+  {
+   "name": "Dizi",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Chinese flute with a buzzy membrane sparkle.",
+   "genres": "Chinese traditional",
+   "suno": "dizi, Chinese flute"
+  },
+  {
+   "name": "Fife",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead, rhythm",
+   "range": "",
+   "sound": "Shrill military flute.",
+   "genres": "marching, historical",
+   "suno": "fife and drum"
+  },
+  {
+   "name": "Flute",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "C4-C7",
+   "sound": "Clear, airy and agile.",
+   "genres": "classical, film, pop, latin",
+   "suno": "flute, airy flute"
+  },
+  {
+   "name": "Fujara",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Very long Slovak overtone flute, deep and whispering.",
+   "genres": "Slovak folk, ambient",
+   "suno": "fujara"
+  },
+  {
+   "name": "Low whistle",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Haunting, breathy big whistle.",
+   "genres": "Celtic, fantasy, film",
+   "suno": "low whistle"
+  },
+  {
+   "name": "Native American flute",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Soft, lonely wooden flute.",
+   "genres": "new age, meditation",
+   "suno": "Native American flute"
+  },
+  {
+   "name": "Ney",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Very breathy Middle Eastern reed-pipe flute.",
+   "genres": "Persian, Turkish, Sufi",
+   "suno": "ney flute"
+  },
+  {
+   "name": "Ocarina",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Round, pure clay-pot whistle.",
+   "genres": "game soundtrack, folk, lo-fi",
+   "suno": "ocarina"
+  },
+  {
+   "name": "Pan flute",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Hollow, breathy tubes with a mountain echo.",
+   "genres": "Andean, new age",
+   "suno": "pan flute, pan pipes"
+  },
+  {
+   "name": "Piccolo",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead, effect",
+   "range": "D5-C8",
+   "sound": "Very high, piercing little flute.",
+   "genres": "marching band, classical, film",
+   "suno": "piccolo"
+  },
+  {
+   "name": "Quena",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Reedy Andean notched flute.",
+   "genres": "Andean folk",
+   "suno": "quena, Andean flute"
+  },
+  {
+   "name": "Shakuhachi",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead, effect",
+   "range": "",
+   "sound": "Japanese bamboo flute full of breath bursts and bends.",
+   "genres": "Japanese traditional, meditation, trap",
+   "suno": "shakuhachi"
+  },
+  {
+   "name": "Slide whistle",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "effect",
+   "range": "",
+   "sound": "Comic swooping whistle.",
+   "genres": "comedy, children's",
+   "suno": "slide whistle"
+  },
+  {
+   "name": "Soprano recorder",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "C5-D7",
+   "sound": "Simple, bright school-flute whistle.",
+   "genres": "early music, children's, folk",
+   "suno": "recorder"
+  },
+  {
+   "name": "Tenor recorder",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "harmony, lead",
+   "range": "C4-D6",
+   "sound": "Soft, mellow recorder.",
+   "genres": "early music",
+   "suno": "tenor recorder"
+  },
+  {
+   "name": "Tin whistle",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Bright, ornamented little whistle.",
+   "genres": "Irish, Celtic, film",
+   "suno": "tin whistle, penny whistle"
+  },
+  {
+   "name": "Xiao",
+   "group": "Woodwinds",
+   "subgroup": "Air blown over an edge (flutes)",
+   "role": "lead",
+   "range": "",
+   "sound": "Quiet, dark Chinese end-blown flute.",
+   "genres": "Chinese traditional, meditation",
+   "suno": "xiao flute"
+  },
+  {
+   "name": "Gaida",
+   "group": "Woodwinds",
+   "subgroup": "Bag-fed reed pipes",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Balkan bagpipe with a wild, nasal drive.",
+   "genres": "Balkan folk",
+   "suno": "gaida, Balkan bagpipe"
+  },
+  {
+   "name": "Great Highland bagpipes",
+   "group": "Woodwinds",
+   "subgroup": "Bag-fed reed pipes",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Loud, constant drone with a skirling melody.",
+   "genres": "Scottish, military, folk rock",
+   "suno": "bagpipes, Highland pipes"
+  },
+  {
+   "name": "Uilleann pipes",
+   "group": "Woodwinds",
+   "subgroup": "Bag-fed reed pipes",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Sweeter Irish pipes with expressive bends.",
+   "genres": "Irish, Celtic, film",
+   "suno": "uilleann pipes, Irish pipes"
+  },
+  {
+   "name": "Bassoon",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "bass, harmony",
+   "range": "Bb1-Eb5",
+   "sound": "Buzzy, woody, sometimes comic low voice.",
+   "genres": "classical, film, cartoon",
+   "suno": "bassoon"
+  },
+  {
+   "name": "Contrabassoon",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "bass",
+   "range": "Bb0-Bb3",
+   "sound": "Rumbling growl at the bottom of the orchestra.",
+   "genres": "classical, horror film",
+   "suno": "contrabassoon"
+  },
+  {
+   "name": "Duduk",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead, pad",
+   "range": "",
+   "sound": "Armenian reed pipe with a soft, aching moan.",
+   "genres": "Armenian, film, ambient",
+   "suno": "duduk"
+  },
+  {
+   "name": "English horn",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "E3-A5",
+   "sound": "Mellow, wistful lower oboe.",
+   "genres": "classical, film",
+   "suno": "cor anglais, English horn"
+  },
+  {
+   "name": "Oboe",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "Bb3-A6",
+   "sound": "Nasal, plaintive and focused.",
+   "genres": "classical, film",
+   "suno": "oboe"
+  },
+  {
+   "name": "Oboe d'amore",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "A3-E6",
+   "sound": "Gentler, warmer oboe.",
+   "genres": "baroque",
+   "suno": "oboe d'amore"
+  },
+  {
+   "name": "Shawm",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "",
+   "sound": "Loud, raw ancestor of the oboe.",
+   "genres": "medieval, Renaissance",
+   "suno": "shawm, medieval reeds"
+  },
+  {
+   "name": "Shehnai",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "",
+   "sound": "Indian wedding oboe, bright and wavering.",
+   "genres": "Indian classical, wedding",
+   "suno": "shehnai"
+  },
+  {
+   "name": "Suona",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "",
+   "sound": "Extremely loud, piercing Chinese horn-oboe.",
+   "genres": "Chinese festival, trap fusion",
+   "suno": "suona"
+  },
+  {
+   "name": "Zurna",
+   "group": "Woodwinds",
+   "subgroup": "Double reed",
+   "role": "lead",
+   "range": "",
+   "sound": "Blaring, nasal outdoor reed pipe.",
+   "genres": "Turkish, Balkan, wedding music",
+   "suno": "zurna"
+  },
+  {
+   "name": "Harmonica",
+   "group": "Woodwinds",
+   "subgroup": "Free reed (mouth blown)",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Wheezy, bendable blues voice.",
+   "genres": "blues, folk, country, rock",
+   "suno": "harmonica, blues harp"
+  },
+  {
+   "name": "Khaen",
+   "group": "Woodwinds",
+   "subgroup": "Free reed (mouth blown)",
+   "role": "harmony, rhythm",
+   "range": "",
+   "sound": "Lao bamboo mouth organ with pulsing chords.",
+   "genres": "Lao, Isan folk",
+   "suno": "khaen"
+  },
+  {
+   "name": "Melodica",
+   "group": "Woodwinds",
+   "subgroup": "Free reed (mouth blown)",
+   "role": "lead, harmony",
+   "range": "",
+   "sound": "Small blown keyboard with a reedy, nostalgic tone.",
+   "genres": "dub, reggae, indie",
+   "suno": "melodica, dub melodica"
+  },
+  {
+   "name": "Sheng",
+   "group": "Woodwinds",
+   "subgroup": "Free reed (mouth blown)",
+   "role": "harmony, pad",
+   "range": "",
+   "sound": "Chinese mouth organ playing glassy chords.",
+   "genres": "Chinese traditional",
+   "suno": "sheng"
+  },
+  {
+   "name": "Alto saxophone",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "lead",
+   "range": "Db3-Ab5",
+   "sound": "Bright, expressive and vocal.",
+   "genres": "jazz, pop, funk, city pop",
+   "suno": "alto sax, sax solo"
+  },
+  {
+   "name": "Baritone saxophone",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "bass, rhythm",
+   "range": "C2-Ab4",
+   "sound": "Gruff, punchy low sax.",
+   "genres": "funk, big band, ska, soul",
+   "suno": "baritone sax, honking bari sax"
+  },
+  {
+   "name": "Bass clarinet",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "bass, lead",
+   "range": "Db2-G5",
+   "sound": "Dark, round, slightly spooky low reed.",
+   "genres": "jazz, film, contemporary",
+   "suno": "bass clarinet"
+  },
+  {
+   "name": "Clarinet",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "lead, harmony",
+   "range": "D3-Bb6",
+   "sound": "Smooth, woody and able to wail.",
+   "genres": "classical, jazz, klezmer, swing",
+   "suno": "clarinet, klezmer clarinet"
+  },
+  {
+   "name": "E-flat clarinet",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "lead",
+   "range": "G3-Eb7",
+   "sound": "Small, shrill, cheeky clarinet.",
+   "genres": "wind band, klezmer, circus",
+   "suno": "E-flat clarinet, circus clarinet"
+  },
+  {
+   "name": "Soprano saxophone",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "lead",
+   "range": "Ab3-E6",
+   "sound": "Straight, piercing, snake-like sax.",
+   "genres": "smooth jazz, jazz",
+   "suno": "soprano sax"
+  },
+  {
+   "name": "Tenor saxophone",
+   "group": "Woodwinds",
+   "subgroup": "Single reed",
+   "role": "lead, harmony",
+   "range": "Ab2-Eb5",
+   "sound": "Husky, warm and smoky.",
+   "genres": "jazz, R&B, rock and roll, ska",
+   "suno": "tenor sax, smoky saxophone"
+  }
+ ]
+}
