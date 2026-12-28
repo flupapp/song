@@ -14,7 +14,9 @@ let logs: unknown[][] = [];
 const originalFetch = globalThis.fetch;
 const originalError = console.error;
 
-mock.module('$env/dynamic/private', () => ({ env: { NOW_PLAYING_API_KEY: 'test-key', ALLOWED_EMAIL: 'owner@example.com' } }));
+mock.module('$env/dynamic/private', () => ({
+	env: { NOW_PLAYING_API_KEY: 'test-key', ALLOWED_EMAIL: 'owner@example.com' }
+}));
 mock.module('$lib/auth', () => ({
 	auth: {
 		api: {
