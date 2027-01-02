@@ -179,16 +179,52 @@ function findMusicRelease(title: string, artist: string): Promise<PlatformResult
 	return search;
 }
 
-export async function pipedFetch(path: string): Promise<Response | null> {
+// Instances can answer 200 with a plain-text notice, so only a JSON body with `items` counts
+// as success. Failure reasons never include the body (parse error messages quote it).
+async function searchPiped(
+	encodedQuery: string,
+	filter: 'videos' | 'music_songs'
+): Promise<CandidateVideo[]> {
+	const failures: string[] = [];
 	for (const instance of PIPED_INSTANCES) {
 		try {
-			const res = await fetch(`${instance}${path}`, { signal: AbortSignal.timeout(5000) });
-			if (res.ok) return res;
-		} catch {
-			continue;
+			const res = await fetch(`${instance}/search?q=${encodedQuery}&filter=${filter}`, {
+				signal: AbortSignal.timeout(5000)
+			});
+			if (!res.ok) {
+				failures.push(`${instance} HTTP ${res.status}`);
+				continue;
+			}
+			const data = await res.json();
+			if (!Array.isArray(data?.items)) {
+				failures.push(`${instance} unexpected response shape`);
+				continue;
+			}
+			const candidates: CandidateVideo[] = [];
+			const limit = Math.min(data.items.length, 10);
+			for (let i = 0; i < limit; i++) {
+				const item = data.items[i];
+				if (typeof item?.url !== 'string' || typeof item.title !== 'string') continue;
+				// An absent uploader stays undefined; a present non-string one would crash videoRecording().
+				const uploader = item.uploaderName ?? undefined;
+				if (uploader !== undefined && typeof uploader !== 'string') continue;
+				const id = extractVideoId(item.url);
+				if (!id) continue;
+				candidates.push({
+					id,
+					title: item.title,
+					uploader,
+					thumbnailUrl: typeof item.thumbnail === 'string' ? item.thumbnail : undefined
+				});
+			}
+			return candidates;
+		} catch (err) {
+			failures.push(`${instance} ${err instanceof Error ? err.name : 'unknown error'}`);
 		}
 	}
-	return null;
+	const source = filter === 'music_songs' ? 'YouTube Music' : 'YouTube';
+	console.error(`${source} Piped search failed: ${failures.join(', ')}`);
+	return [];
 }
 
 export function extractVideoId(url: string): string | null {
@@ -316,33 +352,9 @@ export const youtube: PlatformProvider = {
 		if (directMatch) return directMatch;
 
 		// 2. Piped (with filter=videos)
-		try {
-			const res = await pipedFetch(`/search?q=${encodedQuery}&filter=videos`);
-			if (res) {
-				const data = await res.json();
-				const pipedCandidates: CandidateVideo[] = [];
-				if (Array.isArray(data.items)) {
-					const limit = Math.min(data.items.length, 10);
-					for (let i = 0; i < limit; i++) {
-						const item = data.items[i];
-						if (!item || !item.url) continue;
-						const id = extractVideoId(item.url);
-						if (!id) continue;
-						pipedCandidates.push({
-							id,
-							title: item.title ?? '',
-							uploader: item.uploaderName,
-							thumbnailUrl: item.thumbnail
-						});
-					}
-				}
-
-				const pipedMatch = await findVerifiedVideo(pipedCandidates, 'youtube', artist, title);
-				if (pipedMatch) return pipedMatch;
-			}
-		} catch (err) {
-			console.error('YouTube Piped search failed:', err);
-		}
+		const pipedCandidates = await searchPiped(encodedQuery, 'videos');
+		const pipedMatch = await findVerifiedVideo(pipedCandidates, 'youtube', artist, title);
+		if (pipedMatch) return pipedMatch;
 
 		// 3. Invidious (with type=video)
 		for (const instance of INVIDIOUS_INSTANCES) {
@@ -424,33 +436,9 @@ export const youtubeMusic: PlatformProvider = {
 		const encodedQuery = encodeURIComponent(query);
 
 		// 1. Piped with filter=music_songs
-		try {
-			const res = await pipedFetch(`/search?q=${encodedQuery}&filter=music_songs`);
-			if (res) {
-				const data = await res.json();
-				const candidates: CandidateVideo[] = [];
-				if (Array.isArray(data.items)) {
-					const limit = Math.min(data.items.length, 10);
-					for (let i = 0; i < limit; i++) {
-						const item = data.items[i];
-						if (!item || !item.url) continue;
-						const id = extractVideoId(item.url);
-						if (!id) continue;
-						candidates.push({
-							id,
-							title: item.title ?? '',
-							uploader: item.uploaderName,
-							thumbnailUrl: item.thumbnail
-						});
-					}
-				}
-
-				const pipedMatch = await findVerifiedVideo(candidates, 'youtubeMusic', artist, title);
-				if (pipedMatch) return pipedMatch;
-			}
-		} catch (err) {
-			console.error('YouTube Music Piped search failed:', err);
-		}
+		const pipedCandidates = await searchPiped(encodedQuery, 'music_songs');
+		const pipedMatch = await findVerifiedVideo(pipedCandidates, 'youtubeMusic', artist, title);
+		if (pipedMatch) return pipedMatch;
 
 		// 2. Direct HTML search fallback
 		const directCandidates = await scrapeDirectHtml(encodedQuery);
