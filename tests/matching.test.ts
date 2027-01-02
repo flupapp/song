@@ -7,6 +7,7 @@ import {
 	type CandidateVideo
 } from '../src/lib/server/platforms/youtube';
 import { searchVerifiedWeb } from '../src/lib/server/platforms/searchHelper';
+import { matchesRecording } from '../src/lib/server/platforms/matching';
 
 const video = (title: string, uploader: string): CandidateVideo => ({
 	id: '_Jk1hYiG6r4',
@@ -66,28 +67,9 @@ test('finds the original release on both YouTube services from the Music catalog
 	const catalogEntry = (videoId: string, title: string) => ({
 		musicResponsiveListItemRenderer: {
 			playlistItemData: { videoId },
-			flexColumns: [
-				{ musicResponsiveListItemFlexColumnRenderer: { text: { runs: [{ text: title }] } } },
-				{
-					musicResponsiveListItemFlexColumnRenderer: {
-						text: {
-							runs: [
-								{ text: 'Sang' },
-								{
-									text: 'SAiiLOR',
-									navigationEndpoint: {
-										browseEndpoint: {
-											browseEndpointContextSupportedConfigs: {
-												browseEndpointContextMusicConfig: { pageType: 'MUSIC_PAGE_TYPE_ARTIST' }
-											}
-										}
-									}
-								}
-							]
-						}
-					}
-				}
-			]
+			flexColumns: [title, 'SAiiLOR • Habits • 2:41'].map((text) => ({
+				musicResponsiveListItemFlexColumnRenderer: { text: { runs: [{ text }] } }
+			}))
 		}
 	});
 	const entries = [
@@ -98,17 +80,11 @@ test('finds the original release on both YouTube services from the Music catalog
 		),
 		catalogEntry('6fn9cmsL2w4', 'HABITS (SPEED GARAGE)')
 	];
-	const payload = JSON.stringify({ contents: entries }).replace(
-		/[^a-zA-Z0-9 ]/g,
-		(character) => `\\x${character.charCodeAt(0).toString(16).padStart(2, '0')}`
-	);
 
 	globalThis.fetch = async (input) => {
 		const url = new URL(String(input));
-		if (url.hostname === 'music.youtube.com' && url.pathname === '/search') {
-			return new Response(
-				`<script>initialData.push({path:'\\/search',data:'${payload}'});</script>`
-			);
+		if (url.hostname === 'music.youtube.com' && url.pathname === '/youtubei/v1/search') {
+			return Response.json({ contents: entries });
 		}
 		if (
 			url.pathname === '/oembed' &&
@@ -155,4 +131,27 @@ test('web results must be the right entity and agree with the destination metada
 		/^\/track\/\d+$/
 	);
 	assert.equal(result?.url, 'https://tidal.com/track/4');
+});
+
+test('treats credit, remaster and soundtrack labels as the same recording', () => {
+	for (const [title, artist, candidateTitle, candidateArtist] of [
+		['Bohemian Rhapsody - Remastered 2011', 'Queen', 'Bohemian Rhapsody', 'Queen'],
+		['Uptown Funk (feat. Bruno Mars)', 'Mark Ronson, Bruno Mars', 'Uptown Funk', 'Mark Ronson'],
+		['Uptown Funk', 'Mark Ronson', 'Uptown Funk (with Bruno Mars)', 'Mark Ronson & Bruno Mars'],
+		['Happy - From "Despicable Me 2"', 'Pharrell Williams', 'Happy', 'Pharrell Williams']
+	]) {
+		assert.ok(matchesRecording(title, artist, candidateTitle, candidateArtist), title);
+	}
+});
+
+test('keeps other versions, names and artists apart', () => {
+	for (const [title, artist, candidateTitle, candidateArtist] of [
+		['Sandstorm', 'Darude', 'Sandstorm (Live, Remastered 2011)', 'Darude'],
+		['Sandstorm', 'Darude', 'Sandstorm - Live', 'Darude'],
+		['Sandstorm', 'Darude', 'Sandstorm (Radio Edit)', 'Darude'],
+		['Stay (With Me)', 'Band', 'Stay', 'Band'],
+		['Uptown Funk', 'Mark Ronson, Bruno Mars', 'Uptown Funk', 'Bruno Mars']
+	]) {
+		assert.ok(!matchesRecording(title, artist, candidateTitle, candidateArtist), candidateTitle);
+	}
 });
