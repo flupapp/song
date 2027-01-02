@@ -52,6 +52,44 @@ for (const [provider, filter, videoUrl] of [
 	});
 }
 
+const malformedPiped = () =>
+	Response.json({
+		items: [{ url: `/watch?v=${VIDEO_ID}`, title: 'Title', uploaderName: 42 }]
+	});
+const invidious = () => Response.json([{ videoId: VIDEO_ID, title: 'Title', author: 'Artist' }]);
+const directHtml = () =>
+	new Response(
+		`"videoRenderer":{"videoId":"${VIDEO_ID}","title":{"runs":[{"text":"Title"}]},"ownerText":{"runs":[{"text":"Artist - Topic"}]}}`
+	);
+
+test('youtube skips a Piped row with a non-string uploaderName and still finds the video on Invidious', async () => {
+	const { hosts } = stubNetwork((url) => {
+		if (url.pathname === '/oembed') return oembed();
+		if (url.host === 'pipedapi.kavin.rocks') return malformedPiped();
+		if (url.host === 'inv.nadeko.net') return invidious();
+	});
+
+	assert.equal(
+		(await youtube.search('Title', 'Artist'))?.url,
+		`https://www.youtube.com/watch?v=${VIDEO_ID}`
+	);
+	assert.ok(hosts.includes('inv.nadeko.net'));
+});
+
+test('youtubeMusic skips a Piped row with a non-string uploaderName and still finds the video in direct HTML', async () => {
+	const { hosts } = stubNetwork((url) => {
+		if (url.pathname === '/oembed') return oembed();
+		if (url.host === 'pipedapi.kavin.rocks') return malformedPiped();
+		if (url.host === 'www.youtube.com' && url.pathname === '/results') return directHtml();
+	});
+
+	assert.equal(
+		(await youtubeMusic.search('Title', 'Artist'))?.url,
+		`https://music.youtube.com/watch?v=${VIDEO_ID}`
+	);
+	assert.ok(hosts.includes('www.youtube.com'));
+});
+
 test('runs the Invidious fallback and logs no body when every Piped instance fails', async () => {
 	const { logs } = stubNetwork((url) => {
 		if (url.pathname === '/oembed') return oembed();

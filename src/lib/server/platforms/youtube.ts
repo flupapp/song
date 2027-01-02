@@ -205,13 +205,16 @@ async function searchPiped(
 			for (let i = 0; i < limit; i++) {
 				const item = data.items[i];
 				if (typeof item?.url !== 'string' || typeof item.title !== 'string') continue;
+				// An absent uploader stays undefined; a present non-string one would crash videoRecording().
+				const uploader = item.uploaderName ?? undefined;
+				if (uploader !== undefined && typeof uploader !== 'string') continue;
 				const id = extractVideoId(item.url);
 				if (!id) continue;
 				candidates.push({
 					id,
 					title: item.title,
-					uploader: item.uploaderName,
-					thumbnailUrl: item.thumbnail
+					uploader,
+					thumbnailUrl: typeof item.thumbnail === 'string' ? item.thumbnail : undefined
 				});
 			}
 			return candidates;
