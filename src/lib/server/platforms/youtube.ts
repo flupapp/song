@@ -1,5 +1,5 @@
 import type { PlatformProvider, SongMetadata, PlatformResult } from './types';
-import { matchesRecording, normalizeMusicText } from './matching';
+import { matchesRecording, normalizeMusicText, recordingQuery } from './matching';
 
 const PIPED_INSTANCES = [
 	'https://pipedapi.kavin.rocks',
@@ -82,21 +82,10 @@ async function findVerifiedVideo(
 	return null;
 }
 
-interface MusicSearchRun {
-	text: string;
-	navigationEndpoint?: {
-		browseEndpoint?: {
-			browseEndpointContextSupportedConfigs?: {
-				browseEndpointContextMusicConfig?: { pageType?: string };
-			};
-		};
-	};
-}
-
 interface MusicSearchRow {
 	playlistItemData?: { videoId?: string };
 	flexColumns?: {
-		musicResponsiveListItemFlexColumnRenderer?: { text?: { runs?: MusicSearchRun[] } };
+		musicResponsiveListItemFlexColumnRenderer?: { text?: { runs?: { text: string }[] } };
 	}[];
 }
 
@@ -110,57 +99,43 @@ function* musicSearchRows(value: unknown): Generator<MusicSearchRow> {
 	for (const child of Object.values(value)) yield* musicSearchRows(child);
 }
 
-const scriptEscapes: Record<string, string> = { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f' };
+const textOf = (column: NonNullable<MusicSearchRow['flexColumns']>[number] | undefined) =>
+	column?.musicResponsiveListItemFlexColumnRenderer?.text?.runs?.map((run) => run.text).join('') ??
+	'';
 
+/** The web client's "Songs" filter: catalogue recordings only, no videos, mixes or podcasts. */
+const SONGS_ONLY = 'EgWKAQIIAWoKEAkQBRAKEAMQBA==';
+
+// The results page renders its best hit as a separate card, so ask for the song list itself.
 async function searchMusicCatalog(title: string, artist: string): Promise<PlatformResult | null> {
-	const query = encodeURIComponent(normalizeMusicText(`${artist} ${title}`));
 	try {
-		const res = await fetch(`https://music.youtube.com/search?q=${query}`, {
-			headers: {
-				'User-Agent':
-					'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
-			},
+		const res = await fetch('https://music.youtube.com/youtubei/v1/search?prettyPrint=false', {
+			method: 'POST',
+			headers: { 'content-type': 'application/json' },
+			body: JSON.stringify({
+				context: {
+					client: { clientName: 'WEB_REMIX', clientVersion: '1.20260101.01.00', hl: 'en', gl: 'US' }
+				},
+				query: recordingQuery(title, artist),
+				params: SONGS_ONLY
+			}),
 			signal: AbortSignal.timeout(6000)
 		});
-		if (!res.ok) return null;
+		if (!res.ok) {
+			console.error(`YouTube Music catalog search failed: HTTP ${res.status}`);
+			return null;
+		}
 
-		// Music embeds its search response as a JavaScript string rather than raw JSON.
-		// Decode the escapes as data; never execute the remote script.
 		const candidates: CandidateVideo[] = [];
-		const html = await res.text();
-		for (const [, payload] of html.matchAll(/\bdata:\s*'((?:\\.|[^'\\])*)'/g)) {
-			let data: unknown;
-			try {
-				data = JSON.parse(
-					payload.replace(
-						/\\(?:x([\da-f]{2})|u([\da-f]{4})|(.))/gis,
-						(_, hex, unicode, character) =>
-							hex || unicode
-								? String.fromCharCode(parseInt(hex ?? unicode, 16))
-								: (scriptEscapes[character] ?? character)
-					)
-				);
-			} catch {
-				continue;
-			}
-			for (const row of musicSearchRows(data)) {
-				const id = row.playlistItemData?.videoId;
-				if (!id || !/^[\w-]{11}$/.test(id)) continue;
-				const [main, details] = row.flexColumns ?? [];
-				const candidateTitle = main?.musicResponsiveListItemFlexColumnRenderer?.text?.runs
-					?.map((run) => run.text)
-					.join('');
-				const candidateArtist = details?.musicResponsiveListItemFlexColumnRenderer?.text?.runs
-					?.filter(
-						(run) =>
-							run.navigationEndpoint?.browseEndpoint?.browseEndpointContextSupportedConfigs
-								?.browseEndpointContextMusicConfig?.pageType === 'MUSIC_PAGE_TYPE_ARTIST'
-					)
-					.map((run) => run.text)
-					.join(', ');
-				if (!candidateTitle || !candidateArtist) continue;
-				candidates.push({ id, title: candidateTitle, uploader: candidateArtist });
-			}
+		for (const row of musicSearchRows(await res.json())) {
+			const id = row.playlistItemData?.videoId;
+			if (!id || !/^[\w-]{11}$/.test(id)) continue;
+			const [main, details] = row.flexColumns ?? [];
+			const candidateTitle = textOf(main);
+			// "Artist & Artist • Album • 4:04"
+			const candidateArtist = textOf(details).split(' • ')[0];
+			if (!candidateTitle || !candidateArtist) continue;
+			candidates.push({ id, title: candidateTitle, uploader: candidateArtist });
 		}
 		return findVerifiedVideo(candidates, 'youtubeMusic', artist, title);
 	} catch {
